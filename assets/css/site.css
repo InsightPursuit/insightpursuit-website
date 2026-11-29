@@ -988,3 +988,14 @@ button.tile-idea:hover, button.tile-idea:focus-visible { border-color: rgba(242,
 .facts-strip { gap: .5rem; }
 .facts-strip > span { background: rgba(12, 8, 20, .78); border: 1px solid rgba(255,255,255,.1); border-radius: 999px; padding: .4rem .85rem; backdrop-filter: blur(6px); }
 .facts-strip .src { color: var(--ink-2); }
+
+/* v23 (29 Nov 2026): company band under the hero, written by Claude */
+.engine-band { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: linear-gradient(90deg, rgba(255,79,154,.08), rgba(176,124,255,.08) 50%, rgba(62,230,240,.06)); }
+.engine-inner { display: flex; align-items: center; gap: 1.25rem 1.75rem; padding-block: 1.5rem; flex-wrap: wrap; }
+.engine-mark { width: 34px; height: 32px; color: #fff; flex: none; }
+.engine-line { flex: 1 1 30rem; color: var(--ink-2); font-size: 1.0625rem; line-height: 1.5; }
+.engine-line b { color: var(--ink); font-weight: 600; }
+.engine-now { color: var(--accent); font-weight: 600; white-space: nowrap; }
+.engine-links { display: flex; gap: .6rem; flex-wrap: wrap; }
+.engine-links a { text-decoration: none; font-weight: 600; font-size: .9375rem; padding: .55rem 1rem; border-radius: 999px; border: 1px solid var(--line-2); background: rgba(255,255,255,.03); transition: border-color .2s ease, background .2s ease; }
+.engine-links a:hover { border-color: rgba(242,155,196,.5); background: rgba(242,155,196,.08); }
