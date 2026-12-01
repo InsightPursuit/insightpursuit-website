@@ -6,6 +6,7 @@
 <title>Creator Radar · GTA 6 video picks, 30 Nov</title>
 <meta name="description" content="Ten GTA 6 video ideas that are getting views but don't have many videos yet, with every claim checked. Free while we test it.">
 <meta name="robots" content="noindex">
+<meta name="radar-edition" content="2026-11-30">
 <meta property="og:title" content="Creator Radar: what to make next in GTA 6">
 <meta property="og:description" content="Ten ranked GTA 6 video ideas from this week's uploads, with every claim checked.">
 <meta property="og:image" content="https://insightpursuit.com/assets/brand/og-gta6.png">
@@ -54,6 +55,12 @@ dd{margin:0;min-width:0}
 a{color:var(--accent);text-underline-offset:2px}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
 .skip{opacity:.92}
+.fb{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--line);padding-top:12px}
+.fb button{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);cursor:pointer}
+.fb button:hover{border-color:var(--accent)}
+.fb button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.fb button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.fb .fb-note{font-size:12.5px;color:var(--muted);align-self:center}
 footer{font-size:13px;color:var(--muted);display:grid;gap:8px;border-top:1px solid var(--line);padding-top:16px}
 @media (max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:8px}}
 
@@ -272,5 +279,29 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:8px;border-top:1px sol
 </footer>
 </div>
 
+<form name="radar-feedback" data-netlify="true" netlify-honeypot="company" hidden aria-hidden="true">
+  <input type="hidden" name="form-name" value="radar-feedback"><input name="card"><input name="action"><input name="campaign"><input name="visitor"><input name="edition"><input name="company">
+</form>
+<script>
+/* Card feedback (written by Claude): Save / Not for me / I made it. Posts to the Netlify form "radar-feedback". */
+(function(){
+  var edition=(document.querySelector('meta[name="radar-edition"]')||{}).content||"";
+  var q=new URLSearchParams(location.search), camp=q.get("utm_campaign")||"";
+  var vid="";try{vid=localStorage.getItem("ipRadarVisitor")||"";if(!vid){vid=Math.random().toString(36).slice(2,10);localStorage.setItem("ipRadarVisitor",vid)}}catch(e){}
+  var acts=[["save","Save"],["not-for-me","Not for me"],["made-it","I made it"]];
+  function send(card,act){var b=new URLSearchParams({"form-name":"radar-feedback",card:card,action:act,campaign:camp,visitor:vid,edition:edition});
+    return fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:b.toString()})}
+  Array.prototype.forEach.call(document.querySelectorAll("article.card"),function(c){
+    var h=c.querySelector("h2"); if(!h) return; var id=h.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,60);
+    var row=document.createElement("div"); row.className="fb"; row.setAttribute("role","group"); row.setAttribute("aria-label","Your verdict on this pick");
+    var note=document.createElement("span"); note.className="fb-note";
+    acts.forEach(function(a){var b=document.createElement("button"); b.type="button"; b.textContent=a[1]; b.setAttribute("aria-pressed","false");
+      b.addEventListener("click",function(){Array.prototype.forEach.call(row.querySelectorAll("button"),function(x){x.setAttribute("aria-pressed","false")});
+        b.setAttribute("aria-pressed","true"); note.textContent="Sending...";
+        send(id,a[0]).then(function(r){note.textContent=r.ok?"Thanks, noted.":"Didn't send. Try again?"}).catch(function(){note.textContent="Didn't send. Try again?"})});
+      row.appendChild(b)});
+    row.appendChild(note); c.appendChild(row)});
+})();
+</script>
 </body>
 </html>
