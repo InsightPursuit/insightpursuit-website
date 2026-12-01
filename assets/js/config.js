@@ -12,5 +12,16 @@ window.IP_CONFIG = {
   // Saved example shown in the walkthrough. Files live in data/examples/.
   // "draft" examples render only while preview is true, with a "Draft" label.
   // "approved" examples render on the public site. See data/example.schema.md.
-  demoExample: "data/examples/gta6-release-timing.json"
+  demoExample: "data/examples/gta6-release-timing.json",
+
+  // Creator Radar checkout (Stripe Payment Links, card required, 7-day trial).
+  // Paste the two https://buy.stripe.com/... links here once matt's Stripe account is open.
+  // While a link is empty the button explains checkout opens soon and nothing is charged.
+  // Set foundingOpen to false once the 20 founding spots are gone; the page then shows $19.
+  radarCheckout: {
+    founding: "",
+    standard: "",
+    foundingOpen: true,
+    manage: ""   // Stripe customer portal login link, for "Manage or cancel"
+  }
 };
