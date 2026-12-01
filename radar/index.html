@@ -76,6 +76,26 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:8px;border-top:1px sol
 .hp,.sr-only{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .form-status{font-size:14px}
 .field-error{color:var(--hot);font-size:13px}
+.offer{position:relative;background:var(--ink);color:var(--bg);border-radius:14px;padding:22px 20px;display:grid;gap:16px;scroll-margin-top:16px}
+.offer .tag{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.offer .price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.offer .big{font-family:var(--f-display);font-weight:800;font-size:clamp(28px,7vw,38px);line-height:1}
+.offer .then{font-size:14.5px;opacity:.82}
+.offer .then b{opacity:1;color:var(--bg)}
+.offer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14.5px}
+.offer li{display:flex;gap:10px;align-items:flex-start}
+.offer li::before{content:"";flex:none;width:16px;height:16px;margin-top:3px;border-radius:50%;background:var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.5L12 5.4' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.offer .quick-row input{background:var(--surface);color:var(--ink);border-color:transparent;padding:12px 14px}
+.offer .quick-row button{padding:12px 18px;font-size:15px;background:var(--accent);color:#06272a}
+.offer .fine{font-size:12.5px;opacity:.7;margin:0}
+.offer .fine a{color:inherit}
+.offer .form-status{color:var(--bg)}
+.offer .field-error{color:#ffb4a3}
+.stickycta{position:fixed;left:12px;right:12px;bottom:12px;z-index:5;display:none;align-items:center;justify-content:space-between;gap:10px;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 10px 10px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);font-size:14px}
+.stickycta a{background:var(--accent);color:#06272a;text-decoration:none;font-weight:600;padding:9px 14px;border-radius:8px;white-space:nowrap}
+.stickycta.show{display:flex}
+@media (max-width:759px){body{padding-bottom:72px}}
+@media (min-width:760px){.stickycta{display:none!important}.offer{grid-template-columns:1.1fr 1fr;align-items:center;padding:26px 26px}.offer .head{grid-column:1/-1}}
 </style>
 <script src="../assets/js/config.js"></script>
 <script src="../assets/js/site.js" defer></script>
@@ -91,6 +111,36 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:8px;border-top:1px sol
   <p class="lede">Ten video opportunities from this week's GTA 6 uploads, ranked by how big the gap is between demand and the videos already out there. Every claim is marked by how far you can trust it.</p>
   <div class="key"><span><b>Breakout</b> = views ÷ the channel's subscribers</span><span><b>Competition</b> = matching uploads in the last 7 days</span></div>
 </header>
+
+<section class="offer" id="start" aria-labelledby="offer-title">
+  <div class="head"><div class="tag">Founding creators</div></div>
+  <div style="display:grid;gap:12px">
+    <div class="price"><span class="big" id="offer-title">Free for 7 days</span><span class="then">then <b>$9/month</b>, locked for the first 20 creators. $19 after that.</span></div>
+    <ul>
+      <li>3 GTA 6 videos worth making, in your inbox every morning</li>
+      <li>A trust badge on every tip, so you don't post something fake</li>
+      <li>No card to start, so there is nothing to cancel.</li>
+    </ul>
+  </div>
+  <form class="quick-form" name="radar-trial" method="POST" data-netlify="true" netlify-honeypot="company" data-ip-form data-hp="company" data-ok-title="You're in. Your free week starts tomorrow morning." data-ok-detail="Look for an email from Insight Pursuit with your first 3 picks." novalidate>
+    <input type="hidden" name="form-name" value="radar-trial">
+    <input type="hidden" name="place" value="radar">
+    <input type="hidden" name="plan" value="founding-9">
+    <input type="hidden" name="referrer" value="">
+    <input type="hidden" name="campaign" value="">
+    <div style="display:grid;gap:10px">
+      <div class="quick-row">
+        <label class="sr-only" for="t-email">Email address</label>
+        <input id="t-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="Your email">
+        <button type="submit">Start my free week</button>
+      </div>
+      <div class="hp" aria-hidden="true"><label for="t-company">Leave this field empty</label><input id="t-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+      <div class="field-error" id="t-email-error" hidden></div>
+      <div class="form-status" role="status" hidden></div>
+      <p class="fine">Just your email. You only pay if you choose to after day 7. <a href="../privacy.html">Privacy</a></p>
+    </div>
+  </form>
+</section>
 
 <article class="card">
   <div class="top"><div class="rank">01</div><div>
@@ -254,23 +304,9 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:8px;border-top:1px sol
 
 
 <section class="signup" aria-labelledby="signup-title">
-  <h2 id="signup-title">Want tomorrow's picks?</h2>
-  <p>Leave your email and we'll send the next cards when they're ready. Free while we test it.</p>
-  <form class="quick-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="company" data-ip-form data-hp="company" data-ok-title="You're in." data-ok-detail="We'll send the next picks to your email." novalidate>
-    <input type="hidden" name="form-name" value="waitlist">
-    <input type="hidden" name="place" value="radar">
-    <input type="hidden" name="referrer" value="">
-    <input type="hidden" name="campaign" value="">
-    <div class="quick-row">
-      <label class="sr-only" for="r-email">Email address</label>
-      <input id="r-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="Your email">
-      <button type="submit">Send me the picks</button>
-    </div>
-    <div class="hp" aria-hidden="true"><label for="r-company">Leave this field empty</label><input id="r-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
-    <div class="field-error" id="r-email-error" hidden></div>
-    <div class="form-status" role="status" hidden></div>
-    <p style="font-size:13px">One email per edition, nothing else. <a href="../privacy.html">Privacy</a></p>
-  </form>
+  <h2 id="signup-title">Get picks like these every morning</h2>
+  <p>Free for 7 days, then $9/month for the first 20 creators. No card to start.</p>
+  <p><a href="#start" style="display:inline-block;background:var(--accent);color:var(--surface);text-decoration:none;font-weight:600;padding:10px 16px;border-radius:8px">Start my free week</a></p>
 </section>
 
 <footer>
@@ -279,6 +315,11 @@ footer{font-size:13px;color:var(--muted);display:grid;gap:8px;border-top:1px sol
 </footer>
 </div>
 
+<div class="stickycta" id="stickycta"><span><b>7 days free</b> · then $9/mo</span><a href="#start">Start free</a></div>
+<script>
+(function(){var b=document.getElementById("stickycta"),o=document.getElementById("start");if(!b||!o||!("IntersectionObserver" in window))return;
+new IntersectionObserver(function(e){b.classList.toggle("show",!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(o)})();
+</script>
 <form name="radar-feedback" data-netlify="true" netlify-honeypot="company" hidden aria-hidden="true">
   <input type="hidden" name="form-name" value="radar-feedback"><input name="card"><input name="action"><input name="campaign"><input name="visitor"><input name="edition"><input name="company">
 </form>
