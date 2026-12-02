@@ -126,7 +126,7 @@
         <div class="rd-get">
           <span class="rd-get-n">03</span>
           <h3>A fact check</h3>
-          <p><span class="badge badge-ok">Confirmed</span> <span class="badge badge-unv">Unverified</span> <span class="badge badge-no">Likely false</span> on every pick, so you never post a fake leak and lose trust.</p>
+          <p>Every pick is labelled <span class="badge badge-ok">Official</span> <span class="badge badge-ok">Verified</span> <span class="badge badge-unv">Unconfirmed</span> <span class="badge badge-unv">Player reports</span> <span class="badge badge-no">Disputed</span> <span class="badge badge-no">False</span> with the source linked, so you never post a fake leak and lose trust.</p>
         </div>
       </div>
     </div>
@@ -181,6 +181,31 @@
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- 3a. Verify this -->
+  <section class="section rd-verify-sec" id="verify" aria-labelledby="verify-title">
+    <div class="wrap rd-verify">
+      <div class="section-head">
+        <span class="label">Verify this</span>
+        <h2 id="verify-title" class="display">Heard something? We'll check it before you post it.</h2>
+        <p>Paste a GTA 6 claim or a link. A person on our team checks it and emails you the answer, usually within a few hours. Free while we're testing.</p>
+      </div>
+      <form class="rd-verify-form" name="radar-verify" method="POST" data-netlify="true" netlify-honeypot="company" data-ip-form data-hp="company" data-ok-title="Got it. We're checking it now." data-ok-detail="You'll get the answer by email, usually within a few hours." novalidate>
+        <input type="hidden" name="form-name" value="radar-verify">
+        <input type="hidden" name="campaign" value="">
+        <label for="v-claim">The claim</label>
+        <textarea id="v-claim" name="claim" rows="3" maxlength="1000" placeholder="e.g. &quot;GTA 6 Online launches in March&quot;"></textarea>
+        <label for="v-link">Link (optional)</label>
+        <input id="v-link" name="link" type="url" inputmode="url" maxlength="500" placeholder="https://">
+        <label for="v-email">Your email</label>
+        <input id="v-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="you@example.com">
+        <div class="field-error" id="v-email-error" hidden></div>
+        <div class="hp" aria-hidden="true"><label for="v-company">Leave this field empty</label><input id="v-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-primary" type="submit">Verify this for me</button>
+        <div class="form-status" role="status" hidden></div>
+      </form>
     </div>
   </section>
 

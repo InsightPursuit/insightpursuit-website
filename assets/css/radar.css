@@ -208,3 +208,14 @@
 .rd-guar-note a { color: var(--ink-2); }
 .rd-guar-small { font-size: 1rem !important; color: var(--ink-3) !important; }
 .rd-guar-small b { color: var(--ink-2); }
+
+/* Verify this (3 Dec) */
+.rd-verify { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.rd-verify .section-head { margin-bottom: 0; }
+.rd-verify-form { display: grid; gap: .5rem; background: var(--panel); border: 1px solid var(--line-2); border-radius: 16px; padding: clamp(1.25rem, 3vw, 1.6rem); }
+.rd-verify-form label { font-size: .8125rem; font-weight: 600; color: var(--ink-2); margin-top: .35rem; }
+.rd-verify-form input, .rd-verify-form textarea { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line-2); border-radius: 10px; padding: .7rem .85rem; width: 100%; resize: vertical; }
+.rd-verify-form input:focus, .rd-verify-form textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.rd-verify-form .btn { margin-top: .6rem; justify-self: start; }
+.rd-verify-form .field-error { color: var(--danger); font-size: .8125rem; }
+@media (max-width: 900px) { .rd-verify { grid-template-columns: minmax(0, 1fr); } }

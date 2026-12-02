@@ -61,10 +61,13 @@
     if (isNaN(d)) return iso;
     return d.toLocaleDateString("en-US", { day: "numeric", month: "long", timeZone: "UTC" });
   }
+  // Trust labels (blueprint #34): Official, Verified, Unconfirmed, Player reports, Disputed, False.
+  // The old three (Confirmed, Unverified, Likely false) are still accepted for now.
+  var GOOD = /^(official|verified|confirm)/i, BAD = /^(disputed|false|likely false)/i;
   function badgeClass(b) {
-    b = String(b || "").toLowerCase();
-    if (b.indexOf("confirm") === 0) return "badge-ok";
-    if (b.indexOf("likely false") === 0 || b.indexOf("false") === 0) return "badge-no";
+    b = String(b || "");
+    if (GOOD.test(b)) return "badge-ok";
+    if (BAD.test(b)) return "badge-no";
     return "badge-unv";
   }
   function slug(s) { return String(s || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 60); }
@@ -83,12 +86,12 @@
 
     // Breakouts: views divided by channel subscribers. Leave out "Skip" picks and debunks.
     var scored = picks.filter(function (p) {
-      return p.source_views && p.source_subs && p.trust_badge !== "Likely false" && !/^skip\b/i.test(p.title);
+      return p.source_views && p.source_subs && !BAD.test(p.trust_badge || "") && !/^skip\b/i.test(p.title);
     });
     scored.sort(function (a, b) { return b.source_views / b.source_subs - a.source_views / a.source_subs; });
     // Featured pick: the daily file can name one ("featured_rank"); otherwise the strongest Confirmed breakout.
     var s = picks.filter(function (p) { return p.rank === data.featured_rank; })[0] ||
-      scored.filter(function (p) { return /^confirm/i.test(p.trust_badge || ""); })[0] || scored[0] || top[0];
+      scored.filter(function (p) { return GOOD.test(p.trust_badge || ""); })[0] || scored[0] || top[0];
     scored = scored.filter(function (p) { return p !== s; });
 
     // Hero: the day's strongest breakout, in one glance.
@@ -98,7 +101,7 @@
       $("#hp-views").textContent = fmt(s.source_views);
       $("#hp-comp").textContent = s.competition || "";
       $("#hp-sugg").textContent = s.suggested_title || "";
-      var hb = $("#hp-badge"); hb.className = "badge " + badgeClass(s.trust_badge); hb.textContent = s.trust_badge || "Unverified";
+      var hb = $("#hp-badge"); hb.className = "badge " + badgeClass(s.trust_badge); hb.textContent = s.trust_badge || "Unconfirmed";
     }
     // Proof rows: the next 3 breakouts.
     var proof = scored.slice(0, 3);
@@ -115,7 +118,7 @@
     ["what_to_make", "why_now", "competition", "trust_note", "angle"].forEach(function (f) { set(f, s[f]); });
     set("suggested_title", s.suggested_title);
     var badge = $('[data-f="badge"]', card);
-    badge.className = "badge " + badgeClass(s.trust_badge); badge.textContent = s.trust_badge || "Unverified";
+    badge.className = "badge " + badgeClass(s.trust_badge); badge.textContent = s.trust_badge || "Unconfirmed";
     var stat = $('[data-f="stat"]', card);
     if (s.source_views && s.source_subs) {
       stat.className = "rd-stat";
