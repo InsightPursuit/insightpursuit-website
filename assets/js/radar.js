@@ -1,0 +1,177 @@
+/* Creator Radar sales page (written by Claude).
+   1. Checkout: every [data-checkout] button goes to the Stripe Payment Link in config.js (card required, 7-day trial).
+   2. Price: founding $9 while radarCheckout.foundingOpen is true, otherwise $19.
+   3. Picks: renders the hero pick, proof rows, the free sample and the locked cards from radar/data/latest.json
+      (format written by the daily Radar run). The HTML already holds a good copy if the file can't load.
+   4. Feedback: Save / Not for me / I made it on the sample, posted to the Netlify form "radar-feedback". */
+(function () {
+  "use strict";
+  var cfg = (window.IP_CONFIG || {}).radarCheckout || {};
+  var founding = cfg.foundingOpen !== false;
+  var link = founding ? (cfg.founding || "") : (cfg.standard || "");
+  var q = new URLSearchParams(location.search);
+  var campaign = (q.get("utm_campaign") || "").slice(0, 80);
+
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) { var d = document.createElement("div"); d.textContent = s == null ? "" : String(s); return d.innerHTML; }
+
+  /* ---------- Price state ---------- */
+  if (!founding) {
+    $$("[data-founding-only]").forEach(function (n) { n.hidden = true; });
+    $$("[data-price-amount]").forEach(function (n) { n.textContent = "$19"; });
+    $$("[data-price-line]").forEach(function (n) { n.textContent = "Then $19/month."; });
+    $$("[data-price-short]").forEach(function (n) { n.textContent = "then $19/mo"; });
+    $$("[data-price-sub]").forEach(function (n) { n.textContent = "The 20 founding spots are taken. Everything is included."; });
+  }
+
+  /* ---------- Checkout ---------- */
+  function checkoutUrl() {
+    if (!/^https:\/\/(buy\.stripe\.com|checkout\.stripe\.com)\//.test(link)) return "";
+    var u = new URL(link);
+    // Lets us see which invite or ad a subscriber came from (letters, numbers, - and _ only).
+    var ref = campaign.replace(/[^A-Za-z0-9_-]/g, "-").slice(0, 190);
+    if (ref) u.searchParams.set("client_reference_id", ref);
+    return u.toString();
+  }
+  var url = checkoutUrl();
+  $$("[data-checkout]").forEach(function (a) {
+    if (url) { a.href = url; a.rel = "noopener"; return; }
+    a.addEventListener("click", function (e) {
+      e.preventDefault();
+      var scope = a.closest("section") || document;
+      var msg = $(".rd-checkout-msg", scope);
+      if (!msg) {
+        var pricing = document.getElementById("pricing");
+        pricing.scrollIntoView({ behavior: "smooth" });
+        msg = $(".rd-checkout-msg", pricing);
+      }
+      msg.textContent = "Card checkout opens in the next day or so. Nothing was charged. Check back soon, or DM @insightpursuithq on Instagram and we'll send you the link.";
+      msg.hidden = false;
+    });
+  });
+  if (cfg.manage) $$("[data-manage-text]").forEach(function (n) {
+    n.innerHTML = 'use <a href="' + esc(cfg.manage) + '" target="_blank" rel="noopener">this page</a>';
+  });
+
+  /* ---------- Picks from the daily file ---------- */
+  var edition = "2026-11-30";
+  function longDate(iso) {
+    var d = new Date(iso + "T12:00:00Z");
+    if (isNaN(d)) return iso;
+    return d.toLocaleDateString("en-US", { day: "numeric", month: "long", timeZone: "UTC" });
+  }
+  function badgeClass(b) {
+    b = String(b || "").toLowerCase();
+    if (b.indexOf("confirm") === 0) return "badge-ok";
+    if (b.indexOf("likely false") === 0 || b.indexOf("false") === 0) return "badge-no";
+    return "badge-unv";
+  }
+  function slug(s) { return String(s || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 60); }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function fmt(n) { return Number(n).toLocaleString("en-US"); }
+
+  function render(data) {
+    var picks = (data && data.picks || []).filter(function (p) { return p && p.title; })
+      .sort(function (a, b) { return a.rank - b.rank; });
+    if (picks.length < 3) return;
+    edition = data.edition || edition;
+    $$("[data-edition-long]").forEach(function (n) { n.textContent = longDate(edition); });
+
+    $$("[data-scanned]").forEach(function (n) { if (data.videos_scanned) n.textContent = fmt(data.videos_scanned); });
+    var top = picks.slice(0, 3);
+
+    // Breakouts: views divided by channel subscribers. Leave out "Skip" picks and debunks.
+    var scored = picks.filter(function (p) {
+      return p.source_views && p.source_subs && p.trust_badge !== "Likely false" && !/^skip\b/i.test(p.title);
+    });
+    scored.sort(function (a, b) { return b.source_views / b.source_subs - a.source_views / a.source_subs; });
+    // Featured pick: the daily file can name one ("featured_rank"); otherwise the strongest Confirmed breakout.
+    var s = picks.filter(function (p) { return p.rank === data.featured_rank; })[0] ||
+      scored.filter(function (p) { return /^confirm/i.test(p.trust_badge || ""); })[0] || scored[0] || top[0];
+    scored = scored.filter(function (p) { return p !== s; });
+
+    // Hero: the day's strongest breakout, in one glance.
+    if (s.source_views && s.source_subs) {
+      $("#hp-title").textContent = s.title;
+      $("#hp-subs").textContent = fmt(s.source_subs);
+      $("#hp-views").textContent = fmt(s.source_views);
+      $("#hp-comp").textContent = s.competition || "";
+      $("#hp-sugg").textContent = s.suggested_title || "";
+      var hb = $("#hp-badge"); hb.className = "badge " + badgeClass(s.trust_badge); hb.textContent = s.trust_badge || "Unverified";
+    }
+    // Proof rows: the next 3 breakouts.
+    var proof = scored.slice(0, 3);
+    if (proof.length === 3) $("#proof-list").innerHTML = proof.map(function (p) {
+      return '<div class="rd-proof-row"><span class="rd-proof-t">' + esc(p.title) + '</span><span class="rd-proof-n"><b>' + fmt(p.source_subs) +
+        '</b> subs</span><span class="rd-proof-v"><b>' + fmt(p.source_views) + "</b> views</span></div>";
+    }).join("");
+
+    var card = $("#sample-pick");
+    card.dataset.card = slug(s.title);
+    function set(f, v) { var n = $('[data-f="' + f + '"]', card); if (n) n.textContent = v || ""; }
+    set("rank", pad(s.rank));
+    set("title", s.title);
+    ["what_to_make", "why_now", "competition", "trust_note", "angle"].forEach(function (f) { set(f, s[f]); });
+    set("suggested_title", s.suggested_title);
+    var badge = $('[data-f="badge"]', card);
+    badge.className = "badge " + badgeClass(s.trust_badge); badge.textContent = s.trust_badge || "Unverified";
+    var stat = $('[data-f="stat"]', card);
+    if (s.source_views && s.source_subs) {
+      stat.className = "rd-stat";
+      stat.innerHTML = "<div><b>" + fmt(s.source_views) + "</b><span>views</span></div><div><b>" + fmt(s.source_subs) +
+        "</b><span>channel subscribers</span></div><div><b>" + fmt(Math.round(s.source_views / s.source_subs)) + "×</b><span>breakout</span></div>";
+    } else if (s.signal) { stat.className = "rd-stat-text"; stat.textContent = s.signal; }
+    var src = $('[data-f="source"]', card);
+    if (s.source_url && /^https:\/\//.test(s.source_url)) src.innerHTML = '<a href="' + esc(s.source_url) + '" target="_blank" rel="noopener">See the video behind this pick ↗</a>';
+    else src.hidden = true;
+
+    var locked = top.filter(function (p) { return p !== s; }).slice(0, 2);
+    $$(".rd-lock-card").forEach(function (c, i) {
+      var p = locked[i]; if (!p) { c.hidden = true; return; }
+      $(".rd-pick-rank b", c).textContent = pad(p.rank);
+      $(".rd-lock-t", c).textContent = p.title;
+    });
+  }
+
+  fetch("data/latest.json", { cache: "no-cache" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) { if (d) render(d); })
+    .catch(function () { /* keep the copy already in the page */ })
+    .then(addFeedback);
+
+  /* ---------- Feedback on the sample ---------- */
+  function addFeedback() {
+    var card = $("#sample-pick"); if (!card || $(".rd-fb", card)) return;
+    var vid = ""; try { vid = localStorage.getItem("ipRadarVisitor") || ""; if (!vid) { vid = Math.random().toString(36).slice(2, 10); localStorage.setItem("ipRadarVisitor", vid); } } catch (e) {}
+    var row = document.createElement("div"); row.className = "rd-fb"; row.setAttribute("role", "group"); row.setAttribute("aria-label", "Your verdict on this pick");
+    var note = document.createElement("span"); note.className = "rd-fb-note";
+    [["save", "Save"], ["not-for-me", "Not for me"], ["made-it", "I made it"]].forEach(function (a) {
+      var b = document.createElement("button"); b.type = "button"; b.textContent = a[1]; b.setAttribute("aria-pressed", "false");
+      b.addEventListener("click", function () {
+        $$("button", row).forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+        b.setAttribute("aria-pressed", "true"); note.textContent = "Sending…";
+        var body = new URLSearchParams({ "form-name": "radar-feedback", card: card.dataset.card || "", action: a[0], campaign: campaign, visitor: vid, edition: edition });
+        fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString() })
+          .then(function (r) { note.textContent = r.ok ? "Thanks, noted." : "Didn't send. Try again?"; })
+          .catch(function () { note.textContent = "Didn't send. Try again?"; });
+      });
+      row.appendChild(b);
+    });
+    row.appendChild(note); card.appendChild(row);
+  }
+
+  /* ---------- Sticky CTA on phones ---------- */
+  var sticky = document.getElementById("rd-sticky");
+  var heroCta = $(".rd-hero .rd-hcta"), pricing = document.getElementById("pricing"), fin = $(".rd-final");
+  if (sticky && heroCta && "IntersectionObserver" in window) {
+    var seen = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { seen[e.target === heroCta ? "hero" : e.target === pricing ? "price" : "fin"] = e.isIntersecting; });
+      var show = !seen.hero && !seen.price && !seen.fin && heroCta.getBoundingClientRect().top < 0;
+      sticky.classList.toggle("show", show); sticky.setAttribute("aria-hidden", show ? "false" : "true");
+      $("a", sticky).tabIndex = show ? 0 : -1;
+    });
+    [heroCta, pricing, fin].forEach(function (n) { if (n) io.observe(n); });
+  }
+})();
