@@ -19,9 +19,9 @@ window.IP_CONFIG = {
   // While a link is empty the button explains checkout opens soon and nothing is charged.
   // Set foundingOpen to false once the 20 founding spots are gone; the page then shows $19.
   radarCheckout: {
-    founding: "",
-    standard: "",
+    founding: "https://buy.stripe.com/aFabJ366H4WKefw3cgaZi00",
+    standard: "https://buy.stripe.com/28E00l3YzfBo6N4aEIaZi01",
     foundingOpen: true,
-    manage: ""   // Stripe customer portal login link, for "Manage or cancel"
+    manage: "https://billing.stripe.com/p/login/aFabJ366H4WKefw3cgaZi00"   // Stripe customer portal login link, for "Manage or cancel"
   }
 };
