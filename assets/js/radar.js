@@ -86,7 +86,10 @@
       return p.source_views && p.source_subs && p.trust_badge !== "Likely false" && !/^skip\b/i.test(p.title);
     });
     scored.sort(function (a, b) { return b.source_views / b.source_subs - a.source_views / a.source_subs; });
-    var s = scored[0] || top[0];
+    // Featured pick: the daily file can name one ("featured_rank"); otherwise the strongest Confirmed breakout.
+    var s = picks.filter(function (p) { return p.rank === data.featured_rank; })[0] ||
+      scored.filter(function (p) { return /^confirm/i.test(p.trust_badge || ""); })[0] || scored[0] || top[0];
+    scored = scored.filter(function (p) { return p !== s; });
 
     // Hero: the day's strongest breakout, in one glance.
     if (s.source_views && s.source_subs) {
@@ -98,7 +101,7 @@
       var hb = $("#hp-badge"); hb.className = "badge " + badgeClass(s.trust_badge); hb.textContent = s.trust_badge || "Unverified";
     }
     // Proof rows: the next 3 breakouts.
-    var proof = scored.slice(1, 4);
+    var proof = scored.slice(0, 3);
     if (proof.length === 3) $("#proof-list").innerHTML = proof.map(function (p) {
       return '<div class="rd-proof-row"><span class="rd-proof-t">' + esc(p.title) + '</span><span class="rd-proof-n"><b>' + fmt(p.source_subs) +
         '</b> subs</span><span class="rd-proof-v"><b>' + fmt(p.source_views) + "</b> views</span></div>";
