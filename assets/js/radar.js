@@ -1,7 +1,7 @@
 /* Creator Radar sales page (written by Claude).
    1. Checkout: every [data-checkout] button goes to the Stripe Payment Link in config.js (card required, 7-day trial).
    2. Price: founding $9 while radarCheckout.foundingOpen is true, otherwise $19.
-   3. Picks: renders the inbox preview, the free sample and the locked cards from radar/data/latest.json
+   3. Picks: renders the hero pick, proof rows, the free sample and the locked cards from radar/data/latest.json
       (format written by the daily Radar run). The HTML already holds a good copy if the file can't load.
    4. Feedback: Save / Not for me / I made it on the sample, posted to the Netlify form "radar-feedback". */
 (function () {
@@ -78,16 +78,32 @@
     edition = data.edition || edition;
     $$("[data-edition-long]").forEach(function (n) { n.textContent = longDate(edition); });
 
+    $$("[data-scanned]").forEach(function (n) { if (data.videos_scanned) n.textContent = fmt(data.videos_scanned); });
     var top = picks.slice(0, 3);
-    $("#inbox-list").innerHTML = top.map(function (p, i) {
-      return '<li><span class="rd-n">' + (i + 1) + '</span><span class="rd-t">' + esc(p.title) +
-        '</span><span class="badge ' + badgeClass(p.trust_badge) + '">' + esc(p.trust_badge || "Unverified") + "</span></li>";
-    }).join("");
 
-    // Free sample: the strongest breakout among the day's picks (views ÷ channel subscribers).
-    var scored = picks.filter(function (p) { return p.source_views && p.source_subs && p.trust_badge !== "Likely false"; });
+    // Breakouts: views divided by channel subscribers. Leave out "Skip" picks and debunks.
+    var scored = picks.filter(function (p) {
+      return p.source_views && p.source_subs && p.trust_badge !== "Likely false" && !/^skip\b/i.test(p.title);
+    });
     scored.sort(function (a, b) { return b.source_views / b.source_subs - a.source_views / a.source_subs; });
     var s = scored[0] || top[0];
+
+    // Hero: the day's strongest breakout, in one glance.
+    if (s.source_views && s.source_subs) {
+      $("#hp-title").textContent = s.title;
+      $("#hp-subs").textContent = fmt(s.source_subs);
+      $("#hp-views").textContent = fmt(s.source_views);
+      $("#hp-comp").textContent = s.competition || "";
+      $("#hp-sugg").textContent = s.suggested_title || "";
+      var hb = $("#hp-badge"); hb.className = "badge " + badgeClass(s.trust_badge); hb.textContent = s.trust_badge || "Unverified";
+    }
+    // Proof rows: the next 3 breakouts.
+    var proof = scored.slice(1, 4);
+    if (proof.length === 3) $("#proof-list").innerHTML = proof.map(function (p) {
+      return '<div class="rd-proof-row"><span class="rd-proof-t">' + esc(p.title) + '</span><span class="rd-proof-n"><b>' + fmt(p.source_subs) +
+        '</b> subs</span><span class="rd-proof-v"><b>' + fmt(p.source_views) + "</b> views</span></div>";
+    }).join("");
+
     var card = $("#sample-pick");
     card.dataset.card = slug(s.title);
     function set(f, v) { var n = $('[data-f="' + f + '"]', card); if (n) n.textContent = v || ""; }
