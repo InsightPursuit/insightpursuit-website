@@ -50,7 +50,7 @@
     "hook_line": "In GTA 6, you can't sell every animal you shoot anymore… (Part 2) #gta6 #gta5",
     "hook_type": [
      "contrarian",
-     "curiosity gap"
+     "comparison"
     ],
     "first_second": "not checked",
     "shape": "0:55 long",
@@ -103,7 +103,7 @@
    "hook": {
     "hook_line": "Never Call Yasmani Before Your First Bank in GTA 6",
     "hook_type": [
-     "warning"
+     "warning / urgency"
     ],
     "first_second": "not checked",
     "shape": "1:04 long",
@@ -156,8 +156,8 @@
    "hook": {
     "hook_line": "The FASTEST Way to Fix Your Criminal Profile in GTA 6",
     "hook_type": [
-     "how-to",
-     "ranking / versus"
+     "bold claim",
+     "teacher (how-to)"
     ],
     "first_second": "not checked",
     "shape": "8:07 long",
@@ -203,13 +203,14 @@
    "hook": {
     "hook_line": "GTA 5 vs GTA 6: How Long It Takes To FLY Across The Map!",
     "hook_type": [
-     "ranking / versus"
+     "comparison",
+     "experiment"
     ],
     "first_second": "not checked",
     "shape": "0:18 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -248,13 +249,13 @@
    "hook": {
     "hook_line": "\"You're Escaping Heists WRONG in GTA 6!\"  #gta6",
     "hook_type": [
-     "unlabelled"
+     "contrarian"
     ],
     "first_second": "not checked",
     "shape": "1:05 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -293,13 +294,14 @@
    "hook": {
     "hook_line": "GTA 6: The 8 BEST Cars And What They Really Cost",
     "hook_type": [
-     "ranking / versus"
+     "list",
+     "bold claim"
     ],
     "first_second": "not checked",
     "shape": "7:35 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -338,13 +340,14 @@
    "hook": {
     "hook_line": "beers are OP in GTA 6 ✌😭 #gta6 #gtavi",
     "hook_type": [
-     "unlabelled"
+     "bold claim",
+     "humor"
     ],
     "first_second": "not checked",
     "shape": "0:42 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -390,13 +393,14 @@
    "hook": {
     "hook_line": "GTA 6's Music Licenses EXPIRE",
     "hook_type": [
-     "unlabelled"
+     "bold claim",
+     "warning / urgency"
     ],
     "first_second": "not checked",
     "shape": "0:46 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -443,13 +447,13 @@
    "hook": {
     "hook_line": "An NPC Exposed The Secret Society in GTA 6 (Dalton Island Easter Egg)",
     "hook_type": [
-     "secret / hidden"
+     "curiosity gap"
     ],
     "first_second": "not checked",
     "shape": "30:13 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -486,13 +490,13 @@
    "hook": {
     "hook_line": "Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭",
     "hook_type": [
-     "unlabelled"
+     "experiment"
     ],
     "first_second": "not checked",
     "shape": "0:22 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   }
  ]
