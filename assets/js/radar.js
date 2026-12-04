@@ -74,6 +74,27 @@
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function fmt(n) { return Number(n).toLocaleString("en-US"); }
 
+  // Hooks (from the daily file, 4 Dec on): pick.hook = { hook_line, hook_type[], first_second, shape, ... }.
+  // Top 3 picks show three lines; the others show just the type tag. No hook, nothing shown.
+  function hookTypes(h) {
+    var t = h && h.hook_type; if (!t) return "";
+    return (Array.isArray(t) ? t : [t]).filter(Boolean).join(", ");
+  }
+  function hookLines(h) {
+    if (!h || !h.hook_line) return "";
+    var t = hookTypes(h), out = '<div class="rd-hook"><p><span>Hook</span><b>&ldquo;' + esc(h.hook_line) + '&rdquo;</b>' + (t ? ' <i>(' + esc(t) + ')</i>' : '') + '</p>';
+    if (h.first_second && !/not checked/i.test(h.first_second)) out += '<p><span>First second</span>' + esc(h.first_second) + '</p>';
+    if (h.shape) out += '<p><span>Shape</span>' + esc(h.shape) + '</p>';
+    return out + '</div>';
+  }
+  function hookTag(h) { var t = hookTypes(h); return t ? '<span class="rd-hook-tag">' + esc(t) + '</span>' : ""; }
+  function putHook(parent, html, before) {
+    var old = $(".rd-hook, .rd-hook-tag", parent); if (old) old.remove();
+    if (!html) return;
+    var w = document.createElement("div"); w.innerHTML = html;
+    parent.insertBefore(w.firstChild, before || null);
+  }
+
   function render(data) {
     var picks = (data && data.picks || []).filter(function (p) { return p && p.title; })
       .sort(function (a, b) { return a.rank - b.rank; });
@@ -83,6 +104,7 @@
 
     $$("[data-scanned]").forEach(function (n) { if (data.videos_scanned) n.textContent = fmt(data.videos_scanned); });
     var top = picks.slice(0, 3);
+    function inTop(p) { return top.indexOf(p) !== -1; }
 
     // Breakouts: views divided by channel subscribers. Leave out "Skip" picks and debunks.
     var scored = picks.filter(function (p) {
@@ -102,12 +124,14 @@
       $("#hp-comp").textContent = s.competition || "";
       $("#hp-sugg").textContent = s.suggested_title || "";
       var hb = $("#hp-badge"); hb.className = "badge " + badgeClass(s.trust_badge); hb.textContent = s.trust_badge || "Unconfirmed";
+      var hp = $(".rd-hero-pick"); putHook(hp, inTop(s) ? hookLines(s.hook) : hookTag(s.hook), $(".rd-hp-make", hp));
     }
     // Proof rows: the next 3 breakouts.
     var proof = scored.slice(0, 3);
     if (proof.length === 3) $("#proof-list").innerHTML = proof.map(function (p) {
       return '<div class="rd-proof-row"><span class="rd-proof-t">' + esc(p.title) + '</span><span class="rd-proof-n"><b>' + fmt(p.source_subs) +
-        '</b> subs</span><span class="rd-proof-v"><b>' + fmt(p.source_views) + "</b> views</span></div>";
+        '</b> subs</span><span class="rd-proof-v"><b>' + fmt(p.source_views) + "</b> views</span>" +
+        (hookTag(p.hook) ? '<span class="rd-proof-h">' + hookTag(p.hook) + "</span>" : "") + "</div>";
     }).join("");
 
     var card = $("#sample-pick");
@@ -125,6 +149,7 @@
       stat.innerHTML = "<div><b>" + fmt(s.source_views) + "</b><span>views</span></div><div><b>" + fmt(s.source_subs) +
         "</b><span>channel subscribers</span></div><div><b>" + fmt(Math.round(s.source_views / s.source_subs)) + "×</b><span>breakout</span></div>";
     } else if (s.signal) { stat.className = "rd-stat-text"; stat.textContent = s.signal; }
+    putHook(card, inTop(s) ? hookLines(s.hook) : hookTag(s.hook), $(".rd-dl", card));
     var src = $('[data-f="source"]', card);
     if (s.source_url && /^https:\/\//.test(s.source_url)) src.innerHTML = '<a href="' + esc(s.source_url) + '" target="_blank" rel="noopener">See the video behind this pick ↗</a>';
     else src.hidden = true;
@@ -134,6 +159,7 @@
       var p = locked[i]; if (!p) { c.hidden = true; return; }
       $(".rd-pick-rank b", c).textContent = pad(p.rank);
       $(".rd-lock-t", c).textContent = p.title;
+      putHook(c, hookLines(p.hook), $(".rd-blur", c));
     });
   }
 
