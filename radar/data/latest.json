@@ -46,7 +46,7 @@
     "hook_line": "GTA 6 Map vs Real Florida? 🌴",
     "hook_type": [
      "comparison",
-     "curiosity gap"
+     "question"
     ],
     "first_second": "not checked",
     "shape": "0:38 long",
@@ -103,8 +103,7 @@
    "hook": {
     "hook_line": "N'aide JAMAIS Mattia dans GTA 6 #gta6",
     "hook_type": [
-     "warning / urgency",
-     "choice question"
+     "warning / urgency"
     ],
     "first_second": "not checked",
     "shape": "1:11 long",
@@ -161,7 +160,7 @@
    "hook": {
     "hook_line": "Find One of the Rarest Watches in GTA 6!",
     "hook_type": [
-     "curiosity gap",
+     "bold claim",
      "teacher (how-to)"
     ],
     "first_second": "not checked",
@@ -212,13 +211,14 @@
    "hook": {
     "hook_line": "The ONLY Vehicles You Actually NEED in GTA 6 #gta6 #gta",
     "hook_type": [
-     "unlabelled"
+     "contrarian",
+     "bold claim"
     ],
     "first_second": "not checked",
     "shape": "1:19 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -261,14 +261,14 @@
    "hook": {
     "hook_line": "In GTA 6, you can't shoot a rare animal twice anymore… (Part 3) #gta6 #gta5",
     "hook_type": [
-     "series",
-     "comparison"
+     "contrarian",
+     "series"
     ],
     "first_second": "not checked",
     "shape": "0:50 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -318,13 +318,13 @@
    "hook": {
     "hook_line": "The Bike Glide is in GTA 6",
     "hook_type": [
-     "unlabelled"
+     "comparison"
     ],
     "first_second": "not checked",
     "shape": "1:03 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -367,13 +367,14 @@
    "hook": {
     "hook_line": "Find This Hidden American Flag Easter Egg in GTA 6!",
     "hook_type": [
+     "teacher (how-to)",
      "curiosity gap"
     ],
     "first_second": "not checked",
     "shape": "0:27 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -416,13 +417,14 @@
    "hook": {
     "hook_line": "SOMEONE IS STALKING US IN GTA 6… 😳 #gta6 #easteregg #rockstar #mystery #secret",
     "hook_type": [
-     "curiosity gap"
+     "story in progress",
+     "stress / danger"
     ],
     "first_second": "not checked",
     "shape": "2:30 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -465,13 +467,13 @@
    "hook": {
     "hook_line": "Why GTA 6 Players Are Leaving Lucia in Prison on Purpose",
     "hook_type": [
-     "unlabelled"
+     "curiosity gap"
     ],
     "first_second": "not checked",
     "shape": "1:17 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -514,13 +516,13 @@
    "hook": {
     "hook_line": "NEW GTA 6 ONLINE DETAILS CHANGE EVERYTHING!!😱✅**LEAKED**",
     "hook_type": [
-     "list"
+     "bold claim"
     ],
     "first_second": "not checked",
     "shape": "0:32 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   }
  ]
