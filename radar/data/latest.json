@@ -1,502 +1,526 @@
 {
- "edition": "2026-12-04",
- "videos_scanned": 670,
+ "edition": "2026-12-05",
+ "videos_scanned": 653,
  "featured_rank": 1,
  "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-04T12:24:26+00:00",
+ "observed_at": "2026-12-05T12:24:10Z",
  "picks": [
   {
    "rank": 1,
-   "title": "Show which hunted animals you can sell, and for how much",
-   "what_to_make": "A hunting money guide: where hunting unlocks, who buys the carcasses, which early animals you can't sell yet, and how a one-shot kill pays more than a messy one.",
-   "why_now": "A channel with 904 subscribers got almost 2 million views on \"you can't sell every animal anymore\", and only one other hunting video this week, from a 162,000-subscriber channel.",
-   "competition": "Low. 1 other hunting video in this week's pull (regex \\b(hunt|hunting|animal|pelt|deer|alligator) on titles, minus 2 unrelated \"witch hunt\" and \"easter egg hunter\" hits).",
-   "competition_count": 1,
+   "title": "Compare the GTA 6 map to real Florida, spot by spot",
+   "what_to_make": "A side-by-side: a real Florida place, then its GTA 6 copy. South Beach vs Ocean Beach, Downtown Miami vs Downtown Vice City, the Everglades vs Grassrivers, Lake Okeechobee vs Lake Leonida, the Keys vs the Leonida Keys. 3 or 4 pairs per Short.",
+   "why_now": "A 1,310-subscriber channel got 762,823 views in 41 hours on \"GTA 6 Map vs Real Florida?\". It is the only map-vs-Florida video in this week's pull, and Research saw the same \"game vs real life\" format winning on Instagram yesterday.",
+   "competition": "Very low. 1 video in this week's pull matches regex (florida|real life|real-life).*(map)|map.*(florida|real), and it is the source itself.",
+   "competition_count": 0,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "GameTyrant's guide says hunting opens in Chapter 2 through Killtelligence Provisions, early deer and rabbit can't be sold yet, and clean one-shot kills pay more. Show your own sale screen for the prices.",
+   "trust_note": "GTABase lists the real Florida places behind each Leonida area (3 Oct 2026). Rockstar never says \"Florida\" itself, so say \"based on\" not \"Rockstar confirmed\". Use your own gameplay and your own or free-licence photos.",
    "claims": [
     {
-     "text": "Hunting unlocks in Chapter 2 as Jason through Killtelligence Provisions; early deer and rabbit carcasses cannot be sold yet.",
+     "text": "Leonida areas mirror real Florida places: South Beach -> Ocean Beach, Downtown Miami -> Downtown Vice City, Everglades -> Grassrivers, Florida Keys -> Leonida Keys, Lake Okeechobee -> Lake Leonida, Panama City -> Port Gellhorn.",
      "label": "Verified",
-     "source_url": "https://gametyrant.com/news/how-to-hunt-animals-and-where-to-sell-them-in-gta-6",
-     "source_dated": null,
-     "checked_at": "2026-12-04T12:26:44Z"
-    },
-    {
-     "text": "Clean single-shot kills earn more; extra shots lower the value.",
-     "label": "Verified",
-     "source_url": "https://gametyrant.com/news/how-to-hunt-animals-and-where-to-sell-them-in-gta-6",
-     "source_dated": null,
-     "checked_at": "2026-12-04T12:26:44Z"
+     "source_url": "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations",
+     "source_dated": "2026-10-03",
+     "checked_at": "2026-12-05T12:24:40Z"
     }
    ],
-   "angle": "Open on the sell screen refusing a carcass, then show what DOES sell and the price. 20-40 seconds, one tip per Short, Part 2 the next day.",
-   "suggested_title": "You Can't Sell This Animal in GTA 6 (Do This Instead)",
-   "signal": "Vice Raccoon (904 subscribers) got 1,954,423 views with \"In GTA 6, you can't sell every animal you shoot anymore… (Part 2)\".",
-   "source_url": "https://www.youtube.com/watch?v=Xv_GiPBZkLU",
-   "source_views": 1954423,
-   "source_subs": 904,
+   "angle": "Open already split-screen: real photo left, GTA 6 right. One pair every 2 seconds, end on \"which one is fake?\" to pull comments.",
+   "suggested_title": "Almost Every Place in GTA 6 Is Real (Can You Spot the Fake?)",
+   "signal": "sirteodorthethird (1,310 subscribers) got 762,823 views with \"GTA 6 Map vs Real Florida? 🌴\".",
+   "source_url": "https://www.youtube.com/watch?v=jpMEJAF82DM",
+   "source_views": 762823,
+   "source_subs": 1310,
    "extra_sources": [
-    "https://gametyrant.com/news/how-to-hunt-animals-and-where-to-sell-them-in-gta-6",
-    "https://www.gtabase.com/side-missions/gta-6/hunting"
+    "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations"
    ],
-   "channel_id": "UC9rm8wWbr1E8mK7taCHIYAg",
-   "channel_handle": "@vice.raccoon",
-   "views_read_at": "2026-12-04T12:24:20+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:24+00:00",
+   "channel_id": "UCfTYUBdmxkuhUiowvuJ7uJw",
+   "channel_handle": "@sirteodorthethird",
+   "views_read_at": "2026-12-05T12:24:07Z",
+   "subscribers_read_at": "2026-12-05T12:24:09Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "In GTA 6, you can't sell every animal you shoot anymore… (Part 2) #gta6 #gta5",
+    "hook_line": "GTA 6 Map vs Real Florida? 🌴",
     "hook_type": [
-     "contrarian",
-     "comparison"
+     "comparison",
+     "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "0:55 long",
+    "shape": "0:38 long",
     "sound": null,
     "checked": false,
     "checked_at": null,
-    "source": "Radar daily job (Research to check)"
+    "source": "Research"
    }
   },
   {
    "rank": 2,
-   "title": "Explain when to call Yasmani for bank vaults",
-   "what_to_make": "Explain the bank order: small banks open in Chapter 3 but only give drawers and the back safe; vaults unlock through Yasmani's optional Chapter 4 mission \"That's Where The Money Is...\". Show one vault run and its payout.",
-   "why_now": "A 2,000-subscriber channel got 1.3 million views on \"Never Call Yasmani Before Your First Bank\" in 3.5 days. The other big vault video is a reupload of a streamer.",
-   "competition": "Low. 2 other vault videos this week (regex (yasmani|bank vault|vault)): one streamer reupload, one 82,200-subscriber channel.",
-   "competition_count": 2,
+   "title": "Explain the Mattia choice: help him or refuse",
+   "what_to_make": "Show the VC Baby choice: help Mattia and you rush him to the hospital in time for his baby's birth (and a Professional profile boost if you make it on time); refuse twice and he breaks his leg escaping. No money reward either way.",
+   "why_now": "A French channel with 28,700 subscribers got 672,764 views on \"N'aide JAMAIS Mattia dans GTA 6\" in 64 hours. The only English version is from a 223,000-subscriber channel, so the \"should you?\" question is open for smaller English creators.",
+   "competition": "Low. 2 videos in this week's pull match regex mattia (the source and a 223K-subscriber English channel at 1.74M views).",
+   "competition_count": 1,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "TweakTown reports vaults unlock through Yasmani's Chapter 4 mission and small banks before that only give drawers and the back safe. The $304,380 haul it quotes is one creator's run, so show your own number.",
+   "trust_note": "PC Gamer (30 Nov) walks through both outcomes of the VC Baby mission.",
    "claims": [
     {
-     "text": "Vaults unlock through Yasmani's optional Chapter 4 mission \"That's Where The Money Is...\"; Chapter 3 banks give drawers and the back safe only.",
+     "text": "Helping Mattia leads to the VC Baby mission where you get him to the hospital for the birth; refusing twice skips it and Mattia breaks his leg escaping.",
      "label": "Verified",
-     "source_url": "https://www.tweaktown.com/news/114989/gta-6-money-guide-how-one-bank-vault-run-can-bring-in-300-000-in-marked-bills/index.html",
-     "source_dated": null,
-     "checked_at": "2026-12-04T12:26:44Z"
+     "source_url": "https://pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby",
+     "source_dated": "2026-11-30",
+     "checked_at": "2026-12-05T12:24:30Z"
     },
     {
-     "text": "One vault run netted $304,380 in marked bills.",
-     "label": "Player reports",
-     "source_url": "https://www.tweaktown.com/news/114989/gta-6-money-guide-how-one-bank-vault-run-can-bring-in-300-000-in-marked-bills/index.html",
-     "source_dated": null,
-     "checked_at": "2026-12-04T12:26:44Z"
+     "text": "Neither choice pays money; arriving at the hospital on time counts toward a Professional criminal profile.",
+     "label": "Verified",
+     "source_url": "https://pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby",
+     "source_dated": "2026-11-30",
+     "checked_at": "2026-12-05T12:24:30Z"
     }
    ],
-   "angle": "Open on the vault door swinging open, then say \"don't do this before Chapter 4\". Under 60 seconds.",
-   "suggested_title": "Don't Rob a GTA 6 Bank Until You Do This",
-   "signal": "Lobby Hopper (2,000 subscribers) got 1,314,627 views with \"Never Call Yasmani Before Your First Bank in GTA 6\".",
-   "source_url": "https://www.youtube.com/watch?v=kKWDIImqWXM",
-   "source_views": 1314627,
-   "source_subs": 2000,
+   "angle": "Open on the choice prompt frozen, ask \"help him or not?\", then show both outcomes back to back.",
+   "suggested_title": "Should You Help Mattia in GTA 6? (Both Outcomes)",
+   "signal": "Maoox (28,700 subscribers) got 672,764 views with \"N'aide JAMAIS Mattia dans GTA 6 #gta6\".",
+   "source_url": "https://www.youtube.com/watch?v=IVW-kTBYYdM",
+   "source_views": 672764,
+   "source_subs": 28700,
    "extra_sources": [
-    "https://www.tweaktown.com/news/114989/gta-6-money-guide-how-one-bank-vault-run-can-bring-in-300-000-in-marked-bills/index.html"
+    "https://pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby"
    ],
-   "channel_id": "UC9j87if2vpyr2-GOAJvMUyQ",
-   "channel_handle": "@lobbyhoppergta",
-   "views_read_at": "2026-12-04T12:24:20+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:24+00:00",
+   "channel_id": "UCn1Btd4hth7DUZ7Mg-0cxFA",
+   "channel_handle": "@maoox",
+   "views_read_at": "2026-12-05T12:24:06Z",
+   "subscribers_read_at": "2026-12-05T12:24:10Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "Never Call Yasmani Before Your First Bank in GTA 6",
+    "hook_line": "N'aide JAMAIS Mattia dans GTA 6 #gta6",
     "hook_type": [
-     "warning / urgency"
+     "warning / urgency",
+     "choice question"
     ],
     "first_second": "not checked",
-    "shape": "1:04 long",
+    "shape": "1:11 long",
     "sound": null,
     "checked": false,
     "checked_at": null,
-    "source": "Radar daily job (Research to check)"
+    "source": "Research"
    }
   },
   {
    "rank": 3,
-   "title": "Show how to fix your criminal profile before it's too late",
-   "what_to_make": "Explain the five profile levels (Professional to Irredeemable), where to check yours, and the habits that keep it clean: limb shots, stealth takedowns, leaving civilians alone, clean robberies.",
-   "why_now": "An 804-subscriber channel got 484,000 views on an 8-minute fix guide, and Nick's \"Irredeemable\" clips keep the topic hot. No other plain how-to this week.",
-   "competition": "Low for how-tos. 6 titles match (regex criminal profile|irredeemable|honor), but 4 are streamer clips or endings and 1 is a POV skit; this is the only fix guide.",
-   "competition_count": 5,
+   "title": "Show where to grab the free Kaleidoscope watch",
+   "what_to_make": "A route Short: the Casanova Island mansion (fifth from the left on the north side), in through the back glass door, upstairs left bedroom, watch on the bedside table. Then equip it at a wardrobe so it saves. Works before you finish Chapter 1.",
+   "why_now": "A 12,000-subscriber channel got 728,391 views in 61 hours on \"Find One of the Rarest Watches in GTA 6!\". The only other watch video this week is from a 213,000-subscriber channel.",
+   "competition": "Low. 2 watch videos in this week's pull (regex \\bwatch(es)?\\b|rolex, minus one \"MUST WATCH\" title).",
+   "competition_count": 1,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "Red Bull (3 Dec) lists the five levels, says violence counts most and that Irredeemable is permanent for the playthrough, and shows where to check it on the map.",
+   "trust_note": "Beebom (28 Nov) gives the exact mansion and room. It counts toward the 34 Luxury Watches collectible. No in-game price is published, so don't quote one.",
    "claims": [
     {
-     "text": "Profile levels: Professional, Hardened, Violent, Psycho, Irredeemable; Irredeemable is permanent for that playthrough.",
+     "text": "The Crowex Octane \"Kaleidoscope\" watch sits on a bedside table in the upstairs left bedroom of the fifth mansion from the left on north Casanova Island; enter by the rear glass door; equip at a wardrobe to save it.",
      "label": "Verified",
-     "source_url": "https://www.redbull.com/gb-en/gta-6-criminal-profile-levels-explained",
-     "source_dated": "2026-12-03",
-     "checked_at": "2026-12-04T12:26:44Z"
+     "source_url": "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/",
+     "source_dated": "2026-11-28",
+     "checked_at": "2026-12-05T12:25:30Z"
     },
     {
-     "text": "Limb shots, stealth takedowns, sparing civilians and clean robberies improve it; check it under the map's Jason & Lucia tab.",
+     "text": "It is free and does not require finishing Chapter 1.",
      "label": "Verified",
-     "source_url": "https://www.redbull.com/gb-en/gta-6-criminal-profile-levels-explained",
-     "source_dated": "2026-12-03",
-     "checked_at": "2026-12-04T12:26:44Z"
+     "source_url": "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/",
+     "source_dated": "2026-11-28",
+     "checked_at": "2026-12-05T12:25:30Z"
     }
    ],
-   "angle": "Open on the profile screen reading \"Psycho\", then \"here's how to get out before it locks\". Short: 45 s; long: 8 min with every habit.",
-   "suggested_title": "Fix Your GTA 6 Criminal Profile Before It Locks Forever",
-   "signal": "Firegamer GTA (804 subscribers) got 484,445 views with \"The FASTEST Way to Fix Your Criminal Profile in GTA 6\".",
-   "source_url": "https://www.youtube.com/watch?v=W8vaHc28ALQ",
-   "source_views": 484445,
-   "source_subs": 804,
+   "angle": "Open on the watch on the wrist, then rewind: \"this was free, here is the house\".",
+   "suggested_title": "This Watch Is FREE in GTA 6 (Exact House)",
+   "signal": "Game Record (12,000 subscribers) got 728,391 views with \"Find One of the Rarest Watches in GTA 6!\".",
+   "source_url": "https://www.youtube.com/watch?v=Fbbom6VQg60",
+   "source_views": 728391,
+   "source_subs": 12000,
    "extra_sources": [
-    "https://www.redbull.com/gb-en/gta-6-criminal-profile-levels-explained"
+    "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/"
    ],
-   "channel_id": "UC5AVV4tAgGhFML4njxMBmNA",
-   "channel_handle": "@firegamergta",
-   "views_read_at": "2026-12-04T12:24:20+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:23+00:00",
+   "channel_id": "UCf-MR_1ywpGZygZdE9o3QVQ",
+   "channel_handle": "@itsgamerecord",
+   "views_read_at": "2026-12-05T12:24:08Z",
+   "subscribers_read_at": "2026-12-05T12:24:08Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "The FASTEST Way to Fix Your Criminal Profile in GTA 6",
+    "hook_line": "Find One of the Rarest Watches in GTA 6!",
     "hook_type": [
-     "bold claim",
+     "curiosity gap",
      "teacher (how-to)"
     ],
     "first_second": "not checked",
-    "shape": "8:07 long",
+    "shape": "0:16 long",
     "sound": null,
     "checked": false,
     "checked_at": null,
-    "source": "Radar daily job (Research to check)"
+    "source": "Research"
    }
   },
   {
    "rank": 4,
-   "title": "Time a flight across the map: GTA 5 vs GTA 6",
-   "what_to_make": "Fly the same plane coast to coast in both games with a stopwatch on screen. End on the time difference.",
-   "why_now": "A 6,890-subscriber channel got 1.4 million views on this, and the same channel's follow-up got 494,000. Only 1 other map-size video this week.",
-   "competition": "Low. 3 videos (regex map size|across the map|how big.*map|map.*(bigger|size)), 2 of them from the same channel.",
+   "title": "Rank the getaway trucks for heists",
+   "what_to_make": "Show the trucks that survive police chases: Canis Gunrunner Kamacho (winch, at the Leonida Carrier Warehouse near Balsero), Vapid Caracara 4x4 (Moreau River campsite, needs Chapter 3 to register), Karin Contender (free outside a house in Port Gellhorn). Add the Firebug Dominator as the fast option.",
+   "why_now": "ABTW (15,500 subscribers) got 853,956 views in 39 hours on \"The ONLY Vehicles You Actually NEED\", and Schlayer's \"Why You NEED This Truck For Heists\" hit 1.25 million.",
+   "competition": "Medium. 3 videos in this week's pull: regex (only|best) (vehicles|cars) .*need|vehicles you finds 2, regex truck.*heist|heist.*truck finds 1.",
    "competition_count": 2,
    "disposition": "deliver",
-   "trust_badge": "Official",
-   "trust_note": "Rockstar told Edge magazine (via TweakTown) that Leonida is nearly as big as GTA 4, GTA 5 and RDR2's maps combined; TweakTown says roughly twice GTA 5. No official square-mile figure, so time it yourself.",
+   "trust_badge": "Verified",
+   "trust_note": "GamesFuze getaway guide (4 Dec) gives the locations and the Chapter needed to register each one.",
    "claims": [
     {
-     "text": "Rockstar: Leonida's landmass is nearly as large as GTA 4, GTA 5 and RDR2's playable maps combined; roughly twice GTA 5.",
-     "label": "Official",
-     "source_url": "https://www.tweaktown.com/news/114382/gta-6s-map-is-roughly-twice-gta-5s-and-almost-as-big-as-gta-4-gta-5-and-rdr2-combined/index.html",
-     "source_dated": null,
-     "checked_at": "2026-12-04T12:26:44Z"
+     "text": "Kamacho (winch) is at Leonida Carrier Warehouse near Balsero; Caracara 4x4 at Moreau River campsite (Chapter 3 to register); Contender outside a house in Port Gellhorn; Firebug Dominator in Port Gellhorn, registrable from Chapter 2.",
+     "label": "Verified",
+     "source_url": "https://gamesfuze.com/guides/gta-6-best-getaway-cars-for-robberies-speed-handling-storage/",
+     "source_dated": "2026-12-04",
+     "checked_at": "2026-12-05T12:25:40Z"
     }
    ],
-   "angle": "Split screen, both planes take off at once, timer running. 20-30 seconds.",
-   "suggested_title": "GTA 5 vs GTA 6: How Long to Fly Across the Map?",
-   "signal": "VicePulse (6,890 subscribers) got 1,399,318 views with \"GTA 5 vs GTA 6: How Long It Takes To FLY Across The Map!\".",
-   "source_url": "https://www.youtube.com/watch?v=LpFhBYSSd6U",
-   "source_views": 1399318,
-   "source_subs": 6890,
+   "angle": "Open mid-chase in the truck taking a hit and not stopping; then \"here are the 3 trucks and where they are\".",
+   "suggested_title": "Stop Using Sports Cars for GTA 6 Heists (Use These)",
+   "signal": "ABTW (15,500 subscribers) got 853,956 views with \"The ONLY Vehicles You Actually NEED in GTA 6 #gta6 #gta\".",
+   "source_url": "https://www.youtube.com/watch?v=pME9TRzaIeM",
+   "source_views": 853956,
+   "source_subs": 15500,
    "extra_sources": [
-    "https://www.tweaktown.com/news/114382/gta-6s-map-is-roughly-twice-gta-5s-and-almost-as-big-as-gta-4-gta-5-and-rdr2-combined/index.html"
+    "https://gamesfuze.com/guides/gta-6-best-getaway-cars-for-robberies-speed-handling-storage/"
    ],
-   "channel_id": "UC0x6S18IiuQnyRPDdYSfRjg",
-   "channel_handle": "@vicenpulse",
-   "views_read_at": "2026-12-04T12:24:21+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:24+00:00",
+   "channel_id": "UCWf1xmM1wu3Uagt4bpg4jpg",
+   "channel_handle": "@abtw",
+   "views_read_at": "2026-12-05T12:24:07Z",
+   "subscribers_read_at": "2026-12-05T12:24:08Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "GTA 5 vs GTA 6: How Long It Takes To FLY Across The Map!",
+    "hook_line": "The ONLY Vehicles You Actually NEED in GTA 6 #gta6 #gta",
     "hook_type": [
-     "comparison",
-     "experiment"
+     "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "0:18 long",
+    "shape": "1:19 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
    }
   },
   {
    "rank": 5,
-   "title": "Show the right way to escape after a heist",
-   "what_to_make": "Show the getaway after a vault alarm: what to do in the first 30 seconds, where to switch cars, and how to break line of sight.",
-   "why_now": "An 8,450-subscriber channel got 1.4 million views on \"You're Escaping Heists WRONG\", and it's the only escape guide in this week's pull.",
-   "competition": "Very low. 1 video (regex escap\\w* heist|after heist|lose cops|lose police).",
-   "competition_count": 0,
+   "title": "Teach the one-shot pristine kill for more hunting cash",
+   "what_to_make": "Follow-up to yesterday's hunting pick: one clean head or heart shot with the right rifle = Pristine; extra shots lower the grade; wrong rifle or a car kill = Bret refuses it. Show the grade on the sale screen.",
+   "why_now": "Still growing: Vice Raccoon's Part 3 \"you can't shoot a rare animal twice anymore\" got 587,504 views in 67 hours on a 1,020-subscriber channel, and Part 2 rose from 1.95M to 2.09M since yesterday.",
+   "competition": "Low. 5 videos match regex animal|hunt; 2 are this creator's own series and 2 are unrelated (\"witch hunt\", \"easter egg hunter\"), leaving 1 rival (162K-subscriber channel).",
+   "competition_count": 1,
    "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "A creator quoted by TweakTown says police arrive about 30 seconds after the vault alarm. That's one player's timing, so time your own run on screen.",
+   "trust_badge": "Verified",
+   "trust_note": "GameBoost (27 Nov) explains Pristine / Good / Ruined grades and that each extra round lowers the grade. Use your own sale screen for prices.",
    "claims": [
     {
-     "text": "Police arrive about 30 seconds after the vault alarm.",
-     "label": "Player reports",
-     "source_url": "https://www.tweaktown.com/news/114989/gta-6-money-guide-how-one-bank-vault-run-can-bring-in-300-000-in-marked-bills/index.html",
-     "source_dated": null,
-     "checked_at": "2026-12-04T12:26:44Z"
+     "text": "A pristine kill needs one clean head or heart shot with a rifle suited to the animal; each extra round lowers the grade; wrong rifle or a vehicle kill ruins it and Bret refuses it.",
+     "label": "Verified",
+     "source_url": "https://gameboost.com/blog/gta-6-pristine-kills-hunting-weapons",
+     "source_dated": "2026-11-27",
+     "checked_at": "2026-12-05T12:25:45Z"
     }
    ],
-   "angle": "Open on the alarm going off and a 30-second timer appearing. 30-50 seconds.",
-   "suggested_title": "You Have 30 Seconds After a GTA 6 Vault Alarm",
-   "signal": "D_Los1 (8,450 subscribers) got 1,419,199 views with \"\"You're Escaping Heists WRONG in GTA 6!\"\".",
-   "source_url": "https://www.youtube.com/watch?v=flSWZ8N3DGk",
-   "source_views": 1419199,
-   "source_subs": 8450,
+   "angle": "Open on the second shot ruining the grade, then show the one-shot version paying more.",
+   "suggested_title": "Never Shoot an Animal Twice in GTA 6 (Here's Why)",
+   "signal": "Vice Raccoon (1,020 subscribers) got 587,504 views with \"In GTA 6, you can't shoot a rare animal twice anymore… (Part 3) #gta6 #gta5\".",
+   "source_url": "https://www.youtube.com/watch?v=UDwzDYb4qno",
+   "source_views": 587504,
+   "source_subs": 1020,
    "extra_sources": [
-    "https://www.tweaktown.com/news/114989/gta-6-money-guide-how-one-bank-vault-run-can-bring-in-300-000-in-marked-bills/index.html"
+    "https://gameboost.com/blog/gta-6-pristine-kills-hunting-weapons"
    ],
-   "channel_id": "UCOSd_AM_HWJkpeZRJZVrFZw",
-   "channel_handle": "@d_los1",
-   "views_read_at": "2026-12-04T12:24:21+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:23+00:00",
+   "channel_id": "UC9rm8wWbr1E8mK7taCHIYAg",
+   "channel_handle": "@vice.raccoon",
+   "views_read_at": "2026-12-05T12:24:06Z",
+   "subscribers_read_at": "2026-12-05T12:24:10Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "\"You're Escaping Heists WRONG in GTA 6!\"  #gta6",
+    "hook_line": "In GTA 6, you can't shoot a rare animal twice anymore… (Part 3) #gta6 #gta5",
     "hook_type": [
-     "contrarian"
+     "series",
+     "comparison"
     ],
     "first_second": "not checked",
-    "shape": "1:05 long",
+    "shape": "0:50 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
    }
   },
   {
    "rank": 6,
-   "title": "Rank the most valuable cars and what they cost",
-   "what_to_make": "A ranked list of the cars worth most when you sell them, with the price read off your own screen for each.",
-   "why_now": "A 922-subscriber channel got 682,000 views on an 8-minute car-cost video. Only one other \"best cars\" video this week, from a 1.5M channel.",
-   "competition": "Low. 1 other (regex best cars|expensive car|most valuable car|car.*(cost|price|worth)).",
-   "competition_count": 1,
+   "title": "Show the bike glide trick from GTA 5 working in GTA 6",
+   "what_to_make": "Film the bike glide yourself: GTA 5 clip 2 seconds, then the same move in GTA 6. Only post it if you can repeat it on your own copy.",
+   "why_now": "Drifty (19,200 subscribers) got 3,025,424 views in 38 hours on \"The Bike Glide is in GTA 6\", and Research logged an Instagram reel on the same move at 394K likes in a day.",
+   "competition": "Very low. 1 video in this week's pull matches regex glide (the source).",
+   "competition_count": 0,
    "disposition": "deliver",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "GuruGamer (21 Nov) lists Pegassi Infernus '96 at $17,160 sell value as the top car, but calls its numbers early scans still being catalogued. Show each price in your own game.",
+   "trust_badge": "Player reports",
+   "trust_note": "Shown by several players (YouTube + Instagram) but no guide documents it yet. GTABase's driving tips (22 Nov) don't mention it. Test before you post.",
    "claims": [
     {
-     "text": "Pegassi Infernus '96 is the highest-value car at $17,160 sell value.",
+     "text": "The GTA 5 bike glide move works in GTA 6.",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=g8C4MlEa6_M",
+     "source_dated": null,
+     "checked_at": "2026-12-05T12:24:10Z"
+    },
+    {
+     "text": "Official-style guides do not document a bike glide (GTABase driving tips cover only bike kicks).",
      "label": "Unconfirmed",
-     "source_url": "https://gurugamer.com/pc-console/top-10-highest-value-cars-in-gta-6-and-what-they-actually-cost-27605",
-     "source_dated": "2026-11-21",
-     "checked_at": "2026-12-04T12:26:44Z"
+     "source_url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "source_dated": "2026-11-22",
+     "checked_at": "2026-12-05T12:24:35Z"
     }
    ],
-   "angle": "Open on the most expensive car and its price tag, count down to it in long form. Short: top 3 only.",
-   "suggested_title": "The Most Valuable Cars in GTA 6 (Real Prices)",
-   "signal": "Survitt Studios (922 subscribers) got 682,040 views with \"GTA 6: The 8 BEST Cars And What They Really Cost\".",
-   "source_url": "https://www.youtube.com/watch?v=JyXlCxt2fX4",
-   "source_views": 682040,
-   "source_subs": 922,
+   "angle": "Open with the bike already mid-glide in GTA 6, cut to GTA 5, loop.",
+   "suggested_title": "The GTA 5 Bike Glide Still Works in GTA 6",
+   "signal": "Drifty (19,200 subscribers) got 3,025,424 views with \"The Bike Glide is in GTA 6\".",
+   "source_url": "https://www.youtube.com/watch?v=g8C4MlEa6_M",
+   "source_views": 3025424,
+   "source_subs": 19200,
    "extra_sources": [
-    "https://gurugamer.com/pc-console/top-10-highest-value-cars-in-gta-6-and-what-they-actually-cost-27605"
+    "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips"
    ],
-   "channel_id": "UCfJCVluL33Ri5Rpklj4SHQQ",
-   "channel_handle": "@survittstudios",
-   "views_read_at": "2026-12-04T12:24:19+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:23+00:00",
+   "channel_id": "UC1dNe7FrJ9L911BQkybie5Q",
+   "channel_handle": "@driftyonline",
+   "views_read_at": "2026-12-05T12:24:06Z",
+   "subscribers_read_at": "2026-12-05T12:24:09Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "GTA 6: The 8 BEST Cars And What They Really Cost",
+    "hook_line": "The Bike Glide is in GTA 6",
     "hook_type": [
-     "list",
-     "bold claim"
+     "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "7:35 long",
+    "shape": "1:03 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
    }
   },
   {
    "rank": 7,
-   "title": "Test what drinking beer actually does",
-   "what_to_make": "Drink one beer at a time and show what changes: vision, walking, driving, the Focus meter. Then sleep it off.",
-   "why_now": "\"beers are OP in GTA 6\" got 2.3 million views on a 4,650-subscriber channel, and a 170,000-subscriber channel got 3.8 million on the same idea.",
-   "competition": "Medium. 3 other drink videos (regex \\b(beer|drunk|drink|alcohol)), one with 3.8M views.",
-   "competition_count": 3,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "The Games Wiki (updated 1 Dec) lists blurry vision, staggering, bad driving and a draining Focus meter, and no combat buff; the page says it is incomplete and AI-assisted. \"OP\" is not shown anywhere. Test it on camera before claiming anything.",
-   "claims": [
-    {
-     "text": "Drinking causes blurred vision, staggering, erratic driving and drains Focus; sleeping clears it; no buff listed.",
-     "label": "Unconfirmed",
-     "source_url": "https://thegameswiki.com/gta6/wiki/drinking-and-getting-drunk",
-     "source_dated": "2026-12-01",
-     "checked_at": "2026-12-04T12:26:44Z"
-    }
-   ],
-   "angle": "Hold until you've tested it. If you do: open mid-stagger, then the count.",
-   "suggested_title": "I Tested If Beer Is OP in GTA 6",
-   "signal": "The Gaming Toad (4,650 subscribers) got 2,283,667 views with \"beers are OP in GTA 6 ✌😭\".",
-   "source_url": "https://www.youtube.com/watch?v=EqxTeWdBMuE",
-   "source_views": 2283667,
-   "source_subs": 4650,
-   "extra_sources": [
-    "https://thegameswiki.com/gta6/wiki/drinking-and-getting-drunk"
-   ],
-   "channel_id": "UC9UsleD9_amaoF7qc6fEHSw",
-   "channel_handle": "@therealgamingtoad",
-   "views_read_at": "2026-12-04T12:24:21+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:25+00:00",
-   "query_set_id": "collector-v1-24q",
-   "hook": {
-    "hook_line": "beers are OP in GTA 6 ✌😭 #gta6 #gtavi",
-    "hook_type": [
-     "bold claim",
-     "humor"
-    ],
-    "first_second": "not checked",
-    "shape": "0:42 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title, labels corrected by Research"
-   }
-  },
-  {
-   "rank": 8,
-   "title": "Explain the music license risk, carefully",
-   "what_to_make": "Explain why old GTA games lost songs (licenses run out) and why GTA 6's original tracks are safer, without saying any GTA 6 song is being removed.",
-   "why_now": "A 2,490-subscriber channel got 1.25 million views on \"GTA 6's Music Licenses EXPIRE\". It's the only video on it.",
-   "competition": "None. 1 video, the source (regex (music|song|radio).*(licen|expire|remov)|licen).",
+   "title": "Find the hidden American flag easter egg (check first)",
+   "what_to_make": "Hold: confirm the location on your own copy before making it.",
+   "why_now": "Game Record (12,000 subscribers) got 2,240,954 views in 44 hours on \"Find This Hidden American Flag Easter Egg in GTA 6!\".",
+   "competition": "Very low. 1 video in this week's pull matches regex flag (the source).",
    "competition_count": 0,
    "disposition": "hold",
    "trust_badge": "Unconfirmed",
-   "trust_note": "GTA BOOM (15 Nov) notes GTA 4 lost 50+ songs and GTA 5 pulled one, but there is no Rockstar statement that any GTA 6 song will be removed. Don't claim it.",
+   "trust_note": "No easter egg guide we read lists an American flag egg (Dexerto easter egg list, Attack of the Fanboy's Miami details piece). Only the source video shows it.",
    "claims": [
     {
-     "text": "GTA 6 licensed songs will expire and be removed.",
+     "text": "There is a hidden American flag easter egg in GTA 6.",
      "label": "Unconfirmed",
-     "source_url": "https://www.gtaboom.com/how-gta-6-fixes-rockstar-games-problem-with-games-losing-its-music-b380",
-     "source_dated": "2026-11-15",
-     "checked_at": "2026-12-04T12:26:44Z"
-    },
-    {
-     "text": "Earlier GTA games lost licensed songs when licenses ran out (GTA 4 lost 50+).",
-     "label": "Verified",
-     "source_url": "https://www.gtaboom.com/how-gta-6-fixes-rockstar-games-problem-with-games-losing-its-music-b380",
-     "source_dated": "2026-11-15",
-     "checked_at": "2026-12-04T12:26:44Z"
+     "source_url": "https://attackofthefanboy.com/news/a-man-says-that-while-gta-6-replicated-miami-beautifully-his-favorite-detail-is-an-easter-egg-that-he-believes-refers-to-a-2023-incident-with-trump/",
+     "source_dated": "2026-11-21",
+     "checked_at": "2026-12-05T12:25:35Z"
     }
    ],
-   "angle": "Hold. If made, frame it as \"why old GTAs lost songs\".",
-   "suggested_title": "Will GTA 6 Lose Its Songs? (What Happened to GTA 4)",
-   "signal": "GatorDude (2,490 subscribers) got 1,253,585 views with \"GTA 6's Music Licenses EXPIRE\".",
-   "source_url": "https://www.youtube.com/watch?v=B-nPeWCrw-k",
-   "source_views": 1253585,
-   "source_subs": 2490,
+   "angle": "If confirmed: open on the flag, then pull back to show where it is.",
+   "suggested_title": "The Hidden Flag Easter Egg in GTA 6",
+   "signal": "Game Record (12,000 subscribers) got 2,240,954 views with \"Find This Hidden American Flag Easter Egg in GTA 6!\".",
+   "source_url": "https://www.youtube.com/watch?v=18VDYDj-mho",
+   "source_views": 2240954,
+   "source_subs": 12000,
    "extra_sources": [
-    "https://www.gtaboom.com/how-gta-6-fixes-rockstar-games-problem-with-games-losing-its-music-b380"
+    "https://attackofthefanboy.com/news/a-man-says-that-while-gta-6-replicated-miami-beautifully-his-favorite-detail-is-an-easter-egg-that-he-believes-refers-to-a-2023-incident-with-trump/"
    ],
-   "channel_id": "UC6YN8_s21-QjyhxJF2sHX_g",
-   "channel_handle": "@gatordude1097",
-   "views_read_at": "2026-12-04T12:24:22+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:23+00:00",
+   "channel_id": "UCf-MR_1ywpGZygZdE9o3QVQ",
+   "channel_handle": "@itsgamerecord",
+   "views_read_at": "2026-12-05T12:24:06Z",
+   "subscribers_read_at": "2026-12-05T12:24:08Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "GTA 6's Music Licenses EXPIRE",
-    "hook_type": [
-     "bold claim",
-     "warning / urgency"
-    ],
-    "first_second": "not checked",
-    "shape": "0:46 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title, labels corrected by Research"
-   }
-  },
-  {
-   "rank": 9,
-   "title": "Find the \"secret society\" easter egg on Dalton Island",
-   "what_to_make": "Walk to the spot, show the NPC line, and let viewers decide what it means.",
-   "why_now": "An 842-subscriber channel got 205,000 views on a 30-minute video about it, and it is the only one.",
-   "competition": "None. 1 video (regex dalton|secret society).",
-   "competition_count": 0,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "Neither The Loadout's 23 easter eggs (26 Nov) nor PlayDay's list (1 Dec) mentions Dalton Island or a secret society. Find it in your own game before posting.",
-   "claims": [
-    {
-     "text": "An NPC on Dalton Island reveals a secret society.",
-     "label": "Unconfirmed",
-     "source_url": "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
-     "source_dated": "2026-11-26",
-     "checked_at": "2026-12-04T12:27:23Z"
-    },
-    {
-     "text": "Easter egg lists checked do not include it.",
-     "label": "Unconfirmed",
-     "source_url": "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/",
-     "source_dated": "2026-12-01",
-     "checked_at": "2026-12-04T12:27:23Z"
-    }
-   ],
-   "angle": "Hold until found in-game.",
-   "suggested_title": "This GTA 6 NPC Talks About a Secret Society",
-   "signal": "Tracer GTA (842 subscribers) got 204,659 views with \"An NPC Exposed The Secret Society in GTA 6 (Dalton Island Easter Egg)\".",
-   "source_url": "https://www.youtube.com/watch?v=Ir0bVqtHiKk",
-   "source_views": 204659,
-   "source_subs": 842,
-   "extra_sources": [
-    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
-    "https://playday.one/2026/12/01/gta-6-easter-eggs-secrets-hidden-quests/"
-   ],
-   "channel_id": "UCAourbT202jwtNoPhRc5ldA",
-   "channel_handle": "@viceugc",
-   "views_read_at": "2026-12-04T12:24:21+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:24+00:00",
-   "query_set_id": "collector-v1-24q",
-   "hook": {
-    "hook_line": "An NPC Exposed The Secret Society in GTA 6 (Dalton Island Easter Egg)",
+    "hook_line": "Find This Hidden American Flag Easter Egg in GTA 6!",
     "hook_type": [
      "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "30:13 long",
+    "shape": "0:27 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
+   }
+  },
+  {
+   "rank": 8,
+   "title": "Track down the \"someone is stalking us\" mystery (check first)",
+   "what_to_make": "Hold: it may be the \"Immortal Man\" encounter some wikis list, but we could not read a guide that confirms what triggers it.",
+   "why_now": "BTwomey (2,010 subscribers) got 481,561 views in 63 hours on \"SOMEONE IS STALKING US IN GTA 6…\".",
+   "competition": "Low. 2 videos match regex stalk; the other is a 75K-subscriber NPC challenge, not this mystery.",
+   "competition_count": 1,
+   "disposition": "hold",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "Dexerto has an \"Immortal Man\" easter egg page but its text did not load for us; no other source confirms the stalker.",
+   "claims": [
+    {
+     "text": "A hidden character follows the player as an easter egg.",
+     "label": "Unconfirmed",
+     "source_url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/immortal-man-easter-egg/",
+     "source_dated": null,
+     "checked_at": "2026-12-05T12:26:00Z"
+    }
+   ],
+   "angle": "If confirmed: open on the figure in the background of a normal drive.",
+   "suggested_title": "Something Is Following You in GTA 6",
+   "signal": "BTwomey (2,010 subscribers) got 481,561 views with \"SOMEONE IS STALKING US IN GTA 6… 😳 #gta6 #easteregg #rockstar #mystery #secret\".",
+   "source_url": "https://www.youtube.com/watch?v=_opGnfUgxMI",
+   "source_views": 481561,
+   "source_subs": 2010,
+   "extra_sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/immortal-man-easter-egg/"
+   ],
+   "channel_id": "UCPe5EMzO5F9IN_O9bfzYQcA",
+   "channel_handle": "@btwomeyyt",
+   "views_read_at": "2026-12-05T12:24:08Z",
+   "subscribers_read_at": "2026-12-05T12:24:09Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "SOMEONE IS STALKING US IN GTA 6… 😳 #gta6 #easteregg #rockstar #mystery #secret",
+    "hook_type": [
+     "curiosity gap"
+    ],
+    "first_second": "not checked",
+    "shape": "2:30 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title"
+   }
+  },
+  {
+   "rank": 9,
+   "title": "Explain why players \"leave Lucia in prison\" (check first)",
+   "what_to_make": "Hold: the story choices we can confirm put Jason, not Lucia, in prison in one ending. Find the exact moment before making it.",
+   "why_now": "Tio Bit (32,500 subscribers) got 2,154,307 views on \"Why GTA 6 Players Are Leaving Lucia in Prison on Purpose\", and NutMeg's skit on the same idea got 1,090,604 in 42 hours.",
+   "competition": "Medium. 5 videos match regex (jail|prison); 2 are on this idea.",
+   "competition_count": 1,
+   "disposition": "hold",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "Digit's endings guide (23 Nov) describes no choice to leave Lucia in prison; it describes an ending where Jason stays in prison.",
+   "claims": [
+    {
+     "text": "Players can choose to leave Lucia in prison.",
+     "label": "Unconfirmed",
+     "source_url": "https://www.digit.in/features/gaming/gta-6-endings-explained-all-six-outcomes-and-how-to-get-them.html",
+     "source_dated": "2026-11-23",
+     "checked_at": "2026-12-05T12:24:45Z"
+    }
+   ],
+   "angle": "If confirmed: open on the prison visit choice.",
+   "suggested_title": "What Happens If You Leave Lucia in Prison?",
+   "signal": "Tio Bit (32,500 subscribers) got 2,154,307 views with \"Why GTA 6 Players Are Leaving Lucia in Prison on Purpose\".",
+   "source_url": "https://www.youtube.com/watch?v=3zcnh2R8-hI",
+   "source_views": 2154307,
+   "source_subs": 32500,
+   "extra_sources": [
+    "https://www.digit.in/features/gaming/gta-6-endings-explained-all-six-outcomes-and-how-to-get-them.html"
+   ],
+   "channel_id": "UC7ZBn2ccT30-RO47kEZOdaQ",
+   "channel_handle": "@tiobitt",
+   "views_read_at": "2026-12-05T12:24:07Z",
+   "subscribers_read_at": "2026-12-05T12:24:10Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "Why GTA 6 Players Are Leaving Lucia in Prison on Purpose",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "1:17 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title"
    }
   },
   {
    "rank": 10,
-   "title": "Skip: the Joe Bart \"unlimited money glitch\" reuploads",
-   "what_to_make": "Don't make this. It's a streamer's footage reposted by clip channels, and the glitch is untested.",
-   "why_now": "11 videos this week ride the Joe Bart / unlimited money wave, mostly reuploads.",
-   "competition": "Crowded. 11 videos (regex joe bart|unlimited money).",
-   "competition_count": 11,
+   "title": "Skip: the \"GTA 6 Online leaked details\" videos",
+   "what_to_make": "Skip. These are leak videos; Rockstar has announced no GTA 6 Online details.",
+   "why_now": "Rican (29,500 subscribers) got 1,020,698 views in 27 hours and ByteTalkYT 743,102 in 22 hours on \"leaked\" Online details. Fast, but built on rumors.",
+   "competition": "High. 9 videos match regex online (several are just #gtaonline tags).",
+   "competition_count": 8,
    "disposition": "skip",
    "trust_badge": "Unconfirmed",
-   "trust_note": "No guide we read confirms a working unlimited money glitch, and it's someone else's footage.",
+   "trust_note": "GTABoom: the GTA 6 Online timing comes from a single leaker; neither Rockstar nor Take-Two has confirmed any GTA 6 Online launch details.",
    "claims": [
     {
-     "text": "A working unlimited money glitch exists in GTA 6 (title claim; no guide we read confirms it).",
+     "text": "GTA 6 Online details have leaked (bank jobs, launch timing).",
      "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=N0IKsGjPItQ",
-     "source_dated": "2026-12-01",
-     "checked_at": "2026-12-04T12:24:26Z"
+     "source_url": "https://www.gtaboom.com/gta-6-online-could-launch-before-christmas-087c",
+     "source_dated": "2026-04-18",
+     "checked_at": "2026-12-05T12:26:00Z"
     }
    ],
-   "angle": "Skip.",
-   "suggested_title": "",
-   "signal": "JB4Clips (7,840 subscribers) got 2,486,470 views with \"Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭\".",
-   "source_url": "https://www.youtube.com/watch?v=N0IKsGjPItQ",
-   "source_views": 2486470,
-   "source_subs": 7840,
-   "extra_sources": [],
-   "channel_id": "UCO0dXjjq_AvozHlQu5ahZ9w",
-   "channel_handle": "@jb4clips",
-   "views_read_at": "2026-12-04T12:24:21+00:00",
-   "subscribers_read_at": "2026-12-04T12:24:23+00:00",
+   "angle": "If you cover it, label it a rumor in the first second.",
+   "suggested_title": "(skip)",
+   "signal": "Rican (29,500 subscribers) got 1,020,698 views with \"NEW GTA 6 ONLINE DETAILS CHANGE EVERYTHING!!😱✅**LEAKED**\".",
+   "source_url": "https://www.youtube.com/watch?v=dIu8B2PGUVg",
+   "source_views": 1020698,
+   "source_subs": 29500,
+   "extra_sources": [
+    "https://www.gtaboom.com/gta-6-online-could-launch-before-christmas-087c"
+   ],
+   "channel_id": "UCytAfL1qbkpnGWw-bnEhKFQ",
+   "channel_handle": "@ricanuski",
+   "views_read_at": "2026-12-05T12:24:06Z",
+   "subscribers_read_at": "2026-12-05T12:24:09Z",
    "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-28T12:23:54Z",
+   "window_end": "2026-12-05T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
    "hook": {
-    "hook_line": "Joe Bart Tries the Unlimited Money Glitch in GTA 6! 💰😭",
+    "hook_line": "NEW GTA 6 ONLINE DETAILS CHANGE EVERYTHING!!😱✅**LEAKED**",
     "hook_type": [
-     "experiment"
+     "list"
     ],
     "first_second": "not checked",
-    "shape": "0:22 long",
+    "shape": "0:32 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
    }
   }
  ]
