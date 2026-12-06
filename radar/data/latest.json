@@ -54,8 +54,7 @@
    "hook": {
     "hook_line": "GTA 6’s Secret Final Boss",
     "hook_type": [
-     "curiosity gap",
-     "bold claim"
+     "curiosity gap"
     ],
     "first_second": "not checked",
     "shape": "0:21 long",
@@ -112,7 +111,7 @@
    "hook": {
     "hook_line": "Where to find the immortal NPC and how to take down the unkillable NPC in GTA 6? #gta #gta6",
     "hook_type": [
-     "curiosity gap",
+     "question",
      "teacher (how-to)"
     ],
     "first_second": "not checked",
@@ -163,8 +162,7 @@
    "hook": {
     "hook_line": "Never Give Lucia Steroids in GTA 6",
     "hook_type": [
-     "warning / urgency",
-     "choice question"
+     "warning / urgency"
     ],
     "first_second": "not checked",
     "shape": "1:03 long",
@@ -223,13 +221,14 @@
    "hook": {
     "hook_line": "Just Deleted GTA 6's First-Person Mode",
     "hook_type": [
-     "unlabelled"
+     "bold claim",
+     "story in progress"
     ],
     "first_second": "not checked",
     "shape": "0:25 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -286,7 +285,7 @@
     "shape": "0:53 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -329,13 +328,14 @@
    "hook": {
     "hook_line": "GTA 6 Map vs Real Florida? 🌴",
     "hook_type": [
-     "comparison"
+     "comparison",
+     "question"
     ],
     "first_second": "not checked",
     "shape": "0:38 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -378,13 +378,14 @@
    "hook": {
     "hook_line": "Water Leak Physics - Which is Better? - GTA6",
     "hook_type": [
-     "bold claim"
+     "comparison",
+     "question"
     ],
     "first_second": "not checked",
     "shape": "0:12 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -434,13 +435,14 @@
    "hook": {
     "hook_line": "GTA 6 WHY THIS Is the TRUE CANON ENDING!",
     "hook_type": [
-     "unlabelled"
+     "curiosity gap",
+     "bold claim"
     ],
     "first_second": "not checked",
     "shape": "0:38 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -483,13 +485,14 @@
    "hook": {
     "hook_line": "GTA 6 DLC CONFIRMED!? What It Could Look Like (Map & Story Expansion)",
     "hook_type": [
-     "unlabelled"
+     "bold claim",
+     "question"
     ],
     "first_second": "not checked",
     "shape": "16:03 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -536,7 +539,7 @@
     "shape": "1:55 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   }
  ]
