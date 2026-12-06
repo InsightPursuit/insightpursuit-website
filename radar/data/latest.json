@@ -1,55 +1,64 @@
 {
- "edition": "2026-12-05",
- "videos_scanned": 653,
+ "edition": "2026-12-06",
+ "videos_scanned": 659,
  "featured_rank": 1,
  "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-05T12:24:10Z",
+ "observed_at": "2026-12-06T12:24:13Z",
  "picks": [
   {
    "rank": 1,
-   "title": "Compare the GTA 6 map to real Florida, spot by spot",
-   "what_to_make": "A side-by-side: a real Florida place, then its GTA 6 copy. South Beach vs Ocean Beach, Downtown Miami vs Downtown Vice City, the Everglades vs Grassrivers, Lake Okeechobee vs Lake Leonida, the Keys vs the Leonida Keys. 3 or 4 pairs per Short.",
-   "why_now": "A 1,310-subscriber channel got 762,823 views in 41 hours on \"GTA 6 Map vs Real Florida?\". It is the only map-vs-Florida video in this week's pull, and Research saw the same \"game vs real life\" format winning on Instagram yesterday.",
-   "competition": "Very low. 1 video in this week's pull matches regex (florida|real life|real-life).*(map)|map.*(florida|real), and it is the source itself.",
-   "competition_count": 0,
+   "title": "Show how to find and beat the secret Hell boss",
+   "what_to_make": "Walkthrough of the secret boss fight against The Pretender: the Port Gellhorn garage with the \"Welcome to the Hell hole\" graffiti (one block south of the water tower, best between midnight and 4 AM, from Chapter 2), friendly replies, Steve's van, look into the fire. Then the fight: kill his minions while his bar is black, unload the shotgun when it turns red. End on the rewards: permanent max health, the Hellspawn Comshot 12 shotgun, the Circles of Hell top.",
+   "why_now": "A 2,920-subscriber channel got 439,489 views in 62 hours with \"GTA 6's Secret Final Boss\", and Beans World (22,500 subscribers) got 1,069,817 in 87 hours on the same fight. Two fresh breakouts this week, so the topic is still climbing.",
+   "competition": "Low. 2 other videos in this week's pull match regex (secret|final) boss|pretender|satan|\\bhell\\b (Beans World and SECTION VI).",
+   "competition_count": 2,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "GTABase lists the real Florida places behind each Leonida area (3 Oct 2026). Rockstar never says \"Florida\" itself, so say \"based on\" not \"Rockstar confirmed\". Use your own gameplay and your own or free-licence photos.",
+   "trust_note": "Two guides agree on the location, steps and rewards (guided.news 26 Nov; GTABase). Say \"secret boss\", not \"final boss\": it is a free-roam random event, not the story's last mission.",
    "claims": [
     {
-     "text": "Leonida areas mirror real Florida places: South Beach -> Ocean Beach, Downtown Miami -> Downtown Vice City, Everglades -> Grassrivers, Florida Keys -> Leonida Keys, Lake Okeechobee -> Lake Leonida, Panama City -> Port Gellhorn.",
+     "text": "The Pretender fight starts from a garage in northern Port Gellhorn (one block south of the water tower), late at night, from Chapter 2, via a van ride and \"Look into the fire\".",
      "label": "Verified",
-     "source_url": "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations",
-     "source_dated": "2026-10-03",
-     "checked_at": "2026-12-05T12:24:40Z"
+     "source_url": "https://guided.news/en/guides/gta-6-the-pretender-doom-boss-hellspawn-shotgun/",
+     "source_dated": "2026-11-26",
+     "checked_at": "2026-12-06T12:26:00Z"
+    },
+    {
+     "text": "He is invulnerable while his health bar is black; shoot him when it turns red. Rewards: permanent max health increase, Hellspawn Comshot 12 shotgun, Circles of Hell top, demon tattoos.",
+     "label": "Verified",
+     "source_url": "https://gtabase.com/gta-6/articles/how-to-fight-satan-in-gta-6",
+     "source_dated": null,
+     "checked_at": "2026-12-06T12:26:00Z"
     }
    ],
-   "angle": "Open already split-screen: real photo left, GTA 6 right. One pair every 2 seconds, end on \"which one is fake?\" to pull comments.",
-   "suggested_title": "Almost Every Place in GTA 6 Is Real (Can You Spot the Fake?)",
-   "signal": "sirteodorthethird (1,310 subscribers) got 762,823 views with \"GTA 6 Map vs Real Florida? 🌴\".",
-   "source_url": "https://www.youtube.com/watch?v=jpMEJAF82DM",
-   "source_views": 762823,
-   "source_subs": 1310,
+   "angle": "Open in the burning arena mid-fight, not at the garage. Text: \"GTA 6 has a secret boss\". Show the reward at the end.",
+   "suggested_title": "GTA 6 Has a Secret Boss (and It Gives You Permanent Health)",
+   "signal": "Airsoft Randy Plays (2,920 subscribers) got 439,489 views with \"GTA 6's Secret Final Boss\".",
+   "source_url": "https://www.youtube.com/watch?v=nYLFYfYdQ-k",
+   "source_views": 439489,
+   "source_subs": 2920,
    "extra_sources": [
-    "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations"
+    "https://www.youtube.com/watch?v=Qv9P36bz0rk",
+    "https://guided.news/en/guides/gta-6-the-pretender-doom-boss-hellspawn-shotgun/",
+    "https://gtabase.com/gta-6/articles/how-to-fight-satan-in-gta-6"
    ],
-   "channel_id": "UCfTYUBdmxkuhUiowvuJ7uJw",
-   "channel_handle": "@sirteodorthethird",
-   "views_read_at": "2026-12-05T12:24:07Z",
-   "subscribers_read_at": "2026-12-05T12:24:09Z",
+   "channel_id": "UCOWFh05tX-5u6chPTJxBQ2g",
+   "channel_handle": "@airsoftrandyplays",
+   "views_read_at": "2026-12-06T12:24:07Z",
+   "subscribers_read_at": "2026-12-06T12:24:11Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "GTA 6 Map vs Real Florida? 🌴",
+    "hook_line": "GTA 6’s Secret Final Boss",
     "hook_type": [
-     "comparison",
-     "question"
+     "curiosity gap",
+     "bold claim"
     ],
     "first_second": "not checked",
-    "shape": "0:38 long",
+    "shape": "0:21 long",
     "sound": null,
     "checked": false,
     "checked_at": null,
@@ -58,55 +67,56 @@
   },
   {
    "rank": 2,
-   "title": "Explain the Mattia choice: help him or refuse",
-   "what_to_make": "Show the VC Baby choice: help Mattia and you rush him to the hospital in time for his baby's birth (and a Professional profile boost if you make it on time); refuse twice and he breaks his leg escaping. No money reward either way.",
-   "why_now": "A French channel with 28,700 subscribers got 672,764 views on \"N'aide JAMAIS Mattia dans GTA 6\" in 64 hours. The only English version is from a 223,000-subscriber channel, so the \"should you?\" question is open for smaller English creators.",
-   "competition": "Low. 2 videos in this week's pull match regex mattia (the source and a 223K-subscriber English channel at 1.74M views).",
-   "competition_count": 1,
+   "title": "Show where the unkillable NPC hides and how to survive him",
+   "what_to_make": "Climb the radio tower near Jason's house in Key Lento, grab the sniper rifle and parachute at the top, scope the pedestrians until one looks up and makes a throat-slit gesture. Show that bullets and cars don't stop him, then escape by gliding off the tower while keeping him in view.",
+   "why_now": "A 3,260-subscriber channel got 1,357,511 views in 90 hours with \"Where to find the immortal NPC\". No other immortal-NPC video in this week's pull.",
+   "competition": "Very low. 0 other videos match regex immortal|unkillable|terminator|can.?t (be )?kill.",
+   "competition_count": 0,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "PC Gamer (30 Nov) walks through both outcomes of the VC Baby mission.",
+   "trust_note": "Location and behaviour are in GTABoom's guide (24 Nov). Rockstar hasn't confirmed it is a planned easter egg. A way to kill him (parachute down while he climbs) is only a reader comment, so don't promise a kill.",
    "claims": [
     {
-     "text": "Helping Mattia leads to the VC Baby mission where you get him to the hospital for the birth; refusing twice skips it and Mattia breaks his leg escaping.",
+     "text": "The encounter starts from the radio tower near Jason's house in Key Lento; a sniper rifle and parachute sit at the top; the NPC makes a throat-slit gesture and can't be stopped by bullets or a car.",
      "label": "Verified",
-     "source_url": "https://pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby",
-     "source_dated": "2026-11-30",
-     "checked_at": "2026-12-05T12:24:30Z"
+     "source_url": "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de",
+     "source_dated": "2026-11-24",
+     "checked_at": "2026-12-06T12:26:00Z"
     },
     {
-     "text": "Neither choice pays money; arriving at the hospital on time counts toward a Professional criminal profile.",
-     "label": "Verified",
-     "source_url": "https://pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby",
-     "source_dated": "2026-11-30",
-     "checked_at": "2026-12-05T12:24:30Z"
+     "text": "He can be killed by parachuting down while he climbs the tower.",
+     "label": "Player reports",
+     "source_url": "https://www.notebookcheck.net/GTA-6-has-an-unkillable-NPC-that-hunts-down-players-but-there-might-be-way-to-kill-him.1458771.0.html",
+     "source_dated": "2026-11-24",
+     "checked_at": "2026-12-06T12:27:00Z"
     }
    ],
-   "angle": "Open on the choice prompt frozen, ask \"help him or not?\", then show both outcomes back to back.",
-   "suggested_title": "Should You Help Mattia in GTA 6? (Both Outcomes)",
-   "signal": "Maoox (28,700 subscribers) got 672,764 views with \"N'aide JAMAIS Mattia dans GTA 6 #gta6\".",
-   "source_url": "https://www.youtube.com/watch?v=IVW-kTBYYdM",
-   "source_views": 672764,
-   "source_subs": 28700,
+   "angle": "Open through the sniper scope as he looks up and makes the gesture. Then the chase. Ask \"has anyone killed him?\" to pull comments.",
+   "suggested_title": "Don't Look Through This Scope in GTA 6",
+   "signal": "WeAreRPGGods (3,260 subscribers) got 1,357,511 views with \"Where to find the immortal NPC and how to take down the unkillable NPC in GTA 6?\".",
+   "source_url": "https://www.youtube.com/watch?v=dxejXbRbNos",
+   "source_views": 1357511,
+   "source_subs": 3260,
    "extra_sources": [
-    "https://pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby"
+    "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de"
    ],
-   "channel_id": "UCn1Btd4hth7DUZ7Mg-0cxFA",
-   "channel_handle": "@maoox",
-   "views_read_at": "2026-12-05T12:24:06Z",
-   "subscribers_read_at": "2026-12-05T12:24:10Z",
+   "channel_id": "UCpVnQUiGiakfvmsBkbzzlKw",
+   "channel_handle": "@wearerpggods",
+   "views_read_at": "2026-12-06T12:24:09Z",
+   "subscribers_read_at": "2026-12-06T12:24:12Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "N'aide JAMAIS Mattia dans GTA 6 #gta6",
+    "hook_line": "Where to find the immortal NPC and how to take down the unkillable NPC in GTA 6? #gta #gta6",
     "hook_type": [
-     "warning / urgency"
+     "curiosity gap",
+     "teacher (how-to)"
     ],
     "first_second": "not checked",
-    "shape": "1:11 long",
+    "shape": "0:59 long",
     "sound": null,
     "checked": false,
     "checked_at": null,
@@ -115,56 +125,49 @@
   },
   {
    "rank": 3,
-   "title": "Show where to grab the free Kaleidoscope watch",
-   "what_to_make": "A route Short: the Casanova Island mansion (fifth from the left on the north side), in through the back glass door, upstairs left bedroom, watch on the bedside table. Then equip it at a wardrobe so it saves. Works before you finish Chapter 1.",
-   "why_now": "A 12,000-subscriber channel got 728,391 views in 61 hours on \"Find One of the Rarest Watches in GTA 6!\". The only other watch video this week is from a 213,000-subscriber channel.",
-   "competition": "Low. 2 watch videos in this week's pull (regex \\bwatch(es)?\\b|rolex, minus one \"MUST WATCH\" title).",
-   "competition_count": 1,
+   "title": "Explain the steroids choice in Making Gainz",
+   "what_to_make": "In the Chapter 4 mission Making Gainz, Nate offers Lucia steroids. Accept and she jumps to 5/5 Muscle (defined, not huge) with no health side effect, but you must keep training to hold it. Refuse (or let the prompt time out) and you can still reach 5/5 later through workouts. Tell people: accept if your Muscle is low, skip it if you're already at 4.",
+   "why_now": "A 2,750-subscriber channel got 961,897 views in 84 hours with \"Never Give Lucia Steroids in GTA 6\". Two bigger videos on the same choice also passed 1.2 million, so people are searching it.",
+   "competition": "Medium. 2 other videos match regex steroid|making gainz (gtaducks 1,286,189 views; Dan Allen Gaming 1,236,670).",
+   "competition_count": 2,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "Beebom (28 Nov) gives the exact mansion and room. It counts toward the 34 Luxury Watches collectible. No in-game price is published, so don't quote one.",
+   "trust_note": "GTABase (3 Dec) covers both outcomes. The source video's \"never\" is clickbait: the guide finds no health penalty. Beat the others by showing both outcomes side by side.",
    "claims": [
     {
-     "text": "The Crowex Octane \"Kaleidoscope\" watch sits on a bedside table in the upstairs left bedroom of the fifth mansion from the left on north Casanova Island; enter by the rear glass door; equip at a wardrobe to save it.",
+     "text": "In Making Gainz (Chapter 4) accepting steroids gives Lucia 5/5 Muscle with no health side effect; you must keep training to maintain it; refusing still lets you reach 5/5 through workouts.",
      "label": "Verified",
-     "source_url": "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/",
-     "source_dated": "2026-11-28",
-     "checked_at": "2026-12-05T12:25:30Z"
-    },
-    {
-     "text": "It is free and does not require finishing Chapter 1.",
-     "label": "Verified",
-     "source_url": "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/",
-     "source_dated": "2026-11-28",
-     "checked_at": "2026-12-05T12:25:30Z"
+     "source_url": "https://www.gtabase.com/gta-6/articles/how-to-get-steroids-in-gta-6-and-are-they-worth-it",
+     "source_dated": "2026-12-03",
+     "checked_at": "2026-12-06T12:27:00Z"
     }
    ],
-   "angle": "Open on the watch on the wrist, then rewind: \"this was free, here is the house\".",
-   "suggested_title": "This Watch Is FREE in GTA 6 (Exact House)",
-   "signal": "Game Record (12,000 subscribers) got 728,391 views with \"Find One of the Rarest Watches in GTA 6!\".",
-   "source_url": "https://www.youtube.com/watch?v=Fbbom6VQg60",
-   "source_views": 728391,
-   "source_subs": 12000,
+   "angle": "Open on the prompt frozen: \"Take them or not?\" Then split screen, accept vs refuse.",
+   "suggested_title": "Should Lucia Take the Steroids? (Both Outcomes)",
+   "signal": "Lobby Hopper (2,750 subscribers) got 961,897 views with \"Never Give Lucia Steroids in GTA 6\".",
+   "source_url": "https://www.youtube.com/watch?v=PFhAQPr0rfQ",
+   "source_views": 961897,
+   "source_subs": 2750,
    "extra_sources": [
-    "https://beebom.com/how-to-get-rainbow-rolex-daytona-in-gta-6/"
+    "https://www.gtabase.com/gta-6/articles/how-to-get-steroids-in-gta-6-and-are-they-worth-it"
    ],
-   "channel_id": "UCf-MR_1ywpGZygZdE9o3QVQ",
-   "channel_handle": "@itsgamerecord",
-   "views_read_at": "2026-12-05T12:24:08Z",
-   "subscribers_read_at": "2026-12-05T12:24:08Z",
+   "channel_id": "UC9j87if2vpyr2-GOAJvMUyQ",
+   "channel_handle": "@lobbyhoppergta",
+   "views_read_at": "2026-12-06T12:24:09Z",
+   "subscribers_read_at": "2026-12-06T12:24:11Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "Find One of the Rarest Watches in GTA 6!",
+    "hook_line": "Never Give Lucia Steroids in GTA 6",
     "hook_type": [
-     "bold claim",
-     "teacher (how-to)"
+     "warning / urgency",
+     "choice question"
     ],
     "first_second": "not checked",
-    "shape": "0:16 long",
+    "shape": "1:03 long",
     "sound": null,
     "checked": false,
     "checked_at": null,
@@ -173,356 +176,367 @@
   },
   {
    "rank": 4,
-   "title": "Rank the getaway trucks for heists",
-   "what_to_make": "Show the trucks that survive police chases: Canis Gunrunner Kamacho (winch, at the Leonida Carrier Warehouse near Balsero), Vapid Caracara 4x4 (Moreau River campsite, needs Chapter 3 to register), Karin Contender (free outside a house in Port Gellhorn). Add the Firebug Dominator as the fast option.",
-   "why_now": "ABTW (15,500 subscribers) got 853,956 views in 39 hours on \"The ONLY Vehicles You Actually NEED\", and Schlayer's \"Why You NEED This Truck For Heists\" hit 1.25 million.",
-   "competition": "Medium. 3 videos in this week's pull: regex (only|best) (vehicles|cars) .*need|vehicles you finds 2, regex truck.*heist|heist.*truck finds 1.",
-   "competition_count": 2,
+   "title": "Explain what happened to first-person view",
+   "what_to_make": "GTA 6 has no official first-person mode. Players got stuck in first person through a phone-in-car glitch, and Rockstar's 30 November update removed it (patch note: \"Fixed an issue that resulted in the player being stuck in a first-person view after using the in-game phone\"). Players report a new garage workaround. Show the patch note on screen, then say whether the workaround works for you.",
+   "why_now": "A 15,600-subscriber channel got 5,976,314 views in 119 hours with \"Just Deleted GTA 6's First-Person Mode\". No other first-person video in this week's pull.",
+   "competition": "Very low. 0 other videos match regex first.?person.",
+   "competition_count": 0,
    "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "GamesFuze getaway guide (4 Dec) gives the locations and the Chapter needed to register each one.",
+   "trust_badge": "Official",
+   "trust_note": "The fix is in Rockstar's 30 Nov update notes (quoted by Dexerto). Don't say \"Rockstar deleted a mode\": there never was an official one. The new workaround is only player reports (Notebookcheck 1 Dec).",
    "claims": [
     {
-     "text": "Kamacho (winch) is at Leonida Carrier Warehouse near Balsero; Caracara 4x4 at Moreau River campsite (Chapter 3 to register); Contender outside a house in Port Gellhorn; Firebug Dominator in Port Gellhorn, registrable from Chapter 2.",
-     "label": "Verified",
-     "source_url": "https://gamesfuze.com/guides/gta-6-best-getaway-cars-for-robberies-speed-handling-storage/",
-     "source_dated": "2026-12-04",
-     "checked_at": "2026-12-05T12:25:40Z"
+     "text": "GTA 6 has no official first-person mode; the 30 Nov update fixed the bug that left players stuck in first person after using the phone.",
+     "label": "Official",
+     "source_url": "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/",
+     "source_dated": "2026-11-30",
+     "checked_at": "2026-12-06T12:26:00Z"
+    },
+    {
+     "text": "A new workaround (full garage + personal car) brings first-person back after the fix.",
+     "label": "Player reports",
+     "source_url": "https://www.notebookcheck.net/GTA-6-first-person-mode-is-back-just-a-few-hours-after-the-fix.1464576.0.html",
+     "source_dated": "2026-12-01",
+     "checked_at": "2026-12-06T12:26:00Z"
     }
    ],
-   "angle": "Open mid-chase in the truck taking a hit and not stopping; then \"here are the 3 trucks and where they are\".",
-   "suggested_title": "Stop Using Sports Cars for GTA 6 Heists (Use These)",
-   "signal": "ABTW (15,500 subscribers) got 853,956 views with \"The ONLY Vehicles You Actually NEED in GTA 6 #gta6 #gta\".",
-   "source_url": "https://www.youtube.com/watch?v=pME9TRzaIeM",
-   "source_views": 853956,
-   "source_subs": 15500,
+   "angle": "Open in first person, then the camera snaps out. Text: \"Rockstar removed this\". Patch note as proof.",
+   "suggested_title": "Rockstar Removed First-Person in GTA 6 (Here's Why)",
+   "signal": "PatchedOut (15,600 subscribers) got 5,976,314 views with \"Just Deleted GTA 6's First-Person Mode\".",
+   "source_url": "https://www.youtube.com/watch?v=SwKqP43_whU",
+   "source_views": 5976314,
+   "source_subs": 15600,
    "extra_sources": [
-    "https://gamesfuze.com/guides/gta-6-best-getaway-cars-for-robberies-speed-handling-storage/"
+    "https://www.youtube.com/watch?v=xH51jG_QCDA",
+    "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/",
+    "https://www.notebookcheck.net/GTA-6-first-person-mode-is-back-just-a-few-hours-after-the-fix.1464576.0.html"
    ],
-   "channel_id": "UCWf1xmM1wu3Uagt4bpg4jpg",
-   "channel_handle": "@abtw",
-   "views_read_at": "2026-12-05T12:24:07Z",
-   "subscribers_read_at": "2026-12-05T12:24:08Z",
+   "channel_id": "UChYSMEBHTcIps8Y4Mt4MknQ",
+   "channel_handle": "@patchedout",
+   "views_read_at": "2026-12-06T12:24:08Z",
+   "subscribers_read_at": "2026-12-06T12:24:12Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "The ONLY Vehicles You Actually NEED in GTA 6 #gta6 #gta",
+    "hook_line": "Just Deleted GTA 6's First-Person Mode",
     "hook_type": [
-     "contrarian",
-     "bold claim"
+     "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "1:19 long",
+    "shape": "0:25 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
    }
   },
   {
    "rank": 5,
-   "title": "Teach the one-shot pristine kill for more hunting cash",
-   "what_to_make": "Follow-up to yesterday's hunting pick: one clean head or heart shot with the right rifle = Pristine; extra shots lower the grade; wrong rifle or a car kill = Bret refuses it. Show the grade on the sale screen.",
-   "why_now": "Still growing: Vice Raccoon's Part 3 \"you can't shoot a rare animal twice anymore\" got 587,504 views in 67 hours on a 1,020-subscriber channel, and Part 2 rose from 1.95M to 2.09M since yesterday.",
-   "competition": "Low. 5 videos match regex animal|hunt; 2 are this creator's own series and 2 are unrelated (\"witch hunt\", \"easter egg hunter\"), leaving 1 rival (162K-subscriber channel).",
-   "competition_count": 1,
+   "title": "Dive to the two sea monster wrecks",
+   "what_to_make": "Two underwater easter eggs in one Short: the Kraken (tentacles wrapped around a wreck, southeast of Gloriana Key) and the Leviathan's remains (Bobcat Keys, northwest of Watson Bay). Show where to get scuba gear (Kenton's diving business or the boat at Jason's dock), dive in daylight.",
+   "why_now": "A 5,020-subscriber channel got 324,895 views in 73 hours with \"GTA 6 Hidden Ocean Mysteries and Sea Monsters Revealed\". Nobody else in this week's pull covers it.",
+   "competition": "Very low. 0 other videos match regex kraken|leviathan|sea monster|ocean myster.",
+   "competition_count": 0,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "GameBoost (27 Nov) explains Pristine / Good / Ruined grades and that each extra round lowers the grade. Use your own sale screen for prices.",
+   "trust_note": "Each location comes from a dated guide (NoobFeed 29-30 Nov for the Kraken, Gfinity 2 Dec for the Leviathan). Neither gives a cash reward; say so.",
    "claims": [
     {
-     "text": "A pristine kill needs one clean head or heart shot with a rifle suited to the animal; each extra round lowers the grade; wrong rifle or a vehicle kill ruins it and Bret refuses it.",
+     "text": "The Kraken is on the sea floor southeast of Gloriana Key, wrapped around a wreck; no reward.",
      "label": "Verified",
-     "source_url": "https://gameboost.com/blog/gta-6-pristine-kills-hunting-weapons",
-     "source_dated": "2026-11-27",
-     "checked_at": "2026-12-05T12:25:45Z"
+     "source_url": "https://www.noobfeed.com/articles/gta-6-kraken-easter-egg",
+     "source_dated": "2026-11-30",
+     "checked_at": "2026-12-06T12:27:00Z"
+    },
+    {
+     "text": "The Leviathan remains are at Bobcat Keys, northwest of Watson Bay; scuba gear from Kenton's diving business or the boat at Jason's dock; counts toward Underwater Discovery.",
+     "label": "Verified",
+     "source_url": "https://www.gfinityesports.com/article/gta-6-where-to-find-the-leviathan-giant-sea-monster-easter-egg-location",
+     "source_dated": "2026-12-02",
+     "checked_at": "2026-12-06T12:26:00Z"
     }
    ],
-   "angle": "Open on the second shot ruining the grade, then show the one-shot version paying more.",
-   "suggested_title": "Never Shoot an Animal Twice in GTA 6 (Here's Why)",
-   "signal": "Vice Raccoon (1,020 subscribers) got 587,504 views with \"In GTA 6, you can't shoot a rare animal twice anymore… (Part 3) #gta6 #gta5\".",
-   "source_url": "https://www.youtube.com/watch?v=UDwzDYb4qno",
-   "source_views": 587504,
-   "source_subs": 1020,
+   "angle": "Open underwater with the tentacles already in frame. Text: \"this is in GTA 6\".",
+   "suggested_title": "There Are Sea Monsters in GTA 6 (2 Locations)",
+   "signal": "Verse Gaming (5,020 subscribers) got 324,895 views with \"GTA 6 Hidden Ocean Mysteries and Sea Monsters Revealed\".",
+   "source_url": "https://www.youtube.com/watch?v=JgKgdPH2MOg",
+   "source_views": 324895,
+   "source_subs": 5020,
    "extra_sources": [
-    "https://gameboost.com/blog/gta-6-pristine-kills-hunting-weapons"
+    "https://www.noobfeed.com/articles/gta-6-kraken-easter-egg",
+    "https://www.gfinityesports.com/article/gta-6-where-to-find-the-leviathan-giant-sea-monster-easter-egg-location"
    ],
-   "channel_id": "UC9rm8wWbr1E8mK7taCHIYAg",
-   "channel_handle": "@vice.raccoon",
-   "views_read_at": "2026-12-05T12:24:06Z",
-   "subscribers_read_at": "2026-12-05T12:24:10Z",
+   "channel_id": "UC7xhVAqHVXIIiTkpYLSrxGg",
+   "channel_handle": "@versegaaming",
+   "views_read_at": "2026-12-06T12:24:10Z",
+   "subscribers_read_at": "2026-12-06T12:24:11Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "In GTA 6, you can't shoot a rare animal twice anymore… (Part 3) #gta6 #gta5",
+    "hook_line": "GTA 6 Hidden Ocean Mysteries and Sea Monsters Revealed",
     "hook_type": [
-     "contrarian",
-     "series"
+     "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "0:50 long",
+    "shape": "0:53 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
    }
   },
   {
    "rank": 6,
-   "title": "Show the bike glide trick from GTA 5 working in GTA 6",
-   "what_to_make": "Film the bike glide yourself: GTA 5 clip 2 seconds, then the same move in GTA 6. Only post it if you can repeat it on your own copy.",
-   "why_now": "Drifty (19,200 subscribers) got 3,025,424 views in 38 hours on \"The Bike Glide is in GTA 6\", and Research logged an Instagram reel on the same move at 394K likes in a day.",
-   "competition": "Very low. 1 video in this week's pull matches regex glide (the source).",
+   "title": "Keep riding the GTA 6 map vs real Florida format",
+   "what_to_make": "Yesterday's #1, still growing. Do your own pairs: Ocean Beach vs South Beach, Port Gellhorn vs Panama City, Ambrosia vs Clewiston, Mount Kalaga vs Providence Canyon (Georgia). 3 or 4 pairs per Short.",
+   "why_now": "The source went from 762,823 views yesterday to 1,082,213 today (+42% in a day) on a 1,350-subscriber channel. Still no other map-vs-Florida video this week.",
+   "competition": "Very low. 0 other videos match regex (florida|real life|real-life).*map|map.*(florida|real).",
    "competition_count": 0,
    "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "Shown by several players (YouTube + Instagram) but no guide documents it yet. GTABase's driving tips (22 Nov) don't mention it. Test before you post.",
+   "trust_badge": "Verified",
+   "trust_note": "GTABase lists each real place behind a Leonida area. Rockstar never says \"Florida\", so say \"based on\". Use your own gameplay and free-licence photos. Pick pairs the source didn't use.",
    "claims": [
     {
-     "text": "The GTA 5 bike glide move works in GTA 6.",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=g8C4MlEa6_M",
+     "text": "Leonida areas are based on real places: Ocean Beach = South Beach, Port Gellhorn = Panama City, Ambrosia = Clewiston, Grassrivers = Everglades, Leonida Keys = Florida Keys, Mount Kalaga = Providence Canyon (Georgia).",
+     "label": "Verified",
+     "source_url": "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations",
      "source_dated": null,
-     "checked_at": "2026-12-05T12:24:10Z"
-    },
-    {
-     "text": "Official-style guides do not document a bike glide (GTABase driving tips cover only bike kicks).",
-     "label": "Unconfirmed",
-     "source_url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
-     "source_dated": "2026-11-22",
-     "checked_at": "2026-12-05T12:24:35Z"
+     "checked_at": "2026-12-06T12:27:00Z"
     }
    ],
-   "angle": "Open with the bike already mid-glide in GTA 6, cut to GTA 5, loop.",
-   "suggested_title": "The GTA 5 Bike Glide Still Works in GTA 6",
-   "signal": "Drifty (19,200 subscribers) got 3,025,424 views with \"The Bike Glide is in GTA 6\".",
-   "source_url": "https://www.youtube.com/watch?v=g8C4MlEa6_M",
-   "source_views": 3025424,
-   "source_subs": 19200,
+   "angle": "Open already split-screen, real photo left, GTA 6 right. End on \"which one is fake?\".",
+   "suggested_title": "These GTA 6 Places Are Real (Part 2)",
+   "signal": "sirteodorthethird (1,350 subscribers) got 1,082,213 views with \"GTA 6 Map vs Real Florida? 🌴\".",
+   "source_url": "https://www.youtube.com/watch?v=jpMEJAF82DM",
+   "source_views": 1082213,
+   "source_subs": 1350,
    "extra_sources": [
-    "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips"
+    "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations"
    ],
-   "channel_id": "UC1dNe7FrJ9L911BQkybie5Q",
-   "channel_handle": "@driftyonline",
-   "views_read_at": "2026-12-05T12:24:06Z",
-   "subscribers_read_at": "2026-12-05T12:24:09Z",
+   "channel_id": "UCfTYUBdmxkuhUiowvuJ7uJw",
+   "channel_handle": "@sirteodorthethird",
+   "views_read_at": "2026-12-06T12:24:09Z",
+   "subscribers_read_at": "2026-12-06T12:24:11Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "The Bike Glide is in GTA 6",
+    "hook_line": "GTA 6 Map vs Real Florida? 🌴",
     "hook_type": [
      "comparison"
     ],
     "first_second": "not checked",
-    "shape": "1:03 long",
+    "shape": "0:38 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
    }
   },
   {
    "rank": 7,
-   "title": "Find the hidden American flag easter egg (check first)",
-   "what_to_make": "Hold: confirm the location on your own copy before making it.",
-   "why_now": "Game Record (12,000 subscribers) got 2,240,954 views in 44 hours on \"Find This Hidden American Flag Easter Egg in GTA 6!\".",
-   "competition": "Very low. 1 video in this week's pull matches regex flag (the source).",
-   "competition_count": 0,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "No easter egg guide we read lists an American flag egg (Dexerto easter egg list, Attack of the Fanboy's Miami details piece). Only the source video shows it.",
+   "title": "Run a GTA 6 vs GTA 5 physics test",
+   "what_to_make": "Same action in both games, side by side, under 15 seconds: a water leak, a helicopter landing on water, a car hitting a pole. One test per Short, no talking needed, end on \"which is better?\".",
+   "why_now": "YUMITO (7,920 subscribers) got 308,524 views in 88 hours with a 12-second water-leak test and 124,500 with a helicopter one. Perkovic got 3,362,339 with the same format.",
+   "competition": "Medium. 3 other videos match regex physics (Perkovic 3,362,339; Shaggy Gamerz 565,941; YUMITO's second test).",
+   "competition_count": 3,
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "No factual claim beyond what you film yourself. The view counts are read from YouTube by our collector today.",
    "claims": [
     {
-     "text": "There is a hidden American flag easter egg in GTA 6.",
-     "label": "Unconfirmed",
-     "source_url": "https://attackofthefanboy.com/news/a-man-says-that-while-gta-6-replicated-miami-beautifully-his-favorite-detail-is-an-easter-egg-that-he-believes-refers-to-a-2023-incident-with-trump/",
-     "source_dated": "2026-11-21",
-     "checked_at": "2026-12-05T12:25:35Z"
+     "text": "Short side-by-side physics tests are breaking out this week: YUMITO's 12-second test got 308,524 views from a 7,920-subscriber channel.",
+     "label": "Verified",
+     "source_url": "https://www.youtube.com/watch?v=a9Q5XJdfOiw",
+     "source_dated": "2026-12-02",
+     "checked_at": "2026-12-06T12:24:09Z"
     }
    ],
-   "angle": "If confirmed: open on the flag, then pull back to show where it is.",
-   "suggested_title": "The Hidden Flag Easter Egg in GTA 6",
-   "signal": "Game Record (12,000 subscribers) got 2,240,954 views with \"Find This Hidden American Flag Easter Egg in GTA 6!\".",
-   "source_url": "https://www.youtube.com/watch?v=18VDYDj-mho",
-   "source_views": 2240954,
-   "source_subs": 12000,
+   "angle": "Frame 0 = both screens already mid-action. No intro.",
+   "suggested_title": "GTA 6 vs GTA 5: Water Physics",
+   "signal": "YUMITO (7,920 subscribers) got 308,524 views with \"Water Leak Physics - Which is Better? - GTA6\".",
+   "source_url": "https://www.youtube.com/watch?v=a9Q5XJdfOiw",
+   "source_views": 308524,
+   "source_subs": 7920,
    "extra_sources": [
-    "https://attackofthefanboy.com/news/a-man-says-that-while-gta-6-replicated-miami-beautifully-his-favorite-detail-is-an-easter-egg-that-he-believes-refers-to-a-2023-incident-with-trump/"
+    "https://www.youtube.com/watch?v=dnIpCrOzrTU"
    ],
-   "channel_id": "UCf-MR_1ywpGZygZdE9o3QVQ",
-   "channel_handle": "@itsgamerecord",
-   "views_read_at": "2026-12-05T12:24:06Z",
-   "subscribers_read_at": "2026-12-05T12:24:08Z",
+   "channel_id": "UCwB4RIEW6ECM2rZ3xN0SJog",
+   "channel_handle": "@yumito77",
+   "views_read_at": "2026-12-06T12:24:10Z",
+   "subscribers_read_at": "2026-12-06T12:24:11Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "Find This Hidden American Flag Easter Egg in GTA 6!",
-    "hook_type": [
-     "teacher (how-to)",
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "0:27 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title, labels corrected by Research"
-   }
-  },
-  {
-   "rank": 8,
-   "title": "Track down the \"someone is stalking us\" mystery (check first)",
-   "what_to_make": "Hold: it may be the \"Immortal Man\" encounter some wikis list, but we could not read a guide that confirms what triggers it.",
-   "why_now": "BTwomey (2,010 subscribers) got 481,561 views in 63 hours on \"SOMEONE IS STALKING US IN GTA 6…\".",
-   "competition": "Low. 2 videos match regex stalk; the other is a 75K-subscriber NPC challenge, not this mystery.",
-   "competition_count": 1,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "Dexerto has an \"Immortal Man\" easter egg page but its text did not load for us; no other source confirms the stalker.",
-   "claims": [
-    {
-     "text": "A hidden character follows the player as an easter egg.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/immortal-man-easter-egg/",
-     "source_dated": null,
-     "checked_at": "2026-12-05T12:26:00Z"
-    }
-   ],
-   "angle": "If confirmed: open on the figure in the background of a normal drive.",
-   "suggested_title": "Something Is Following You in GTA 6",
-   "signal": "BTwomey (2,010 subscribers) got 481,561 views with \"SOMEONE IS STALKING US IN GTA 6… 😳 #gta6 #easteregg #rockstar #mystery #secret\".",
-   "source_url": "https://www.youtube.com/watch?v=_opGnfUgxMI",
-   "source_views": 481561,
-   "source_subs": 2010,
-   "extra_sources": [
-    "https://www.dexerto.com/wikis/gta-6/easter-eggs/immortal-man-easter-egg/"
-   ],
-   "channel_id": "UCPe5EMzO5F9IN_O9bfzYQcA",
-   "channel_handle": "@btwomeyyt",
-   "views_read_at": "2026-12-05T12:24:08Z",
-   "subscribers_read_at": "2026-12-05T12:24:09Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "SOMEONE IS STALKING US IN GTA 6… 😳 #gta6 #easteregg #rockstar #mystery #secret",
-    "hook_type": [
-     "story in progress",
-     "stress / danger"
-    ],
-    "first_second": "not checked",
-    "shape": "2:30 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title, labels corrected by Research"
-   }
-  },
-  {
-   "rank": 9,
-   "title": "Explain why players \"leave Lucia in prison\" (check first)",
-   "what_to_make": "Hold: the story choices we can confirm put Jason, not Lucia, in prison in one ending. Find the exact moment before making it.",
-   "why_now": "Tio Bit (32,500 subscribers) got 2,154,307 views on \"Why GTA 6 Players Are Leaving Lucia in Prison on Purpose\", and NutMeg's skit on the same idea got 1,090,604 in 42 hours.",
-   "competition": "Medium. 5 videos match regex (jail|prison); 2 are on this idea.",
-   "competition_count": 1,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "Digit's endings guide (23 Nov) describes no choice to leave Lucia in prison; it describes an ending where Jason stays in prison.",
-   "claims": [
-    {
-     "text": "Players can choose to leave Lucia in prison.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.digit.in/features/gaming/gta-6-endings-explained-all-six-outcomes-and-how-to-get-them.html",
-     "source_dated": "2026-11-23",
-     "checked_at": "2026-12-05T12:24:45Z"
-    }
-   ],
-   "angle": "If confirmed: open on the prison visit choice.",
-   "suggested_title": "What Happens If You Leave Lucia in Prison?",
-   "signal": "Tio Bit (32,500 subscribers) got 2,154,307 views with \"Why GTA 6 Players Are Leaving Lucia in Prison on Purpose\".",
-   "source_url": "https://www.youtube.com/watch?v=3zcnh2R8-hI",
-   "source_views": 2154307,
-   "source_subs": 32500,
-   "extra_sources": [
-    "https://www.digit.in/features/gaming/gta-6-endings-explained-all-six-outcomes-and-how-to-get-them.html"
-   ],
-   "channel_id": "UC7ZBn2ccT30-RO47kEZOdaQ",
-   "channel_handle": "@tiobitt",
-   "views_read_at": "2026-12-05T12:24:07Z",
-   "subscribers_read_at": "2026-12-05T12:24:10Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "Why GTA 6 Players Are Leaving Lucia in Prison on Purpose",
-    "hook_type": [
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "1:17 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title, labels corrected by Research"
-   }
-  },
-  {
-   "rank": 10,
-   "title": "Skip: the \"GTA 6 Online leaked details\" videos",
-   "what_to_make": "Skip. These are leak videos; Rockstar has announced no GTA 6 Online details.",
-   "why_now": "Rican (29,500 subscribers) got 1,020,698 views in 27 hours and ByteTalkYT 743,102 in 22 hours on \"leaked\" Online details. Fast, but built on rumors.",
-   "competition": "High. 9 videos match regex online (several are just #gtaonline tags).",
-   "competition_count": 8,
-   "disposition": "skip",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "GTABoom: the GTA 6 Online timing comes from a single leaker; neither Rockstar nor Take-Two has confirmed any GTA 6 Online launch details.",
-   "claims": [
-    {
-     "text": "GTA 6 Online details have leaked (bank jobs, launch timing).",
-     "label": "Unconfirmed",
-     "source_url": "https://www.gtaboom.com/gta-6-online-could-launch-before-christmas-087c",
-     "source_dated": "2026-04-18",
-     "checked_at": "2026-12-05T12:26:00Z"
-    }
-   ],
-   "angle": "If you cover it, label it a rumor in the first second.",
-   "suggested_title": "(skip)",
-   "signal": "Rican (29,500 subscribers) got 1,020,698 views with \"NEW GTA 6 ONLINE DETAILS CHANGE EVERYTHING!!😱✅**LEAKED**\".",
-   "source_url": "https://www.youtube.com/watch?v=dIu8B2PGUVg",
-   "source_views": 1020698,
-   "source_subs": 29500,
-   "extra_sources": [
-    "https://www.gtaboom.com/gta-6-online-could-launch-before-christmas-087c"
-   ],
-   "channel_id": "UCytAfL1qbkpnGWw-bnEhKFQ",
-   "channel_handle": "@ricanuski",
-   "views_read_at": "2026-12-05T12:24:06Z",
-   "subscribers_read_at": "2026-12-05T12:24:09Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-11-28T12:23:54Z",
-   "window_end": "2026-12-05T12:23:54Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "NEW GTA 6 ONLINE DETAILS CHANGE EVERYTHING!!😱✅**LEAKED**",
+    "hook_line": "Water Leak Physics - Which is Better? - GTA6",
     "hook_type": [
      "bold claim"
     ],
     "first_second": "not checked",
-    "shape": "0:32 long",
+    "shape": "0:12 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title, labels corrected by Research"
+    "source": "auto from title"
+   }
+  },
+  {
+   "rank": 8,
+   "title": "Hold: \"which GTA 6 ending is canon\"",
+   "what_to_make": "If you make it, frame it as your opinion. There are 12 listed endings (driven by criminal profile, relationship, $2M savings and the Méndez choice), and Rockstar has not said which is canon.",
+   "why_now": "A 1,750-subscriber channel got 107,669 views in 31 hours with \"GTA 6 WHY THIS Is the TRUE CANON ENDING!\". Fresh, but crowded.",
+   "competition": "High. 6 other videos match regex canon ending|true ending|best ending|every ending|all endings (RYDOX 1,233,469; Mini-Top 1,042,925; MrWasted 522,745 and more).",
+   "competition_count": 6,
+   "disposition": "hold",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "The ending list is solid (PowerPyx, updated 27 Nov). \"Canon\" is not settled by any source, so we won't feature it.",
+   "claims": [
+    {
+     "text": "GTA 6 has at least 12 listed endings, decided by criminal profile, relationship status, whether savings reached $2 million, and the Méndez choice.",
+     "label": "Verified",
+     "source_url": "https://www.powerpyx.com/gta-6-all-endings/",
+     "source_dated": "2026-11-27",
+     "checked_at": "2026-12-06T12:26:00Z"
+    },
+    {
+     "text": "One specific ending is the canon one.",
+     "label": "Unconfirmed",
+     "source_url": "https://www.powerpyx.com/gta-6-all-endings/",
+     "source_dated": "2026-11-27",
+     "checked_at": "2026-12-06T12:26:00Z"
+    }
+   ],
+   "angle": "Opinion poll format: show two endings, ask which is canon.",
+   "suggested_title": "Which GTA 6 Ending Is Canon? (My Pick)",
+   "signal": "LobadZIP_EDITS (1,750 subscribers) got 107,669 views with \"GTA 6 WHY THIS Is the TRUE CANON ENDING!\".",
+   "source_url": "https://www.youtube.com/watch?v=hCuZLIIR2FE",
+   "source_views": 107669,
+   "source_subs": 1750,
+   "extra_sources": [
+    "https://www.powerpyx.com/gta-6-all-endings/"
+   ],
+   "channel_id": "UCwlrGEgWcUV7-oCGCPuYqmg",
+   "channel_handle": "@lobadzip_edits",
+   "views_read_at": "2026-12-06T12:24:08Z",
+   "subscribers_read_at": "2026-12-06T12:24:11Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 WHY THIS Is the TRUE CANON ENDING!",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "0:38 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title"
+   }
+  },
+  {
+   "rank": 9,
+   "title": "Skip: the \"GTA 6 DLC confirmed\" videos",
+   "what_to_make": "Don't make it as news. Rockstar has not confirmed story DLC; the \"sideways expansion\" idea comes from reporting, not an announcement.",
+   "why_now": "SECTION VI (7,250 subscribers) got 277,955 views in 89 hours with \"GTA 6 DLC CONFIRMED!?\", but the claim isn't true yet.",
+   "competition": "High. 4 other videos match regex \\bdlc\\b|expansion (jacobweeby 2,699,408; TGG 1,034,992; TmarTn2 692,545; gameranx 473,606).",
+   "competition_count": 4,
+   "disposition": "skip",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "Gfinity (30 Nov): \"we don't have official confirmation\". Calling it confirmed would cost you trust.",
+   "claims": [
+    {
+     "text": "Rockstar has confirmed GTA 6 story DLC.",
+     "label": "Unconfirmed",
+     "source_url": "https://www.gfinityesports.com/article/gta-6-sideways-expansion-explained-everything-we-know",
+     "source_dated": "2026-11-30",
+     "checked_at": "2026-12-06T12:27:00Z"
+    }
+   ],
+   "angle": "If you must: \"Is GTA 6 DLC real? Here's what's actually known.\"",
+   "suggested_title": "Is GTA 6 DLC Confirmed? (What We Actually Know)",
+   "signal": "SECTION VI (7,250 subscribers) got 277,955 views with \"GTA 6 DLC CONFIRMED!? What It Could Look Like (Map & Story Expansion)\".",
+   "source_url": "https://www.youtube.com/watch?v=fNeWYA2sZrQ",
+   "source_views": 277955,
+   "source_subs": 7250,
+   "extra_sources": [
+    "https://www.gfinityesports.com/article/gta-6-sideways-expansion-explained-everything-we-know"
+   ],
+   "channel_id": "UCTVYaQJd4YZUuP3FonfvNcQ",
+   "channel_handle": "@sectionvi",
+   "views_read_at": "2026-12-06T12:24:08Z",
+   "subscribers_read_at": "2026-12-06T12:24:11Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 DLC CONFIRMED!? What It Could Look Like (Map & Story Expansion)",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "16:03 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title"
+   }
+  },
+  {
+   "rank": 10,
+   "title": "Skip: \"unlimited money glitch after patch\" videos",
+   "what_to_make": "Don't chase it. 13 other money-glitch videos this week, mostly Joe Bart clip reuploads, and we found no guide confirming a working glitch after the 30 Nov update.",
+   "why_now": "OiAvogadro (39,400 subscribers) got 672,332 views in 108 hours, but the topic is saturated and unproven.",
+   "competition": "Very high. 13 other videos match regex money glitch|unlimited money.",
+   "competition_count": 13,
+   "disposition": "skip",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "No source we read confirms a working unlimited money glitch after the patch. Clip reuploads dominate the topic.",
+   "claims": [
+    {
+     "text": "An unlimited money glitch still works after the latest patch.",
+     "label": "Unconfirmed",
+     "source_url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
+     "source_dated": "2026-12-01",
+     "checked_at": "2026-12-06T12:24:09Z"
+    }
+   ],
+   "angle": "None. Make a verified money method instead.",
+   "suggested_title": "(skip)",
+   "signal": "OiAvogadro (39,400 subscribers) got 672,332 views with \"NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑\".",
+   "source_url": "https://www.youtube.com/watch?v=kZ9OWQ2ao_A",
+   "source_views": 672332,
+   "source_subs": 39400,
+   "extra_sources": [],
+   "channel_id": "UCss_BuzAEiI3xXFJFLoNJgQ",
+   "channel_handle": "@oiavogadro",
+   "views_read_at": "2026-12-06T12:24:08Z",
+   "subscribers_read_at": "2026-12-06T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-11-29T12:23:54Z",
+   "window_end": "2026-12-06T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "NEW GTA 6 Unlimited Money Glitch - AFTER PATCH🤑 #GTA6",
+    "hook_type": [
+     "bold claim"
+    ],
+    "first_second": "not checked",
+    "shape": "1:55 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title"
    }
   }
  ]
