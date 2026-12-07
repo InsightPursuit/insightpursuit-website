@@ -163,6 +163,31 @@
     });
   }
 
+  /* ---------- Hook of the week (Research writes data/hook-of-the-week.json weekly) ---------- */
+  function renderHookWeek(w) {
+    var sec = document.getElementById("hook-week");
+    if (!sec || !w || !w.hook_type || !w.formula) return;
+    var ex = (w.examples || []).filter(function (e) { return e && e.title && e.views && e.subs; }).slice(0, 3);
+    if (!ex.length) return;
+    $(".rd-hw-type", sec).textContent = "\u201c" + w.hook_type + "\u201d" + (w.week ? " \u00b7 " + w.week : "");
+    $(".rd-hw-hook", sec).textContent = w.hook || "";
+    $(".rd-hw-why", sec).textContent = w.why || "";
+    $(".rd-hw-formula b", sec).textContent = w.formula;
+    // Our own result shows only once it has real numbers.
+    var own = w.own_result, ownEl = $(".rd-hw-own", sec);
+    if (own && own.text && (own.views || own.before || own.after)) { ownEl.textContent = own.text; ownEl.hidden = false; }
+    $(".rd-hw-ex", sec).innerHTML = ex.map(function (e) {
+      var t = esc(e.title), link = /^https:\/\//.test(e.url || "") ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + t + " \u2197</a>" : t;
+      return '<div class="rd-hw-row"><span class="rd-hw-t">' + link + '</span><span class="rd-proof-n"><b>' + fmt(e.subs) +
+        '</b> subs</span><span class="rd-proof-v"><b>' + fmt(e.views) + "</b> views</span></div>";
+    }).join("");
+    sec.hidden = false;
+  }
+  fetch("data/hook-of-the-week.json", { cache: "no-cache" })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(renderHookWeek)
+    .catch(function () { /* block stays hidden */ });
+
   fetch("data/latest.json", { cache: "no-cache" })
     .then(function (r) { return r.ok ? r.json() : null; })
     .then(function (d) { if (d) render(d); })
