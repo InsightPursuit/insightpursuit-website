@@ -55,7 +55,8 @@
    "hook": {
     "hook_line": "My New Favorite Thing To Do... #gta #gtavi #gta6 #carrestoration #grandtheftauto",
     "hook_type": [
-     "curiosity gap"
+     "curiosity gap",
+     "story in progress"
     ],
     "first_second": "not checked",
     "shape": "1:18 long",
@@ -121,7 +122,7 @@
     "hook_line": "GTA 6 freezes your money in chapter 4 🥶 do these 8 things first #gta #gta6 #grandtheftauto",
     "hook_type": [
      "warning / urgency",
-     "teacher (how-to)"
+     "list"
     ],
     "first_second": "not checked",
     "shape": "1:17 long",
@@ -179,7 +180,8 @@
    "hook": {
     "hook_line": "The Secret to a JACKED Jason in GTA 6 🤫 (I Turned Jason Into a BEAST )",
     "hook_type": [
-     "curiosity gap"
+     "curiosity gap",
+     "result first"
     ],
     "first_second": "not checked",
     "shape": "0:43 long",
@@ -230,13 +232,14 @@
    "hook": {
     "hook_line": "Rockstar Put Super Mario in GTA 6 #gta6 #ps5 #gaming",
     "hook_type": [
-     "unlabelled"
+     "bold claim",
+     "curiosity gap"
     ],
     "first_second": "not checked",
     "shape": "0:18 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -338,14 +341,14 @@
    "hook": {
     "hook_line": "How to Find 4 SECRET Hypercars in GTA 6 #gta6 #tutorial #gaming",
     "hook_type": [
-     "teacher (how-to)",
-     "curiosity gap"
+     "list",
+     "teacher (how-to)"
     ],
     "first_second": "not checked",
     "shape": "0:46 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -386,13 +389,14 @@
    "hook": {
     "hook_line": "How Rockstar Kept the Name GTA 6 Secret From Its Actors",
     "hook_type": [
-     "curiosity gap"
+     "curiosity gap",
+     "story in progress"
     ],
     "first_second": "not checked",
     "shape": "0:31 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -435,13 +439,14 @@
    "hook": {
     "hook_line": "GTA 6 vs the 5 Biggest Maps 🗺️",
     "hook_type": [
-     "comparison"
+     "comparison",
+     "list"
     ],
     "first_second": "not checked",
     "shape": "0:40 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -488,7 +493,7 @@
     "shape": "0:20 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   },
   {
@@ -529,14 +534,14 @@
    "hook": {
     "hook_line": "Which one is correct in GTA 6? Jason & Lucia #shorts #art #gta6",
     "hook_type": [
-     "comparison",
-     "question"
+     "question",
+     "challenge / quiz"
     ],
     "first_second": "not checked",
     "shape": "0:07 long",
     "sound": null,
     "checked": false,
-    "source": "auto from title"
+    "source": "auto from title, labels corrected by Research"
    }
   }
  ]
