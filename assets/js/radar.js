@@ -135,7 +135,14 @@
     }).join("");
 
     var card = $("#sample-pick");
+    // The feedback payload names exactly this card: its edition, rank, video and the
+    // sha256 of the daily file it came from (same digest as creator-radar/delivery). (written by Claude)
     card.dataset.card = slug(s.title);
+    card.dataset.edition = edition;
+    card.dataset.rank = s.rank;
+    card.dataset.videoId = (String(s.source_url || "").match(/(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/) || [])[1] || "";
+    card.dataset.digest = data._digest || "";
+    $$("[data-sample-edition-long]").forEach(function (n) { n.textContent = longDate(edition); });
     function set(f, v) { var n = $('[data-f="' + f + '"]', card); if (n) n.textContent = v || ""; }
     set("rank", pad(s.rank));
     set("title", s.title);
@@ -168,9 +175,18 @@
   var GH_DATA = "https://raw.githubusercontent.com/InsightPursuit/insightpursuit-website/main/radar/data/";
   function getJSON(name) {
     return fetch(GH_DATA + name + "?t=" + Math.floor(Date.now() / 300000), { cache: "no-cache" })
-      .then(function (r) { if (!r.ok) throw r; return r.json(); })
+      .then(function (r) { if (!r.ok) throw r; return r.text(); })
       .catch(function () {
-        return fetch("data/" + name, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; });
+        return fetch("data/" + name, { cache: "no-cache" }).then(function (r) { return r.ok ? r.text() : null; });
+      })
+      .then(function (t) {
+        if (t == null) return null;
+        var d = JSON.parse(t);
+        if (!d || typeof d !== "object" || !(window.crypto && crypto.subtle && window.TextEncoder)) return d;
+        return crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(function (h) {
+          d._digest = Array.prototype.map.call(new Uint8Array(h), function (b) { return (b < 16 ? "0" : "") + b.toString(16); }).join("");
+          return d;
+        }, function () { return d; });
       });
   }
   window.ipRadarGetJSON = getJSON;
@@ -215,7 +231,8 @@
       b.addEventListener("click", function () {
         $$("button", row).forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
         b.setAttribute("aria-pressed", "true"); note.textContent = "Sending…";
-        var body = new URLSearchParams({ "form-name": "radar-feedback", card: card.dataset.card || "", action: a[0], campaign: campaign, visitor: vid, edition: edition });
+        var body = new URLSearchParams({ "form-name": "radar-feedback", card: card.dataset.card || "", action: a[0], campaign: campaign, visitor: vid,
+          edition: card.dataset.edition || "", rank: card.dataset.rank || "", video_id: card.dataset.videoId || "", digest: card.dataset.digest || "" });
         fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body.toString() })
           .then(function (r) { note.textContent = r.ok ? "Thanks, noted." : "Didn't send. Try again?"; })
           .catch(function () { note.textContent = "Didn't send. Try again?"; });
