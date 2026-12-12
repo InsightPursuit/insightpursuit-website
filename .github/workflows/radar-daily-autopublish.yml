@@ -1,0 +1,68 @@
+# Puts the day's Creator Radar picks live without a manual merge. (written by Claude)
+#
+# It merges a pull request only when ALL of these hold:
+#   - it targets main, comes from a branch in this repo (not a fork) and is not a draft
+#   - it was opened by the account that opens the daily picks (RADAR_AUTHOR below)
+#   - it changes exactly one file, radar/data/latest.json, and nothing else
+#   - that file passes .github/scripts/radar-check.mjs: valid JSON, a newer edition than
+#     the live one and within a day of today, 3 to 30 picks, no markup, https links only
+# Anything else (layout, code, other files) still waits for a person to merge.
+# The page reads latest.json from main on GitHub, so a merge shows on the site within
+# about 5 minutes, with no Netlify build.
+name: Radar daily auto-publish
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+  schedule:
+    - cron: "17 * * * *"   # hourly, catches picks opened before this workflow existed
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: radar-daily-autopublish
+  cancel-in-progress: false
+
+env:
+  RADAR_AUTHOR: IP-hq
+  RADAR_FILE: radar/data/latest.json
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Merge the newest valid daily pick
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          cp "$RADAR_FILE" /tmp/main.json
+          best=""; best_ed=""; best_sha=""
+          for n in $(gh api "repos/$REPO/pulls?state=open&base=main&per_page=100" \
+                --jq ".[] | select(.draft == false and .user.login == \"$RADAR_AUTHOR\" and .head.repo.full_name == \"$REPO\") | .number"); do
+            files=$(gh api "repos/$REPO/pulls/$n/files?per_page=100" --jq '[.[].filename] | join(",")')
+            if [ "$files" != "$RADAR_FILE" ]; then echo "#$n: skipped, changes more than the daily file ($files)"; continue; fi
+            sha=$(gh api "repos/$REPO/pulls/$n" --jq '.head.sha')
+            gh api "repos/$REPO/contents/$RADAR_FILE?ref=$sha" -H "Accept: application/vnd.github.raw" > "/tmp/pr-$n.json"
+            if ed=$(node .github/scripts/radar-check.mjs "/tmp/pr-$n.json" /tmp/main.json); then
+              echo "#$n: OK, edition $ed"
+              if [ -z "$best_ed" ] || [[ "$ed" > "$best_ed" ]]; then best=$n; best_ed=$ed; best_sha=$sha; fi
+            else
+              echo "#$n: $ed"
+            fi
+          done
+          if [ -z "$best" ]; then echo "Nothing to publish."; exit 0; fi
+          echo "Merging #$best (edition $best_ed)"
+          # sha pins the merge to the exact commit that was checked.
+          gh api -X PUT "repos/$REPO/pulls/$best/merge" -f merge_method=squash -f sha="$best_sha" \
+            -f commit_title="Radar edition $best_ed (auto-published, #$best)"
