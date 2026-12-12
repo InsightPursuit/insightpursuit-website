@@ -163,6 +163,18 @@
     });
   }
 
+  /* Daily picks are read straight from GitHub (main), so a new edition needs no
+     Netlify deploy. Falls back to the copy deployed with the site. (written by Claude) */
+  var GH_DATA = "https://raw.githubusercontent.com/InsightPursuit/insightpursuit-website/main/radar/data/";
+  function getJSON(name) {
+    return fetch(GH_DATA + name + "?t=" + Math.floor(Date.now() / 300000), { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw r; return r.json(); })
+      .catch(function () {
+        return fetch("data/" + name, { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; });
+      });
+  }
+  window.ipRadarGetJSON = getJSON;
+
   /* ---------- Hook of the week (Research writes data/hook-of-the-week.json weekly) ---------- */
   function renderHookWeek(w) {
     var sec = document.getElementById("hook-week");
@@ -183,13 +195,11 @@
     }).join("");
     sec.hidden = false;
   }
-  fetch("data/hook-of-the-week.json", { cache: "no-cache" })
-    .then(function (r) { return r.ok ? r.json() : null; })
+  getJSON("hook-of-the-week.json")
     .then(renderHookWeek)
     .catch(function () { /* block stays hidden */ });
 
-  fetch("data/latest.json", { cache: "no-cache" })
-    .then(function (r) { return r.ok ? r.json() : null; })
+  getJSON("latest.json")
     .then(function (d) { if (d) render(d); })
     .catch(function () { /* keep the copy already in the page */ })
     .then(addFeedback);
