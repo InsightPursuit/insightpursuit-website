@@ -1,13 +1,13 @@
 {
-  "week": "30 Nov to 6 Dec 2026",
-  "hook_type": "X vs Y",
-  "hook": "Put two versions side by side in the first second and let the viewer judge.",
-  "why": "It's understood in one glance with the sound off, and people argue about it in the comments.",
-  "formula": "\"[Thing] in GTA 6 vs [real life / GTA 5 / the other choice]\". Both sides on screen in the first second, about 2 seconds each, end on \"which is better?\".",
+  "week": "7 to 13 Dec 2026",
+  "hook_type": "Curiosity gap / \"secret\"",
+  "hook": "Promise one hidden thing (a secret, where someone went, what the game hides) and hold the answer back for a few seconds.",
+  "why": "It led 26 of the week's picks with 34.5M combined views. After launch week, players keep searching for what they missed, and a gap that names one specific secret beats a vague \"secrets\" list.",
+  "formula": "\"The secret to [one specific result] in GTA 6\" or \"Where did [character] go after [chapter]?\". Show the thing in frame 0 and give the answer by second 5-8.",
   "examples": [
-    { "title": "In GTA 6, you can't sell every animal you shoot anymore... (Part 2)", "views": 2199647, "subs": 1130, "url": "https://www.youtube.com/watch?v=Xv_GiPBZkLU" },
-    { "title": "Lucia on Steroids vs No Steroids in GTA 6", "views": 1286189, "subs": 461, "url": "https://www.youtube.com/watch?v=BinbRJmUrZI" },
-    { "title": "Almost Every Place in GTA 6 Is Real... Except One", "views": 576686, "subs": 481, "url": "https://www.youtube.com/watch?v=u0nBSJGb0qc" }
+    { "title": "The Secret to a JACKED Jason in GTA 6 🤫", "views": 8864778, "subs": 3270, "url": "https://www.youtube.com/watch?v=khW986eldUw" },
+    { "title": "Where Did Vicki Go After Chapter 2? (GTA 6)", "views": 1573520, "subs": 416, "url": "https://www.youtube.com/watch?v=P2F6063rXnE" },
+    { "title": "Lester Warned Us About Niko… And Nobody Listened", "views": 482995, "subs": 3300, "url": "https://www.youtube.com/watch?v=PFxa1AggdCU" }
   ],
   "own_result": null
 }
