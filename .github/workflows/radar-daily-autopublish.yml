@@ -6,6 +6,9 @@
 #   - it changes exactly one file, radar/data/latest.json, and nothing else
 #   - that file passes .github/scripts/radar-check.mjs: valid JSON, a newer edition than
 #     the live one and within a day of today, 3 to 30 picks, no markup, https links only
+# The weekly Hook of the week goes the same way: a PR by the same account that changes
+# exactly one file, radar/data/hook-of-the-week.json, and passes .github/scripts/hook-check.mjs
+# (valid JSON, all fields present, 1 to 5 YouTube https examples, no markup).
 # Anything else (layout, code, other files) still waits for a person to merge.
 # The page reads latest.json from main on GitHub, so a merge shows on the site within
 # about 5 minutes, with no Netlify build.
@@ -30,6 +33,7 @@ concurrency:
 env:
   RADAR_AUTHOR: IP-hq
   RADAR_FILE: radar/data/latest.json
+  HOOK_FILE: radar/data/hook-of-the-week.json
 
 jobs:
   publish:
@@ -61,8 +65,30 @@ jobs:
               echo "#$n: $ed"
             fi
           done
-          if [ -z "$best" ]; then echo "Nothing to publish."; exit 0; fi
-          echo "Merging #$best (edition $best_ed)"
-          # sha pins the merge to the exact commit that was checked.
-          gh api -X PUT "repos/$REPO/pulls/$best/merge" -f merge_method=squash -f sha="$best_sha" \
-            -f commit_title="Radar edition $best_ed (auto-published, #$best)"
+          if [ -z "$best" ]; then echo "No daily picks to publish."; else
+            echo "Merging #$best (edition $best_ed)"
+            # sha pins the merge to the exact commit that was checked.
+            gh api -X PUT "repos/$REPO/pulls/$best/merge" -f merge_method=squash -f sha="$best_sha" \
+              -f commit_title="Radar edition $best_ed (auto-published, #$best)"
+          fi
+
+      - name: Merge a valid Hook of the week
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          for n in $(gh api "repos/$REPO/pulls?state=open&base=main&per_page=100" \
+                --jq ".[] | select(.draft == false and .user.login == \"$RADAR_AUTHOR\" and .head.repo.full_name == \"$REPO\") | .number"); do
+            files=$(gh api "repos/$REPO/pulls/$n/files?per_page=100" --jq '[.[].filename] | join(",")')
+            if [ "$files" != "$HOOK_FILE" ]; then continue; fi
+            sha=$(gh api "repos/$REPO/pulls/$n" --jq '.head.sha')
+            gh api "repos/$REPO/contents/$HOOK_FILE?ref=$sha" -H "Accept: application/vnd.github.raw" > "/tmp/hook-$n.json"
+            if week=$(node .github/scripts/hook-check.mjs "/tmp/hook-$n.json"); then
+              echo "#$n: OK, week $week. Merging."
+              gh api -X PUT "repos/$REPO/pulls/$n/merge" -f merge_method=squash -f sha="$sha" \
+                -f commit_title="Radar hook of the week: $week (auto-published, #$n)"
+            else
+              echo "#$n: $week"
+            fi
+          done
