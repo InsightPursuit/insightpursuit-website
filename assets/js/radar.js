@@ -182,14 +182,44 @@
       .then(function (t) {
         if (t == null) return null;
         var d = JSON.parse(t);
-        if (!d || typeof d !== "object" || !(window.crypto && crypto.subtle && window.TextEncoder)) return d;
+        if (!d || typeof d !== "object") return d;
+        if (!(window.crypto && crypto.subtle && window.TextEncoder)) { d._digest = sha256Hex(t); return d; }
         return crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)).then(function (h) {
           d._digest = Array.prototype.map.call(new Uint8Array(h), function (b) { return (b < 16 ? "0" : "") + b.toString(16); }).join("");
           return d;
-        }, function () { return d; });
+        }, function () { d._digest = sha256Hex(t); return d; });
       });
   }
   window.ipRadarGetJSON = getJSON;
+
+  // Plain-JS SHA-256 of the UTF-8 text, used only when Web Crypto is missing,
+  // so the feedback digest is never blank on a normal load. (written by Claude)
+  function sha256Hex(str) {
+    var b = unescape(encodeURIComponent(str)), n = b.length, i, j;
+    var K = [], H = [], p = 0, c = 2;
+    function fr(x) { return ((x - (x | 0)) * 4294967296) | 0; }
+    while (p < 64) { for (j = 2; j * j <= c; j++) if (c % j === 0) break; if (j * j > c) { if (p < 8) H[p] = fr(Math.pow(c, 1 / 2)); K[p++] = fr(Math.pow(c, 1 / 3)); } c++; }
+    var w = [], words = [];
+    for (i = 0; i < n; i++) words[i >> 2] |= b.charCodeAt(i) << (24 - (i % 4) * 8);
+    words[n >> 2] |= 0x80 << (24 - (n % 4) * 8);
+    var L = (((n + 8) >> 6) + 1) * 16; words[L - 1] = n * 8; words[L - 2] = Math.floor(n / 536870912);
+    function r(x, y) { return (x >>> y) | (x << (32 - y)); }
+    for (i = 0; i < L; i += 16) {
+      var a = H.slice(0);
+      for (j = 0; j < 64; j++) {
+        if (j < 16) w[j] = words[i + j] | 0;
+        else { var x1 = w[j - 15], x2 = w[j - 2];
+          w[j] = (w[j - 16] + (r(x1, 7) ^ r(x1, 18) ^ (x1 >>> 3)) + w[j - 7] + (r(x2, 17) ^ r(x2, 19) ^ (x2 >>> 10))) | 0; }
+        var t1 = a[7] + (r(a[4], 6) ^ r(a[4], 11) ^ r(a[4], 25)) + ((a[4] & a[5]) ^ (~a[4] & a[6])) + K[j] + w[j];
+        var t2 = (r(a[0], 2) ^ r(a[0], 13) ^ r(a[0], 22)) + ((a[0] & a[1]) ^ (a[0] & a[2]) ^ (a[1] & a[2]));
+        a.pop(); a.unshift((t1 + t2) | 0); a[4] = (a[4] + t1) | 0;
+      }
+      for (j = 0; j < 8; j++) H[j] = (H[j] + a[j]) | 0;
+    }
+    var o = ""; for (j = 0; j < 8; j++) o += ("00000000" + (H[j] >>> 0).toString(16)).slice(-8);
+    return o;
+  }
+
 
   /* ---------- Hook of the week (Research writes data/hook-of-the-week.json weekly) ---------- */
   function renderHookWeek(w) {
