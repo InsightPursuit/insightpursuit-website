@@ -1,554 +1,560 @@
 {
- "edition": "2026-12-16",
- "videos_scanned": 757,
+ "edition": "2026-12-17",
+ "videos_scanned": 796,
  "featured_rank": 1,
  "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-16T12:24:13Z",
+ "observed_at": "2026-12-17T12:24:15Z",
  "picks": [
   {
-   "rank": 1,
-   "title": "Rob Fleeca Tequesta quietly: the staff door and the sticky-note code",
-   "what_to_make": "A 60-90 second how-to on real gameplay: bring the Dye Pack Jammer (from the Chapter 3 mission 'Credit Check'), walk in unmasked to find the safe code (sticky note, office computer, or a staff member Focus shows knows it), skip the lobby and use the staff entrance, then leave before the dye pack can trigger. End on the payout range.",
-   "why_now": "Airohs (1,620 subscribers) got 2,663,290 views in 164 hours.",
-   "competition": "8 other videos this week match regex fleeca|bank (rob|heist|vault)|rob(bing)? (a |the )?bank|vault heist; most are long 'perfect bank robbery' walkthroughs from 15K-3M-sub channels, only one names Tequesta.",
-   "competition_count": 8,
+   "title": "Get the best ending: the money and the choice that decide it",
+   "what_to_make": "A 60-90 second guide on real gameplay: the best ending needs about $2,000,000 in Family Savings, the Jason and Lucia relationship maxed, and choosing 'Swim For It' on the bridge in the final scene. Show the Family Savings screen, then the bridge prompt. Say guides disagree on how many endings there are; don't promise a number.",
+   "why_now": "WastedGuide (1,430 subscribers) got 909,004 views in 144 hours.",
+   "competition": "43 other titles this week match regex 'ending', but almost all are edits, memes or 'what if' videos; only 1-2 are actual best-ending requirement guides.",
+   "competition_count": 43,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "GamesFuze (4 Dec) and OfZenAndComputing agree: Fleeca Tequesta is robbable, the Dye Pack Jammer comes from Credit Check, and a sticky note is one place the safe code shows. Codes are randomized per playthrough, so never show a code on screen as 'the' code. Payout ranges differ by guide; say 'tens of thousands', not an exact figure.",
+   "trust_note": "GameLeap (4 Dec) and GTABase agree the best ending needs $2M Family Savings, a maxed relationship and 'Swim For It' on the bridge. They disagree on the number of endings (5 vs 12-13), so leave the count out. GameLeap also lists a Chapter 5 choice in 'Protective Custody'; show it as one step, not the whole answer.",
    "claims": [
     {
-     "text": "Fleeca Tequesta: Dye Pack Jammer from Chapter 3 'Credit Check', safe code on a sticky note, staff entrance past the courtyard stairs.",
+     "text": "Best ending requires about $2,000,000 Family Savings, a maxed relationship, and choosing 'Swim For It' on the bridge in the final scene.",
      "label": "Verified",
-     "source_url": "https://gamesfuze.com/guides/how-to-rob-the-fleeca-bank-easy-in-gta-6/",
-     "source_dated": "2026-12-05",
-     "checked_at": "2026-12-16T12:25:00Z",
+     "source_url": "https://www.gameleap.com/articles/gta-6-endings-best-ending",
+     "source_dated": "2026-12-04",
+     "checked_at": "2026-12-17T12:22:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "Seven Fleeca branches; Tequesta is a large branch with a vault; small branches unlock after Credit Check, large vaults after Chapter 4; safe codes are randomized per playthrough.",
+     "text": "Same requirements ($2M Family Savings, relationship at top level, clean criminal profiles, 'Swim For It' in 'The End of the Road').",
      "label": "Verified",
-     "source_url": "https://www.ofzenandcomputing.com/how-to-rob-a-bank-vault-gta-6-easy-money-fleeca-vcia-guide/",
-     "source_dated": "2026-11-24",
-     "checked_at": "2026-12-16T12:25:00Z",
+     "source_url": "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+     "source_dated": null,
+     "checked_at": "2026-12-17T12:22:00Z",
      "intake_status": "verified"
+    },
+    {
+     "text": "The exact number of endings (GTABase says 5, GameLeap says at least 13).",
+     "label": "Disputed",
+     "source_url": "https://www.gameleap.com/articles/gta-6-endings-best-ending",
+     "source_dated": "2026-12-04",
+     "checked_at": "2026-12-17T12:22:00Z",
+     "intake_status": "unconfirmed"
     }
    ],
-   "angle": "Teacher: 'The quiet way to rob Fleeca Tequesta' with 3 numbered steps on screen; open on the vault door already open.",
-   "suggested_title": "Rob Fleeca Tequesta Without Firing a Shot (GTA 6)",
+   "angle": "Teacher: '3 things decide your GTA 6 ending' with a checklist on screen; open on the bridge prompt.",
+   "suggested_title": "The 3 Things That Decide Your GTA 6 Ending",
    "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=kYAHKVE3VpM",
-   "source_views": 2663290,
-   "source_subs": 1620,
+   "source_url": "https://www.youtube.com/watch?v=QQ4q8l7oMhw",
+   "source_views": 909004,
+   "source_subs": 1430,
    "extra_sources": [
-    "https://gamesfuze.com/guides/how-to-rob-the-fleeca-bank-easy-in-gta-6/",
-    "https://www.ofzenandcomputing.com/how-to-rob-a-bank-vault-gta-6-easy-money-fleeca-vcia-guide/"
+    "https://www.gameleap.com/articles/gta-6-endings-best-ending",
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
    ],
-   "channel_id": "UCfdBBTkhiowy0ciPgxRlIvQ",
-   "channel_handle": "@airohs",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:13Z",
+   "rank": 1,
+   "channel_id": "UCe69R_tdV0ehNc0kk-oUy4g",
+   "channel_handle": "@wastedguide",
+   "views_read_at": "2026-12-17T12:24:10Z",
+   "subscribers_read_at": "2026-12-17T12:24:14Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
    "urgency": "normal",
    "expires_at": null,
    "hook": {
-    "hook_line": "GTA 6 - How to Rob Fleeca - Tequesta",
+    "hook_line": "GTA 6 Chapter 5: How to Get the Best Ending (4 Choices)",
+    "hook_type": [
+     "teacher (how-to)",
+     "list"
+    ],
+    "first_second": "Opening poster frame: 'CHAPTER 5 / BEST ENDING' in big yellow-white text over a glowing convertible on the highway; by 0:02 it is mid-action (character with a pistol facing a police helicopter) with a word-by-word caption ('BEFORE YOU SEE...').",
+    "shape": "1:11 long; action with spoken caption from the first seconds; payoff timing not checked.",
+    "sound": null,
+    "checked": true,
+    "checked_at": "2026-12-17T12:33:00Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "How cheats actually work in GTA 6 (and the catch)",
+   "what_to_make": "A 30-45 second explainer: cheats only unlock after the story, each has its own unlock challenge, they're entered on the phone with a D-pad sequence, and a cheat session can't be saved. Show the phone input, then the 'can't save' warning. Don't promise trophies.",
+   "why_now": "YashTube (2,820 subscribers) got 707,813 views in 59 hours.",
+   "competition": "3 other videos this week match regex 'cheats?\\b' and only one (a 1.18M-sub channel) is actually about cheats; the others are about cheating in the story.",
+   "competition_count": 3,
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "GTABase and Xboxygen (7 Dec) both list 61 cheats unlocked after the main story, some needing extra challenges, and progress in a cheat session can't be saved. Whether cheats disable trophies differs by source, so just say 'don't count on trophies'.",
+   "claims": [
+    {
+     "text": "61 cheats; they unlock after finishing the story, some need extra challenges; entered via the phone with a D-pad sequence; a cheat session can't be saved.",
+     "label": "Verified",
+     "source_url": "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+     "source_dated": null,
+     "checked_at": "2026-12-17T12:24:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "61 reported cheats; complete the main story first; progress made with cheats can't be saved.",
+     "label": "Verified",
+     "source_url": "https://www.xboxygen.com/en/News-en/377153-gta-6-cheat-codes",
+     "source_dated": "2026-12-07",
+     "checked_at": "2026-12-17T12:24:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Warning: 'Don't use GTA 6 cheats until you know this' then the unlock rule.",
+   "suggested_title": "GTA 6 Cheats Don't Work Until You Do This",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=EIvcEn-eiz0",
+   "source_views": 707813,
+   "source_subs": 2820,
+   "extra_sources": [
+    "https://gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.xboxygen.com/en/News-en/377153-gta-6-cheat-codes"
+   ],
+   "rank": 2,
+   "channel_id": "UChIm8j-lpRQz7ipZ65B9eog",
+   "channel_handle": "@yashtubeoriginal",
+   "views_read_at": "2026-12-17T12:24:09Z",
+   "subscribers_read_at": "2026-12-17T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 SECRET Cheat Codes! 😱 Save This!",
+    "hook_type": [
+     "curiosity gap",
+     "list"
+    ],
+    "first_second": "A full-screen 'COMPLETE CHEAT CODES LIST' infographic (GTA VI logo, table of codes and button sequences). No gameplay; built to be paused and saved.",
+    "shape": "0:09 long; one static list held for the whole video (save-bait, loops).",
+    "sound": null,
+    "checked": true,
+    "checked_at": "2026-12-17T12:34:00Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "Hit 6 stars: what the military sends and why you can't escape it",
+   "what_to_make": "A 45-60 second escalation video: climb from 4 to 6 stars on real gameplay (5 stars already sends a tank), then show that at 6 stars the heat never drops and death is the only way out. Count the stars on screen.",
+   "why_now": "MrChaseMode (1,260 subscribers) got 1,400,388 views in 88 hours.",
+   "competition": "4 other videos this week match regex '6 stars?|six stars?|military|tank'; the big one is a 26M-sub channel, the rest are off-topic (a drawing, a WW2 tank).",
+   "competition_count": 4,
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "PC Gamer (18 Nov) reached 6 stars by stealing and destroying military tanks; 5 stars already sends a tank, and at 6 stars you can't lose the wanted level, only die. Don't promise an escape at 6 stars.",
+   "claims": [
+    {
+     "text": "Six stars comes from mass destruction (e.g. stealing a tank from the military base); 5 stars sends a tank; at 6 stars the wanted level can't be lost, death is the only way out.",
+     "label": "Verified",
+     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/",
+     "source_dated": "2026-11-18",
+     "checked_at": "2026-12-17T12:24:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Experiment: 'How long can you survive 6 stars?' with a timer in the corner.",
+   "suggested_title": "I Survived 6 Stars in GTA 6 (Until the Tank Came)",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=HABhs1a-jXw",
+   "source_views": 1400388,
+   "source_subs": 1260,
+   "extra_sources": [
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/"
+   ],
+   "rank": 3,
+   "channel_id": "UCRIm1TRhJtMwWzvN-SofzUQ",
+   "channel_handle": "@mrchasemode",
+   "views_read_at": "2026-12-17T12:24:11Z",
+   "subscribers_read_at": "2026-12-17T12:24:14Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 - Sniping From a Beach Tower Until the Military Sent a TANK! (6 Stars | 4K)",
+    "hook_type": [
+     "experiment",
+     "stress / danger"
+    ],
+    "first_second": "Mid-action: the character has just landed face-down on a round beach tower roof after a parachute drop, caption 'PARACHUTE DROP ONTO THE TOWER...' in yellow at the top. No intro.",
+    "shape": "23:53 long; opens on the setup of the challenge, tank payoff later (not watched).",
+    "sound": null,
+    "checked": true,
+    "checked_at": "2026-12-17T12:35:00Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "Lose the cops the real way (not the 'invisible' glitch)",
+   "what_to_make": "A 45 second how-to: break line of sight and leave the blue search circle, hide in bushes or duck in a parked car (grey arrow = hidden), use DEFUSE at 1 star, and wipe the shop's CCTV laptop before cops arrive. Say the 'invisible to police' glitch videos are unproven.",
+   "why_now": "itz Dravo (1,460 subscribers) got 467,042 views in 137 hours.",
+   "competition": "4 other videos this week match regex '(lose|escape|no) (the )?(cops|police)|invisible|wanted level', two of them 'invisible glitch' claims.",
+   "competition_count": 4,
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "allthings.how (updated 12 Dec) lists the legit methods, including DEFUSE at 1 star and destroying CCTV footage. No guide we checked confirms an 'invisible to police' glitch, so that part stays Unconfirmed.",
+   "claims": [
+    {
+     "text": "Legit ways to lose the cops: leave the search circle unseen, hide (grey arrow), duck in a stationary vehicle, DEFUSE at 1 star, destroy CCTV on the back-room laptop.",
+     "label": "Verified",
+     "source_url": "https://www.allthings.how/gta-6-how-to-lose-the-cops-wanted-level/",
+     "source_dated": "2026-12-12",
+     "checked_at": "2026-12-17T12:24:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "A glitch makes you invisible to police so wanted stars don't matter.",
+     "label": "Unconfirmed",
+     "source_url": "https://www.allthings.how/gta-6-how-to-lose-the-cops-wanted-level/",
+     "source_dated": "2026-12-12",
+     "checked_at": "2026-12-17T12:24:00Z",
+     "intake_status": "unconfirmed"
+    }
+   ],
+   "angle": "Contrarian: 'You don't need a glitch to lose the cops.'",
+   "suggested_title": "Lose 5 Stars in GTA 6 Without a Glitch",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=RyYZKE-VQyw",
+   "source_views": 467042,
+   "source_subs": 1460,
+   "extra_sources": [
+    "https://www.allthings.how/gta-6-how-to-lose-the-cops-wanted-level/"
+   ],
+   "rank": 4,
+   "channel_id": "UCTnKcKs8cbTD_rsRIcbgoLw",
+   "channel_handle": "@itzdravo",
+   "views_read_at": "2026-12-17T12:24:10Z",
+   "subscribers_read_at": "2026-12-17T12:24:14Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 No Cops Glitch: Become Invisible to Police (Wanted Stars Don't Matter) #gta6",
+    "hook_type": [
+     "bold claim",
+     "teacher (how-to)"
+    ],
+    "first_second": "not checked",
+    "shape": "1:37 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Test the beer-bottle store robbery on camera",
+   "what_to_make": "A 30-45 second test: throw a bottle from a six-pack at the clerk, kill the alarm and CCTV, then smash the cases. Show it working AND failing (a live alarm still brings police). Label it a player trick, not a feature.",
+   "why_now": "Kai Inc (6,540 subscribers) got 3,046,110 views in 118 hours.",
+   "competition": "3 other videos this week match regex 'rob.{0,15}(store|shop|market)|store robbery' (one is yesterday's manure trick, still growing).",
+   "competition_count": 3,
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "beatcopgame (2 Dec) traces it to a player clip on X and a Reddit thread; Rockstar hasn't confirmed it. Fine to make as a test, not as a guaranteed method.",
+   "claims": [
+    {
+     "text": "Throwing a beer bottle knocks out the clerk so you can rob the store without gunfire; a live alarm can still bring police.",
+     "label": "Player reports",
+     "source_url": "https://beatcopgame.com/gta-6-players-using-beer-bottle-trick-make-store-robberies/",
+     "source_dated": "2026-12-02",
+     "checked_at": "2026-12-17T12:24:00Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Experiment: 'Does the beer trick really work?' with a yes/no result at the end.",
+   "suggested_title": "Can You Rob a GTA 6 Store With Just a Beer?",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=fKLGFkgO8ZA",
+   "source_views": 3046110,
+   "source_subs": 6540,
+   "extra_sources": [
+    "https://beatcopgame.com/gta-6-players-using-beer-bottle-trick-make-store-robberies/"
+   ],
+   "rank": 5,
+   "channel_id": "UCRdb5UMBIBgOu_s-EpO_tgA",
+   "channel_handle": "@kaiincyt",
+   "views_read_at": "2026-12-17T12:24:11Z",
+   "subscribers_read_at": "2026-12-17T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "Beer is All You Need to Rob a Store in GTA 6 #4",
+    "hook_type": [
+     "bold claim",
+     "teacher (how-to)"
+    ],
+    "first_second": "not checked",
+    "shape": "0:51 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "All 8 Game Awards GTA 6 won, in 30 seconds",
+   "what_to_make": "A 30 second countdown over your own gameplay: GTA 6's 8 wins (Game of the Year, Direction, Narrative, Score and Music, Audio Design, Action/Adventure, Best Performance for Manni L. Perez as Lucia, Players' Voice) and the one it lost (Art Direction). Use your own footage, not the stream.",
+   "why_now": "Vice Verse (2,390 subscribers) got 7,771,893 views in 154 hours.",
+   "competition": "16 other videos this week match regex 'game awards|award|goty|game of the year', mostly clips of the stream; few list all 8 wins.",
+   "competition_count": 16,
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "The Loadout (14 Dec) lists all 8 wins and the Art Direction loss. Don't reupload the broadcast; the news is a week old, so post soon or skip.",
+   "claims": [
+    {
+     "text": "GTA 6 won 8 awards at The Game Awards 2026 incl. Game of the Year, Best Score and Music, and Best Performance (Manni L. Perez, Lucia); it lost Best Art Direction.",
+     "label": "Verified",
+     "source_url": "https://theloadout.com/gta-6-wins-game-of-the-year-and-8-awards-at-the-game-awards-2026",
+     "source_dated": "2026-12-14",
+     "checked_at": "2026-12-17T12:26:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "List: '8 awards in 30 seconds' with a counter.",
+   "suggested_title": "Every Award GTA 6 Won (and the One It Lost)",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=03-dTkhenTE",
+   "source_views": 7771893,
+   "source_subs": 2390,
+   "extra_sources": [
+    "https://theloadout.com/gta-6-wins-game-of-the-year-and-8-awards-at-the-game-awards-2026"
+   ],
+   "rank": 6,
+   "channel_id": "UC9hz4HaxjaZkHXZkVBQLCEQ",
+   "channel_handle": "@vice-verse-gta",
+   "views_read_at": "2026-12-17T12:24:09Z",
+   "subscribers_read_at": "2026-12-17T12:24:13Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 Wins Best Score & Music Awards! 🏆 #gta #gameawards",
+    "hook_type": [
+     "bold claim"
+    ],
+    "first_second": "not checked",
+    "shape": "0:15 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Who voices Jason (and why he sounds different)",
+   "what_to_make": "A 30-45 second explainer: Jason Duval is voiced by Dylan Rourke, who confirmed it with Manni L. Perez in a joint Instagram post. Put a Jason gameplay line next to a clip description of the actor (don't reupload his footage).",
+   "why_now": "GTA Facts Guy (2,090 subscribers) got 2,855,903 views in 60 hours.",
+   "competition": "3 other videos this week match regex 'voice actor|dylan rourke|voice'; two are about Lucia's actress.",
+   "competition_count": 3,
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "VGC (19 Nov) reports Dylan Rourke and Manni L. Perez confirmed their roles in a joint Instagram statement. 'Sounds nothing like him' is opinion; frame it as a question.",
+   "claims": [
+    {
+     "text": "Dylan Rourke voices Jason Duval, confirmed with Manni L. Perez in a joint Instagram statement.",
+     "label": "Verified",
+     "source_url": "https://www.videogameschronicle.com/news/see-yall-in-leonida-jasons-actor-finally-confirms-hes-in-gta-6/",
+     "source_dated": "2026-11-19",
+     "checked_at": "2026-12-17T12:26:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Question: 'Does Jason sound like his actor?'",
+   "suggested_title": "The Man Behind Jason's Voice in GTA 6",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=359YytbIWG4",
+   "source_views": 2855903,
+   "source_subs": 2090,
+   "extra_sources": [
+    "https://www.videogameschronicle.com/news/see-yall-in-leonida-jasons-actor-finally-confirms-hes-in-gta-6/"
+   ],
+   "rank": 7,
+   "channel_id": "UCbBg-xn_awshCSuLn_khk4g",
+   "channel_handle": "@gtafactsguy",
+   "views_read_at": "2026-12-17T12:24:12Z",
+   "subscribers_read_at": "2026-12-17T12:24:14Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "Jason's Voice Actor Sounds NOTHING Like Him 😳🎙️",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "0:31 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Hold: 'Nobody could open this locked garage'",
+   "what_to_make": "Hold until a guide confirms what is inside and how it opens.",
+   "why_now": "Chappie (1,980 subscribers) got 353,898 views in 88 hours.",
+   "competition": "1 other video this week matches regex 'garage' (a garage ownership guide).",
+   "competition_count": 1,
+   "disposition": "hold",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "No guide found this run describing this locked garage. Don't feature until sourced.",
+   "claims": [
+    {
+     "text": "A locked garage in GTA 6 that nobody could open has a way in.",
+     "label": "Unconfirmed",
+     "source_url": "https://www.youtube.com/watch?v=UxXoT7Q7FD8",
+     "source_dated": null,
+     "checked_at": "2026-12-17T12:26:00Z",
+     "intake_status": "unconfirmed"
+    }
+   ],
+   "angle": "Story in progress, once sourced.",
+   "suggested_title": "What Is Behind GTA 6's Locked Garage?",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=UxXoT7Q7FD8",
+   "source_views": 353898,
+   "source_subs": 1980,
+   "extra_sources": [],
+   "rank": 8,
+   "channel_id": "UCi8Gk3fYpKJEe3BoA6iakKg",
+   "channel_handle": "@chappi3thecapy",
+   "views_read_at": "2026-12-17T12:24:09Z",
+   "subscribers_read_at": "2026-12-17T12:24:13Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "Nobody Could Open This Locked Garage in GTA 6… Until Now! #GTA6",
+    "hook_type": [
+     "warning / urgency",
+     "curiosity gap"
+    ],
+    "first_second": "not checked",
+    "shape": "1:25 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Hold: 'GTA 6 vs GTA 5: we tested 20 things'",
+   "what_to_make": "Comparison format works, but each of the 20 tests needs its own check; pick 3 you can prove on your own footage.",
+   "why_now": "Vice City Files (1,560 subscribers) got 525,229 views in 141 hours.",
+   "competition": "15 other videos this week match regex 'vs\\.? ?gta ?5|gta 5 vs|gta v vs', several from 2M-8M-sub channels.",
+   "competition_count": 15,
+   "disposition": "hold",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "20 separate claims weren't checked this run; crowded by big channels.",
+   "claims": [
+    {
+     "text": "20 side-by-side differences between GTA 6 and GTA 5 (not individually checked).",
+     "label": "Unconfirmed",
+     "source_url": "https://www.youtube.com/watch?v=h5Ji6nWp4jE",
+     "source_dated": null,
+     "checked_at": "2026-12-17T12:26:00Z",
+     "intake_status": "unconfirmed"
+    }
+   ],
+   "angle": "Comparison.",
+   "suggested_title": "3 Things GTA 6 Does Better Than GTA 5 (Tested)",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=h5Ji6nWp4jE",
+   "source_views": 525229,
+   "source_subs": 1560,
+   "extra_sources": [],
+   "rank": 9,
+   "channel_id": "UCDqR9f-KY1sg8_2waoV4Eyw",
+   "channel_handle": "@vicecityfiles_officiall",
+   "views_read_at": "2026-12-17T12:24:10Z",
+   "subscribers_read_at": "2026-12-17T12:24:13Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 vs GTA 5: We Tested 20 Things (Not Even Close)",
+    "hook_type": [
+     "list",
+     "comparison"
+    ],
+    "first_second": "not checked",
+    "shape": "8:24 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Skip: 'GTA 6 on PC with DLSS 5 setup guide'",
+   "what_to_make": "Skip. There is no official PC version.",
+   "why_now": "MaddenAims (1,710 subscribers) got 335,838 views in 125 hours.",
+   "competition": "10 other videos this week match regex '\\bpc\\b|dlss'.",
+   "competition_count": 10,
+   "disposition": "skip",
+   "trust_badge": "Disputed",
+   "trust_note": "Gfinity (11 Dec): no PC version or date was announced, even at The Game Awards. Earlier 'DLSS 5' GTA 6 footage was a fan tool run on the trailer (Wccftech, 4 Nov). We can't prove this video fake, so Disputed, not False.",
+   "claims": [
+    {
+     "text": "GTA 6 is playable on PC with DLSS 5.",
+     "label": "Disputed",
+     "source_url": "https://www.gfinityesports.com/article/the-wait-for-gta-6-on-pc-will-be-painful-and-the-game-awards-just-proved-that",
+     "source_dated": "2026-12-11",
+     "checked_at": "2026-12-17T12:26:00Z",
+     "intake_status": "unconfirmed"
+    },
+    {
+     "text": "Viral 'DLSS 5' GTA 6 footage was a fan neural-rendering tool applied to the trailer.",
+     "label": "Verified",
+     "source_url": "https://wccftech.com/gta-6-pc-release-date-nvidia-dlss-5-realistic/",
+     "source_dated": "2026-11-04",
+     "checked_at": "2026-12-17T12:26:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "None: skipped",
+   "suggested_title": "None: skipped",
+   "signal": "breakout",
+   "source_url": "https://www.youtube.com/watch?v=kTmCdG1o0mY",
+   "source_views": 335838,
+   "source_subs": 1710,
+   "extra_sources": [
+    "https://www.gfinityesports.com/article/the-wait-for-gta-6-on-pc-will-be-painful-and-the-game-awards-just-proved-that",
+    "https://wccftech.com/gta-6-pc-release-date-nvidia-dlss-5-realistic/"
+   ],
+   "rank": 10,
+   "channel_id": "UCdSXLgJdQPQfI6ZvuCX2_ZQ",
+   "channel_handle": "@maddenaims",
+   "views_read_at": "2026-12-17T12:24:10Z",
+   "subscribers_read_at": "2026-12-17T12:24:13Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-10T12:23:59Z",
+   "window_end": "2026-12-17T12:23:59Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "hook": {
+    "hook_line": "GTA 6 on PC with DLSS 5 | VODKA | RHI Setup Guide",
     "hook_type": [
      "teacher (how-to)"
     ],
-    "first_second": "Payoff first: a masked robber beside an office safe already open on a filing cabinet, cash counter ($4,000-ish) in the top HUD. Real gameplay, no title card, no caption.",
-    "shape": "2:08 long; opens on the open safe, then shows the route.",
-    "sound": null,
-    "checked": true,
-    "checked_at": "2026-12-16T12:31:00Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 2,
-   "title": "Save the alien for permanent health, stamina and focus",
-   "what_to_make": "A 60-second walkthrough: after 2 AM, alone, drive the dirt roads near the Starlet Motel (Port Gellhorn) until you see a parked car with flashing lights, follow the lights into the forest and get abducted; sleep at a safehouse for the alien dream; then rescue the alien from the restricted facility. Reward: higher max health, stamina and focus for both Jason and Lucia.",
-   "why_now": "Boo Play (25,800 subscribers) got 2,758,687 views in 107 hours.",
-   "competition": "4 other videos this week match regex alien|ufo; one asks what happens if you kill it, one is a 2.95M-sub Spanish channel; none show the full start trigger.",
-   "competition_count": 4,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Beebom (updated 25 Nov) and Gfinity (updated 9 Dec) agree on the abduction, the dream and the stat rewards. Beebom names the trophy 'The Truth is Out There'. Neither covers a kill option, so don't claim what killing it does.",
-   "claims": [
-    {
-     "text": "Start: after 2 AM, alone, dirt roads near the Starlet Motel in Port Gellhorn; follow the parked car's lights to the UFO; sleep at a safehouse for the alien dream; rescue the alien; reward permanent max health, stamina, focus; trophy 'The Truth is Out There'.",
-     "label": "Verified",
-     "source_url": "https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/",
-     "source_dated": "2026-11-25",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "Rescue at the restricted facility in south Hamlet gives Maximum Health, Stamina and Focus to both Jason and Lucia.",
-     "label": "Verified",
-     "source_url": "https://www.gfinityesports.com/article/gta-6-how-to-save-the-alien",
-     "source_dated": "2026-12-09",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Curiosity gap: 'This alien makes you permanently stronger.' Open on the UFO beam.",
-   "suggested_title": "Save This Alien in GTA 6 (Permanent Upgrades)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=2Z9Ost_t_AM",
-   "source_views": 2758687,
-   "source_subs": 25800,
-   "extra_sources": [
-    "https://beebom.com/gta-6-alien-dreams-quest-permanent-stat-buffs/",
-    "https://www.gfinityesports.com/article/gta-6-how-to-save-the-alien"
-   ],
-   "channel_id": "UCEE-nl9Kz3SZlRMXG_w6tvQ",
-   "channel_handle": "@eyboop",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:13Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "This is Why You Should Save an Alien in GTA 6",
-    "hook_type": [
-     "comparison",
-     "curiosity gap"
-    ],
-    "first_second": "Split screen: 'SAVE ALIEN' (green) on top, 'KILL ALIEN' (red) below, the same scene of a man over an alien on a lab table; title bar 'This Is Why You Should Save An Alien' across the top.",
-    "shape": "1:43 long; split-screen comparison from frame 0.",
-    "sound": null,
-    "checked": true,
-    "checked_at": "2026-12-16T12:32:00Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 3,
-   "title": "Open the yellow SCOOP containers for free cars",
-   "what_to_make": "A map-pin short: what the yellow SCOOP containers look like, that you need the cutting tool from the Chapter 3 mission 'Meet the Heders', how to clear blocked doors with a forklift or bulldozer, and the 3 best cars inside (Black Widow Emerus at the Port Vice City docks, Monster Futo in Port Gellhorn, both guarded).",
-   "why_now": "StillWanted (29,000 subscribers) got 1,977,253 views in 158 hours; Vicenox (742 subscribers) got 154,614 with a full location list.",
-   "competition": "1 other video this week matches regex scoop (Vicenox's 11-minute list); no short shows the best 3.",
-   "competition_count": 1,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Mobalytics and ItemLevel (12 Dec) agree: yellow SCOOP containers hold free vehicles and need a tool unlocked by the Chapter 3 'Meet the Heders' mission; some are blocked and need heavy machinery. Counts differ (16 vs 17), so say 'over 15'.",
-   "claims": [
-    {
-     "text": "17 SCOOP containers with free vehicles; open with the Cut-Off Tool after 'Meet the Heders' (Chapter 3); Black Widow Emerus near Port Vice City and Monster Futo in Port Gellhorn are the standouts.",
-     "label": "Verified",
-     "source_url": "https://itemlevel.net/gta-6-all-17-scoop-container-locations-free-cars/",
-     "source_dated": "2026-12-12",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "SCOOP containers are yellow, hide custom vehicles, need a tool unlocked after the Chapter 3 mission; some need a bulldozer or forklift.",
-     "label": "Verified",
-     "source_url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles",
-     "source_dated": null,
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "List: 'The 3 best free cars hiding in yellow containers.' Open on the doors swinging open.",
-   "suggested_title": "3 Free Supercars Hidden in GTA 6's Yellow Containers",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=F-GSnrGAvLI",
-   "source_views": 1977253,
-   "source_subs": 29000,
-   "extra_sources": [
-    "https://itemlevel.net/gta-6-all-17-scoop-container-locations-free-cars/",
-    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-secret-scoop-vehicles",
-    "https://www.youtube.com/watch?v=LOai-SBOeW0"
-   ],
-   "channel_id": "UCJlHCVQOtKkJP3HuZm3BhhA",
-   "channel_handle": "@stillwantedtv",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:12Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "These Are The Best Scoop Containers in GTA6!",
-    "hook_type": [
-     "list"
-    ],
-    "first_second": "The character standing at a yellow SCOOP container in a back lot, doors still shut; word-by-word caption ('almost') in the middle. Real gameplay.",
-    "shape": "1:36 long.",
-    "sound": null,
-    "checked": true,
-    "checked_at": "2026-12-16T12:33:00Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 4,
-   "title": "Test the manure-spreader store robbery yourself (and show when it fails)",
-   "what_to_make": "Park a tractor with a manure spreader at a jewelry store, pick 'Manure Spray' on the weapon wheel, spray the entrance and loot while people flee. Film it working AND failing (guards that stay or come back) and put 'tested on [date]' on screen.",
-   "why_now": "Epixio (44,100 subscribers) got 2,164,813 views in 39 hours; it is also the top Instagram robbery reel this week.",
-   "competition": "2 other videos this week match regex manure|poop|disgusting robbery|tractor, both say it always works with no cops.",
-   "competition_count": 2,
-   "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "Notebookcheck (14 Dec) and DayOne (14 Dec) report players confirming it, but both say it's unreliable: guards may stay or return, and the tractor is slow. An honest 'does it really work?' test beats another 'it always works' video.",
-   "claims": [
-    {
-     "text": "A tractor with a manure spreader parked at a jewelry store, using 'Manure Spray' from the weapon wheel, makes customers and guards flee; several players confirmed it, but guards sometimes stay or return.",
-     "label": "Player reports",
-     "source_url": "https://www.notebookcheck.net/GTA-6-Clever-manure-trick-makes-jewelry-store-robbery-easier.1478344.0.html",
-     "source_dated": "2026-12-14",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "player_reports"
-    },
-    {
-     "text": "Tractor available via the random 'Tractor Revenge' encounter (Chapter 2+) between the Starlet Motel and Frogswater; results may vary.",
-     "label": "Player reports",
-     "source_url": "https://playday.one/2026/12/14/gta-6-manure-spreader-robbery-trick/",
-     "source_dated": "2026-12-14",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "player_reports"
-    }
-   ],
-   "angle": "Verified-or-fake test: 'Does the manure robbery really work? I tried it 5 times.'",
-   "suggested_title": "I Tested GTA 6's Manure Robbery 5 Times (Honest Result)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=Kz8f3QGcZ-w",
-   "source_views": 2164813,
-   "source_subs": 44100,
-   "extra_sources": [
-    "https://www.notebookcheck.net/GTA-6-Clever-manure-trick-makes-jewelry-store-robbery-easier.1478344.0.html",
-    "https://playday.one/2026/12/14/gta-6-manure-spreader-robbery-trick/"
-   ],
-   "channel_id": "UCvysQIi63CrkA30wFVP0nfQ",
-   "channel_handle": "@epixiogm",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:12Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "GTA 6 Has the Most Disgusting Robbery Method #gaming",
-    "hook_type": [
-     "bold claim"
-    ],
     "first_second": "not checked",
-    "shape": "0:27 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 5,
-   "title": "Hold: 'Hidden WW2 tank with a secret inside'",
-   "what_to_make": "Hold. Guides describe a Cold War-era tank in President Russo's bunkers (keypad 085355, Cold War 556 rifle nearby), not a WW2 tank with something inside.",
-   "why_now": "cryotalks (4,060 subscribers) got 298,912 views in 69 hours.",
-   "competition": "2 other videos this week match regex \\btank\\b|bunker|black site.",
-   "competition_count": 2,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "NoobFeed and Beebom agree on a bunker tank and code 085355 but name no WW2 tank and no secret inside it.",
-   "claims": [
-    {
-     "text": "Bunker keypad 085355 opens a vehicle bay with a tank and the Cold War 556 rifle; no WW2 tank or hidden item is described.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.noobfeed.com/articles/gta-6-president-russo-bunker-tank-easter-egg",
-     "source_dated": "2026-12-04",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "unconfirmed"
-    },
-    {
-     "text": "Second presidential bunker keypad 085355; tank respawns, can't be saved as a personal vehicle.",
-     "label": "Verified",
-     "source_url": "https://beebom.com/gta-6-free-tank-secret-bunker-location/",
-     "source_dated": "2026-11-22",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "If confirmed: 'The tank you can steal from the President's bunker.'",
-   "suggested_title": "Hold",
-   "signal": "rising",
-   "source_url": "https://www.youtube.com/watch?v=T2kYKZ61sC0",
-   "source_views": 298912,
-   "source_subs": 4060,
-   "extra_sources": [
-    "https://www.noobfeed.com/articles/gta-6-president-russo-bunker-tank-easter-egg",
-    "https://beebom.com/gta-6-free-tank-secret-bunker-location/"
-   ],
-   "channel_id": "UC9U21NBhJnSnKStPp2doK-Q",
-   "channel_handle": "@cryotalks",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:13Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "GTA 6 Hidden WW2 Tank With a Secret Inside 👀",
-    "hook_type": [
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "0:27 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 6,
-   "title": "Hold: 'What happens if you kill the alien'",
-   "what_to_make": "Hold. The alien guides cover only the rescue; we found no source for a kill outcome.",
-   "why_now": "YUMITO (8,440 subscribers) got 466,239 views in 113 hours.",
-   "competition": "4 other videos this week match regex alien|ufo.",
-   "competition_count": 4,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "Neither Beebom nor Gfinity mentions a kill option.",
-   "claims": [
-    {
-     "text": "Guides describe only rescuing the alien; no kill outcome is documented.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.gfinityesports.com/article/gta-6-how-to-save-the-alien",
-     "source_dated": "2026-12-09",
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "unconfirmed"
-    }
-   ],
-   "angle": "If you test it on camera: kill vs save, side by side.",
-   "suggested_title": "Hold",
-   "signal": "rising",
-   "source_url": "https://www.youtube.com/watch?v=6BZtp4kTzOg",
-   "source_views": 466239,
-   "source_subs": 8440,
-   "extra_sources": [],
-   "channel_id": "UCwB4RIEW6ECM2rZ3xN0SJog",
-   "channel_handle": "@yumito77",
-   "views_read_at": "2026-12-16T12:24:11Z",
-   "subscribers_read_at": "2026-12-16T12:24:13Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "What Happens If You Kill an Alien in GTA 6?",
-    "hook_type": [
-     "question",
-     "experiment"
-    ],
-    "first_second": "not checked",
-    "shape": "0:59 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 7,
-   "title": "Hold: 'Never steal this Dodo'",
-   "what_to_make": "Hold. We couldn't find a guide that says what happens when you steal the Dodo.",
-   "why_now": "Utkarsh Gaming (1,870 subscribers) got 166,656 views in 125 hours.",
-   "competition": "0 other videos this week match regex dodo.",
-   "competition_count": 0,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "Dexerto lists the Mammoth Dodo as a GTA 6 aircraft; no source on a consequence for stealing one.",
-   "claims": [
-    {
-     "text": "The Mammoth Dodo is a GTA 6 aircraft; no documented penalty for stealing it.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.dexerto.com/wikis/gta-6/vehicles/aircraft/mammoth-dodo/",
-     "source_dated": null,
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "unconfirmed"
-    }
-   ],
-   "angle": "If you can show the consequence on camera, it becomes a deliver.",
-   "suggested_title": "Hold",
-   "signal": "rising",
-   "source_url": "https://www.youtube.com/watch?v=xi-ddkXnHUo",
-   "source_views": 166656,
-   "source_subs": 1870,
-   "extra_sources": [],
-   "channel_id": "UCW7lIjftpD7LVbUIlUqSk3g",
-   "channel_handle": "@utkarshgamingfr",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:12Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "￼Never Steal This Dodo In GTA6!",
-    "hook_type": [
-     "warning / urgency"
-    ],
-    "first_second": "not checked",
-    "shape": "1:11 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 8,
-   "title": "Hold: 'Best sidearm loadout (one-shot guards)'",
-   "what_to_make": "Hold. 'One-shot' damage claims need our own test before we'd recommend it.",
-   "why_now": "Bentekkers (13,000 subscribers) got 366,991 views in 92 hours.",
-   "competition": "0 other videos this week match regex sidearm|loadout.",
-   "competition_count": 0,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "No guide we read confirms one-shot guard kills with a sidearm.",
-   "claims": [
-    {
-     "text": "A sidearm loadout one-shots guards.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=3T5GKwu7Iuk",
-     "source_dated": null,
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "unconfirmed"
-    }
-   ],
-   "angle": "If you test it yourself: same guard, each sidearm, shots-to-kill on screen.",
-   "suggested_title": "Hold",
-   "signal": "rising",
-   "source_url": "https://www.youtube.com/watch?v=3T5GKwu7Iuk",
-   "source_views": 366991,
-   "source_subs": 13000,
-   "extra_sources": [],
-   "channel_id": "UCeASv1vXJh8Oj_ISoljsJpg",
-   "channel_handle": "@bentekkers",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:12Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "The Best Sidearm Loadout in GTA 6 (One-Shot Guards) 🤫",
-    "hook_type": [
-     "bold claim"
-    ],
-    "first_second": "not checked",
-    "shape": "1:15 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 9,
-   "title": "Skip: '1 million per minute money glitch'",
-   "what_to_make": "Skip. Money-glitch videos age badly; the 8 December update already fixed glitches, and this one has no source.",
-   "why_now": "Mile High 28 (18,900 subscribers) got 205,757 views in 162 hours.",
-   "competition": "14 other videos this week match regex money glitch.",
-   "competition_count": 14,
-   "disposition": "skip",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "No guide confirms it works after the 8 Dec update.",
-   "claims": [
-    {
-     "text": "A money glitch pays 1 million per minute.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=yQm37MBK6h0",
-     "source_dated": null,
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "unconfirmed"
-    }
-   ],
-   "angle": "Skip.",
-   "suggested_title": "Skip",
-   "signal": "rising",
-   "source_url": "https://www.youtube.com/watch?v=yQm37MBK6h0",
-   "source_views": 205757,
-   "source_subs": 18900,
-   "extra_sources": [],
-   "channel_id": "UC1igdYFk3j0yvKGeN-4LyDA",
-   "channel_handle": "@milehigh28",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:12Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "*NEVER SEEN* NEW GTA 6 MONEY GLITCH! 1 MILLION PER MIN! GTA 6 MONEY GLITCH! GTA 6 GLITCHES!",
-    "hook_type": [
-     "warning / urgency",
-     "bold claim"
-    ],
-    "first_second": "not checked",
-    "shape": "1:04 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 10,
-   "title": "Skip: 'How to date Mandy instead of Lucia'",
-   "what_to_make": "Skip again (skipped 13 Dec). Still growing, but no guide shows a way to date Mandy.",
-   "why_now": "Hidden GtaVI Daily (1,700 subscribers) got 1,248,970 views in 115 hours.",
-   "competition": "3 other videos this week match regex mandy.",
-   "competition_count": 3,
-   "disposition": "skip",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "No source found for a Mandy romance option.",
-   "claims": [
-    {
-     "text": "You can date Mandy instead of Lucia.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=u-curIE0z-g",
-     "source_dated": null,
-     "checked_at": "2026-12-16T12:25:00Z",
-     "intake_status": "unconfirmed"
-    }
-   ],
-   "angle": "Skip.",
-   "suggested_title": "Skip",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=u-curIE0z-g",
-   "source_views": 1248970,
-   "source_subs": 1700,
-   "extra_sources": [],
-   "channel_id": "UCpSj0DSlU0ag67IX136cB3w",
-   "channel_handle": "@hiddengtavi_daily",
-   "views_read_at": "2026-12-16T12:24:09Z",
-   "subscribers_read_at": "2026-12-16T12:24:13Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-09T12:23:50Z",
-   "window_end": "2026-12-16T12:23:50Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "How to Date Mandy Instead of Lucia in GTA 6 (Secret Unlock) 😱 #gtavi #gta6 #gta",
-    "hook_type": [
-     "teacher (how-to)",
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "0:54 long",
+    "shape": "9:33 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
