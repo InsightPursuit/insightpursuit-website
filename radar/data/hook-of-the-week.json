@@ -1,13 +1,22 @@
 {
-  "week": "7 to 13 Dec 2026",
-  "hook_type": "Curiosity gap / \"secret\"",
-  "hook": "Promise one hidden thing (a secret, where someone went, what the game hides) and hold the answer back for a few seconds.",
-  "why": "It led 26 of the week's picks with 34.5M combined views. After launch week, players keep searching for what they missed, and a gap that names one specific secret beats a vague \"secrets\" list.",
-  "formula": "\"The secret to [one specific result] in GTA 6\" or \"Where did [character] go after [chapter]?\". Show the thing in frame 0 and give the answer by second 5-8.",
+  "week": "14 to 20 Dec 2026",
+  "hook_type": "Teacher (how-to) + bold claim",
+  "hook": "Name an absurdly small tool for a big crime (\"Beer is all you need to rob a store\"), then show it working step by step.",
+  "why": "Robbery how-tos were the week's theme on every source. Teacher and bold-claim hooks carried the biggest single videos, because viewers can try the method tonight and the payoff is visible: the store empties, the cash counter jumps.",
+  "formula": "\"[Tiny everyday item] is all you need to rob [place] in GTA 6\". Frame 0 is the item in hand at the door, the payoff (cash or empty store) by second 5, then the steps. Number it as a series. Only post a method you've seen work.",
   "examples": [
-    { "title": "The Secret to a JACKED Jason in GTA 6 🤫", "views": 8864778, "subs": 3270, "url": "https://www.youtube.com/watch?v=khW986eldUw" },
-    { "title": "Where Did Vicki Go After Chapter 2? (GTA 6)", "views": 1573520, "subs": 416, "url": "https://www.youtube.com/watch?v=P2F6063rXnE" },
-    { "title": "Lester Warned Us About Niko… And Nobody Listened", "views": 482995, "subs": 3300, "url": "https://www.youtube.com/watch?v=PFxa1AggdCU" }
+    {
+      "title": "Beer is All You Need to Rob a Store in GTA 6 #4",
+      "views": 3112265,
+      "subs": 6780,
+      "url": "https://www.youtube.com/watch?v=fKLGFkgO8ZA"
+    },
+    {
+      "title": "GTA 6 - How to Rob Fleeca - Tequesta",
+      "views": 2663290,
+      "subs": 1620,
+      "url": "https://www.youtube.com/watch?v=kYAHKVE3VpM"
+    }
   ],
   "own_result": null
 }
