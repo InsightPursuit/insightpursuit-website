@@ -1,585 +1,653 @@
 {
- "edition": "2026-12-21",
- "videos_scanned": 780,
- "featured_rank": 1,
- "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-21T12:24:03Z",
- "picks": [
-  {
-   "rank": 1,
-   "title": "Deny Raul's last request: what really happens",
-   "what_to_make": "Answer the question in one clip: in the Chapter 4 mission 'Sunset', Raul asks Jason to end it before the police get him. Refuse and Lucia takes the gun and does it herself. He dies either way and the ending doesn't change.",
-   "why_now": "GTA 6 Daily (1,230 subscribers) got 949,302 views in 112 hours.",
-   "competition": "0 other videos in today's scan match title regex /\\braul\\b/i.",
-   "competition_count": 0,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Two guides agree: Raul dies whichever choice you make; refusing makes Lucia do it. Neither choice changes the ending.",
-   "claims": [
+  "edition": "2026-12-22",
+  "videos_scanned": 804,
+  "featured_rank": 1,
+  "query_set_id": "collector-v1-24q",
+  "observed_at": "2026-12-22T12:24:06Z",
+  "picks": [
     {
-     "text": "Raul's fate is decided in the Chapter 4 mission 'Sunset' at his houseboat in Ocean Beach Marina, where he asks Jason to end his suffering before the police capture him.",
-     "label": "Verified",
-     "source_url": "https://beebom.com/does-raul-die-in-gta-6/",
-     "source_dated": "2026-11-27",
-     "checked_at": "2026-12-21T12:24:40Z",
-     "intake_status": "verified"
+      "rank": 1,
+      "title": "Rank every story-mode money method, chapter by chapter",
+      "what_to_make": "A tier list of legit story-mode money: Moses car sales (Ch.2), jewelry stores, Randy's Wish List cars, bank vaults (Ch.4). Show each payout as you rank it.",
+      "why_now": "A 3,200-sub channel's 17-minute tier list hit 364K views in under 2 days. Players are mid-story and asking where the real money is.",
+      "competition": "43 other videos in today's scan match /money|cash|rich|$ amount/ in the title",
+      "competition_count": 43,
+      "disposition": "deliver",
+      "trust_badge": "Verified",
+      "trust_note": "Two guides agree on the methods and when they unlock; payouts are guide figures, so say 'up to' and show your own numbers.",
+      "claims": [
+        {
+          "text": "Selling stolen cars to Moses unlocks in Chapter 2 and pays more than $1,000 per car",
+          "label": "Verified",
+          "source_url": "https://dotesports.com/gta/guides/best-ways-to-make-money-early-in-gta-6",
+          "source_dated": "2026-11-30",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        },
+        {
+          "text": "Jewelry stores pay about $10K-$25K, Randy's Wish List cars $30K+, bank vaults up to $205K (Chapter 4)",
+          "label": "Verified",
+          "source_url": "https://www.player.one/gta-6-money-guide-chapter-25000-jewelry-stores-30000-cars-205000-bank-vaults-164633",
+          "source_dated": "2026-11-25",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        }
+      ],
+      "angle": "Legit methods only; rank them by money per real-life minute. Never show a money glitch.",
+      "suggested_title": "Every GTA 6 Money Method Ranked (Story Mode)",
+      "signal": "363,947 views in 41h on a 3,200-sub channel (114x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=VTQyizhcGYY",
+      "source_views": 363947,
+      "source_subs": 3200,
+      "extra_sources": [
+        "https://www.player.one/gta-6-money-guide-chapter-25000-jewelry-stores-30000-cars-205000-bank-vaults-164633"
+      ],
+      "search_seed": "money making",
+      "takedown_risk": {
+        "level": "low",
+        "note": "Story-mode methods only; never show a money or item glitch"
+      },
+      "channel_id": "UCo5D3FUBSE8CXvestaGfvZA",
+      "channel_handle": "@samtheashen",
+      "views_read_at": "2026-12-22T12:24:00Z",
+      "subscribers_read_at": "2026-12-22T12:24:05Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 money making guide",
+        "gta 6 money making chapter 2",
+        "gta 6 money making chapter 3"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:48Z",
+      "hook": {
+        "hook_line": "Ultimate GTA 6 Money Making Tier List",
+        "hook_type": [
+          "list",
+          "teacher (how-to)"
+        ],
+        "first_second": "not checked",
+        "shape": "17:38 long.",
+        "sound": null,
+        "checked": false,
+        "checked_at": "2026-12-22T12:27:00Z",
+        "source": "Research"
+      }
     },
     {
-     "text": "If Jason refuses, Lucia takes the gun and kills Raul herself; he dies either way.",
-     "label": "Verified",
-     "source_url": "https://beebom.com/does-raul-die-in-gta-6/",
-     "source_dated": "2026-11-27",
-     "checked_at": "2026-12-21T12:24:40Z",
-     "intake_status": "verified"
+      "rank": 2,
+      "title": "What a low Jason and Lucia relationship really costs you",
+      "what_to_make": "Show the four levels (Hot Together to Running on Empty), where to check them (hold right on the D-pad), and the quick fixes: missions together, texts, holding hands, pool.",
+      "why_now": "A short about the low-relationship reaction has almost 10M views on a 47K channel. People want to know what the meter actually does.",
+      "competition": "14 other videos in today's scan match /relationship|romance|love|bond/ in the title",
+      "competition_count": 14,
+      "disposition": "deliver",
+      "trust_badge": "Verified",
+      "trust_note": "VGC's guide confirms the four levels, how to raise them, and that a low level costs dialogue, mission options and one ending.",
+      "claims": [
+        {
+          "text": "There are four relationship levels, from Hot Together (4/4) down to Running on Empty (1/4)",
+          "label": "Verified",
+          "source_url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+          "source_dated": "2026-11-19",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        },
+        {
+          "text": "A low level loses some dialogue and mission options and makes one ending unavailable; you can't break them up for good",
+          "label": "Verified",
+          "source_url": "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+          "source_dated": "2026-11-19",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        }
+      ],
+      "angle": "Teach the fix, not the drama: 3 quick ways to climb back a level. Keep off screen: the low-level cutscenes and any ending; describe them instead.",
+      "suggested_title": "Your GTA 6 Relationship Level Is Costing You an Ending",
+      "signal": "9,960,537 views in 139h on a 47,400-sub channel (210x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=aWXbXZ_d62c",
+      "source_views": 9960537,
+      "source_subs": 47400,
+      "extra_sources": [],
+      "search_seed": "relationship level",
+      "takedown_risk": {
+        "level": "medium",
+        "note": "Keep the low-level cutscenes and the ending off screen; talk about them instead"
+      },
+      "channel_id": "UCMc_UA2kotFjh7VZg0o4x7Q",
+      "channel_handle": "@krazy4clash",
+      "views_read_at": "2026-12-22T12:24:02Z",
+      "subscribers_read_at": "2026-12-22T12:24:06Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 relationship levels",
+        "gta 6 relationship level differences",
+        "gta 6 relationship level 1"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:49Z",
+      "hook": {
+        "hook_line": "If you have a low relationship level, Jason will react to Lucia's body in this scene",
+        "hook_type": [
+          "curiosity gap"
+        ],
+        "first_second": "not checked",
+        "shape": "0:35 long.",
+        "sound": null,
+        "checked": false,
+        "checked_at": "2026-12-22T12:27:00Z",
+        "source": "Research"
+      }
     },
     {
-     "text": "Neither choice changes the game's ending.",
-     "label": "Verified",
-     "source_url": "https://games.gg/grand-theft-auto-vi/guides/kill-or-spare-raul-gta-6/",
-     "source_dated": "2026-12-09",
-     "checked_at": "2026-12-21T12:24:30Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Show both choices side by side: 'You can't save Raul. Here's what refusing actually changes.'",
-   "suggested_title": "I Refused Raul's Last Request in GTA 6 (Lucia Did It Instead)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=U-Do5zZ-D7Y",
-   "source_views": 949302,
-   "source_subs": 1230,
-   "extra_sources": [
-    "https://games.gg/grand-theft-auto-vi/guides/kill-or-spare-raul-gta-6/"
-   ],
-   "channel_id": "UCNxePH-WU4N106-l1ONSxEg",
-   "channel_handle": "@gta6daily12",
-   "views_read_at": "2026-12-21T12:23:59Z",
-   "subscribers_read_at": "2026-12-21T12:24:02Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "What Happens When You Deny Raul's Last Request in GTA 6? #gta",
-    "hook_type": [
-     "question"
-    ],
-    "first_second": "not checked",
-    "shape": "1:18 long.",
-    "sound": null,
-    "checked": false,
-    "checked_at": "2026-12-21T12:26:00Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 2,
-   "title": "Lower your Criminal Profile fast before the ending",
-   "what_to_make": "A numbered list of what lowers the Criminal Profile: non-lethal mission and heist objectives, clean getaways the police never see, feeding Dolores the snake, being kind to pets, binning trash, breaking up fights, filming corrupt cops. Say you need Hardened or Professional going into the ending for the best one.",
-   "why_now": "grand6auto (157 subscribers) got 556,783 views in 87 hours.",
-   "competition": "1 other videos in today's scan match title regex /criminal profile/i.",
-   "competition_count": 1,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "SVG guide (30 Nov) lists these methods and says Hardened or Professional is needed for the best ending. The source channel is small (157 subs), so the views are the signal.",
-   "claims": [
-    {
-     "text": "You need a Hardened or Professional Criminal Profile going into the ending to reach the best ending; Violent or Psycho profiles must be lowered first.",
-     "label": "Verified",
-     "source_url": "https://www.svg.com/2331518/gta-6-how-lower-criminal-profile-best-ending/",
-     "source_dated": "2026-11-30",
-     "checked_at": "2026-12-21T12:24:30Z",
-     "intake_status": "verified"
+      "rank": 3,
+      "title": "The secret outfits you can miss forever in Chapter 1",
+      "what_to_make": "Walk through the missable Chapter 1 items: the Rusty Anchor shirt (buy before 'Swamped'), Donnie's Aviators in 'Don Gone', the $475 gold necklace. End on one Easter-egg outfit like the Mario caps.",
+      "why_now": "A 61K channel's '3 secret outfits' short did 765K views in 40 hours, and it's still climbing.",
+      "competition": "4 other videos in today's scan match /outfit|clothes|shirt|hat|cap|mask|pajama/ in the title",
+      "competition_count": 4,
+      "disposition": "deliver",
+      "trust_badge": "Verified",
+      "trust_note": "A dated guide (18 Dec) lists each item, how to unlock it, and which ones disappear after Chapter 1.",
+      "claims": [
+        {
+          "text": "The Rusty Anchor T-shirt goes on sale after the 'Ring the Bell!' side job and disappears if you don't buy it before 'Swamped'",
+          "label": "Verified",
+          "source_url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+          "source_dated": "2026-12-18",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        },
+        {
+          "text": "Chapter 1 items vanish if you leave Chapter 1 too early",
+          "label": "Verified",
+          "source_url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+          "source_dated": "2026-12-18",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        }
+      ],
+      "angle": "'Buy this before mission X or it's gone forever' is urgency people act on. Name the mission on screen.",
+      "suggested_title": "Get These GTA 6 Outfits Before Chapter 1 Ends (Missable)",
+      "signal": "765,536 views in 40h on a 61,100-sub channel (13x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=cCAFm5ymA_U",
+      "source_views": 765536,
+      "source_subs": 61100,
+      "extra_sources": [],
+      "search_seed": "outfits",
+      "takedown_risk": {
+        "level": "low",
+        "note": "Show the shops and pickups, not mission cutscenes"
+      },
+      "channel_id": "UC1T4CMLaarleHoPk9UYYXZg",
+      "channel_handle": "@heroforfunz",
+      "views_read_at": "2026-12-22T12:24:00Z",
+      "subscribers_read_at": "2026-12-22T12:24:04Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 outfits jason",
+        "gta 6 outfits lucia",
+        "gta 6 outfits ideas"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:50Z",
+      "hook": {
+        "hook_line": "3 SECRET OUTFITS You Can Unlock in GTA 6",
+        "hook_type": [
+          "list",
+          "curiosity gap"
+        ],
+        "first_second": "not checked",
+        "shape": "0:30 long.",
+        "sound": null,
+        "checked": false,
+        "checked_at": "2026-12-22T12:27:00Z",
+        "source": "Research"
+      }
     },
     {
-     "text": "Non-lethal objectives, unseen clean getaways, feeding Dolores, being friendly to pets, throwing away trash, breaking up fights and filming corrupt police lower the profile.",
-     "label": "Verified",
-     "source_url": "https://www.svg.com/2331518/gta-6-how-lower-criminal-profile-best-ending/",
-     "source_dated": "2026-11-30",
-     "checked_at": "2026-12-21T12:24:30Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Save-this checklist: 'Do these 7 things before the last mission.'",
-   "suggested_title": "Do These 7 Things Before GTA 6's Last Mission (Best Ending)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=harzAdHwTow",
-   "source_views": 556783,
-   "source_subs": 157,
-   "extra_sources": [
-    "https://dotesports.com/gta/guides/gta-6-criminal-profile"
-   ],
-   "channel_id": "UC1J1rpGpAjyE65y21Bi8qTA",
-   "channel_handle": "@grand6autow",
-   "views_read_at": "2026-12-21T12:23:59Z",
-   "subscribers_read_at": "2026-12-21T12:24:01Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "GTA 6 Criminal Profile: How to Lower It Fast (And Still Get the Good Ending) #gta6",
-    "hook_type": [
-     "teacher (how-to)"
-    ],
-    "first_second": "not checked",
-    "shape": "0:58 long.",
-    "sound": null,
-    "checked": false,
-    "checked_at": "2026-12-21T12:26:00Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 3,
-   "title": "Steal the photographer's DSLR at Grassrivers",
-   "what_to_make": "Show the route: Grassrivers Visitor Center (Shoeless Caves, northeast of Key Lento), the photographer behind it by the water, push him in, jump in after him, grab the camera. End on the honest twist: it works like binoculars and the photo mode does more.",
-   "why_now": "OnceWasted (1,790 subscribers) got 790,314 views in 142 hours.",
-   "competition": "2 other videos in today's scan match title regex /camera|dslr/i.",
-   "competition_count": 2,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "PetaPixel (16 Dec) walked through it. The camera is a keepable item but has almost no function, so don't oversell it.",
-   "claims": [
-    {
-     "text": "Push the NPC photographer behind the Grassrivers Visitor Center into the water and jump in after him; he drops a DSLR you keep permanently.",
-     "label": "Verified",
-     "source_url": "https://petapixel.com/2026/12/16/theres-a-dslr-camera-in-gta-vi-heres-how-you-get-it/",
-     "source_dated": "2026-12-16",
-     "checked_at": "2026-12-21T12:24:30Z",
-     "intake_status": "verified"
+      "rank": 4,
+      "title": "The Comet S2: the best car for the Shoreline race",
+      "what_to_make": "Show why the Pfister Comet S2 fits the Shoreline race (rating 780, the top of its 500-780 band) and how Lucia gets it in 'Company Cars'. Race it once on camera.",
+      "why_now": "IKONation's Comet build video has 857K views on a 23.5K channel. Racing setups are getting search traffic now.",
+      "competition": "1 other videos in today's scan match /comet|race|racing|fastest car|best car/ in the title",
+      "competition_count": 1,
+      "disposition": "deliver",
+      "trust_badge": "Verified",
+      "trust_note": "A 16 Dec guide gives the Comet S2's rating, the race bands, and how to get it.",
+      "claims": [
+        {
+          "text": "The Pfister Comet S2 rates 780, the highest car allowed in the Shoreline race's 500-780 band",
+          "label": "Verified",
+          "source_url": "https://allthings.how/gta-6-best-street-race-car/",
+          "source_dated": "2026-12-16",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        },
+        {
+          "text": "The Comet S2 becomes Lucia's car if you pick it in the story mission 'Company Cars'",
+          "label": "Verified",
+          "source_url": "https://allthings.how/gta-6-best-street-race-car/",
+          "source_dated": "2026-12-16",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        }
+      ],
+      "angle": "Prove it with a clean lap time. Say your own car's rating may read a few points lower.",
+      "suggested_title": "The Only Car You Need for GTA 6 Street Races",
+      "signal": "857,275 views in 111h on a 23,500-sub channel (36x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=kryWxVTplM0",
+      "source_views": 857275,
+      "source_subs": 23500,
+      "extra_sources": [],
+      "search_seed": "comet",
+      "takedown_risk": {
+        "level": "low",
+        "note": "Fine to show racing; skip the 'Company Cars' cutscene itself"
+      },
+      "channel_id": "UC7ZMzUhe6BhTPDtst9ttN6g",
+      "channel_handle": "@ikonationgaming",
+      "views_read_at": "2026-12-22T12:24:00Z",
+      "subscribers_read_at": "2026-12-22T12:24:05Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 comet s2",
+        "gta 6 comet s2 hardtop",
+        "gta 6 comet 88"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:50Z",
+      "hook": {
+        "hook_line": "Win EVERY GTA 6 RACE with this INSANE COMET build!  #gta6 #gta #gaming #grandtheftauto #gtavi",
+        "hook_type": [
+          "list",
+          "result first"
+        ],
+        "first_second": "not checked",
+        "shape": "2:00 long",
+        "sound": null,
+        "checked": false,
+        "source": "auto from title",
+        "flag": null
+      }
     },
     {
-     "text": "The camera works like binoculars and NPCs react when you aim it at them; it has no other features.",
-     "label": "Verified",
-     "source_url": "https://petapixel.com/2026/12/16/theres-a-dslr-camera-in-gta-vi-heres-how-you-get-it/",
-     "source_dated": "2026-12-16",
-     "checked_at": "2026-12-21T12:24:30Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Rare item hunt with an honest payoff: 'GTA 6's secret DSLR, and what it actually does.'",
-   "suggested_title": "GTA 6's Secret DSLR Camera (How to Get It)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=2ud5QN6HJNQ",
-   "source_views": 790314,
-   "source_subs": 1790,
-   "extra_sources": [
-    "https://www.dexerto.com/gta/gta-6-lets-you-steal-a-tourists-camera-and-keep-it-for-good-3436113/"
-   ],
-   "channel_id": "UCjBMjjr6c_RMWf1c3wsyYZQ",
-   "channel_handle": "@oncewastedgta",
-   "views_read_at": "2026-12-21T12:23:58Z",
-   "subscribers_read_at": "2026-12-21T12:24:02Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "How GTA VI players can unlock a RARE camera 🤯 #gta",
-    "hook_type": [
-     "teacher (how-to)",
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "0:23 long.",
-    "sound": null,
-    "checked": false,
-    "checked_at": "2026-12-21T12:26:00Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 4,
-   "title": "Every bank job, solo and non-lethal",
-   "what_to_make": "A run through bank jobs done solo without killing anyone, tied to the payoff: non-lethal jobs and unseen getaways also lower your Criminal Profile. There are 22 bank jobs (14 small banks, 8 vaults) to pick from.",
-   "why_now": "CombatRPM (2,850 subscribers) got 1,388,919 views in 154 hours.",
-   "competition": "26 other videos in today's scan match title regex /\\bbank\\b|lombank|vault|heist/i.",
-   "competition_count": 26,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Bank job count from FinalBoss (updated 10 Dec); non-lethal lowering the profile from SVG. Solo/undetected runs are shown in the source video, not in a guide. Topic is crowded, so lead with the non-lethal + best-ending angle. Different from yesterday's single-bank Lombank pick.",
-   "claims": [
-    {
-     "text": "There are 22 bank jobs: 14 small banks and 8 large vaults.",
-     "label": "Verified",
-     "source_url": "https://finalboss.io/gta-6-bank-jobs-vaults",
-     "source_dated": "2026-12-10",
-     "checked_at": "2026-12-21T12:24:50Z",
-     "intake_status": "verified"
+      "rank": 5,
+      "title": "Test it: how dangerous is the ocean really?",
+      "what_to_make": "Swim and dive offshore until a shark shows up. Show how far out they live and whether one actually attacks.",
+      "why_now": "TIMMATE's 'never explore the ocean' short did 338K views in 40 hours on a 34K channel.",
+      "competition": "5 other videos in today's scan match /ocean|shark|underwater|sea|diving|scuba/ in the title",
+      "competition_count": 5,
+      "disposition": "deliver",
+      "trust_badge": "Verified",
+      "trust_note": "GTA Base lists sharks in the deep offshore waters and says attacks are rare. The test is yours to film.",
+      "claims": [
+        {
+          "text": "Sharks live in deep offshore waters around Leonida; attacks are rare",
+          "label": "Verified",
+          "source_url": "https://www.gtabase.com/gta-6/animals/shark",
+          "source_dated": null,
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        }
+      ],
+      "angle": "Make the 'is it real?' question the hook, then answer it on camera.",
+      "suggested_title": "I Swam Until a Shark Found Me in GTA 6",
+      "signal": "337,785 views in 40h on a 34,000-sub channel (10x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=4wbrkksR1Q0",
+      "source_views": 337785,
+      "source_subs": 34000,
+      "extra_sources": [],
+      "search_seed": "sharks",
+      "takedown_risk": {
+        "level": "low",
+        "note": "Nothing to keep off screen"
+      },
+      "channel_id": "UCSxRn0UYDqdTZXBkaoe8Zbg",
+      "channel_handle": "@timmate",
+      "views_read_at": "2026-12-22T12:24:00Z",
+      "subscribers_read_at": "2026-12-22T12:24:05Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 sharks location",
+        "gta 6 sharks great white",
+        "gta 6 sharks attack"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:51Z",
+      "hook": {
+        "hook_line": "This is Why You Should NEVER Explore the Ocean in GTA 6",
+        "hook_type": [
+          "warning / urgency"
+        ],
+        "first_second": "not checked",
+        "shape": "0:35 long",
+        "sound": null,
+        "checked": false,
+        "source": "auto from title",
+        "flag": null
+      }
     },
     {
-     "text": "Completing heist objectives non-lethally lowers the Criminal Profile more than killing.",
-     "label": "Verified",
-     "source_url": "https://www.svg.com/2331518/gta-6-how-lower-criminal-profile-best-ending/",
-     "source_dated": "2026-11-30",
-     "checked_at": "2026-12-21T12:24:30Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "'Rob every bank and still get the good ending.'",
-   "suggested_title": "Rob GTA 6 Banks Without Killing Anyone (Best Ending Safe)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=Wx8hjs9RvGA",
-   "source_views": 1388919,
-   "source_subs": 2850,
-   "extra_sources": [],
-   "channel_id": "UCw88cTek34oV-a3wVE5FRNA",
-   "channel_handle": "@combatrpm",
-   "views_read_at": "2026-12-21T12:23:58Z",
-   "subscribers_read_at": "2026-12-21T12:24:02Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "6 SOLO Bank Heists | GTA 6 (Undetected, Non-Lethal)",
-    "hook_type": [
-     "unlabelled"
-    ],
-    "first_second": "not checked",
-    "shape": "28:17 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 5,
-   "title": "Why your GTA 6 cheats don't work yet",
-   "what_to_make": "Explain the catch: the cheat list appears after you finish the story, each cheat has its own unlock (body armor = 100 workouts), you enter them on the phone with a D-pad combo, and using one turns off trophies and saving until you reload.",
-   "why_now": "YashTube (3,310 subscribers) got 1,278,551 views in 155 hours.",
-   "competition": "3 other videos in today's scan match title regex /cheat/i.",
-   "competition_count": 3,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "GTAbase cheat page (no date shown) explains the unlock rules and trophy penalty. Show only codes from that page.",
-   "claims": [
-    {
-     "text": "The Cheats list appears only after finishing the story, and each cheat has its own unlock requirement; entering a code early does nothing.",
-     "label": "Verified",
-     "source_url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
-     "source_dated": null,
-     "checked_at": "2026-12-21T12:24:50Z",
-     "intake_status": "verified"
+      "rank": 6,
+      "title": "Test it: falling physics, GTA 6 vs 5 vs 4",
+      "what_to_make": "Drop each protagonist off the same kind of height in all three games. Show them side by side and let viewers vote.",
+      "why_now": "A 3,100-sub channel's comparison has almost 5M views. Side-by-side physics tests travel well.",
+      "competition": "24 other videos in today's scan match /vs gta 4/5|physics|comparison|ragdoll/ in the title",
+      "competition_count": 24,
+      "disposition": "deliver",
+      "trust_badge": "Player reports",
+      "trust_note": "This is a test you film yourself; nothing to verify beyond your own footage.",
+      "claims": [
+        {
+          "text": "The source video is a side-by-side falling test across GTA 4, 5 and 6",
+          "label": "Player reports",
+          "source_url": "https://www.youtube.com/watch?v=kwb39LaOi7M",
+          "source_dated": null,
+          "checked_at": "2026-12-22T12:25:42Z",
+          "intake_status": "player_reports"
+        }
+      ],
+      "angle": "Ask 'which one hurts the most?' in the caption to start comment fights.",
+      "suggested_title": "GTA 6 vs GTA 5 vs GTA 4: Falling Physics",
+      "signal": "4,977,180 views in 119h on a 3,100-sub channel (1606x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=kwb39LaOi7M",
+      "source_views": 4977180,
+      "source_subs": 3100,
+      "extra_sources": [],
+      "search_seed": "ragdoll",
+      "takedown_risk": {
+        "level": "low",
+        "note": "Nothing to keep off screen"
+      },
+      "channel_id": "UCDjnYPv5TByCwF1fiG2Ol9g",
+      "channel_handle": "@grandzilo",
+      "views_read_at": "2026-12-22T12:24:00Z",
+      "subscribers_read_at": "2026-12-22T12:24:05Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 ragdoll physics",
+        "gta 6 ragdoll kills",
+        "gta 6 ragdoll compilation"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:52Z",
+      "hook": {
+        "hook_line": "GTA 6 vs GTA 5 vs GTA 4 – Falling Physics Comparison ☠️",
+        "hook_type": [
+          "comparison"
+        ],
+        "first_second": "not checked",
+        "shape": "0:35 long",
+        "sound": null,
+        "checked": false,
+        "source": "auto from title",
+        "flag": null
+      }
     },
     {
-     "text": "Using a cheat disables trophies and saving until you quit; reloading your save re-enables trophies.",
-     "label": "Verified",
-     "source_url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
-     "source_dated": null,
-     "checked_at": "2026-12-21T12:24:50Z",
-     "intake_status": "verified"
+      "rank": 7,
+      "title": "Test it: call Lucia while Jason dances",
+      "what_to_make": "Start a dance and phone Lucia mid-move, then try other actions during calls. Film what she says.",
+      "why_now": "'Call Lucia while you dance' has 1.13M views on a 19.7K channel. The creator calls it Part 2 of an experiments series.",
+      "competition": "2 other videos in today's scan match /call|phone|dance/ in the title",
+      "competition_count": 2,
+      "disposition": "deliver",
+      "trust_badge": "Player reports",
+      "trust_note": "One player's clip; film it yourself before you claim what she does.",
+      "claims": [
+        {
+          "text": "Calling Lucia while dancing triggers a reaction (one player's video)",
+          "label": "Player reports",
+          "source_url": "https://www.youtube.com/watch?v=dZTdRn53qiQ",
+          "source_dated": null,
+          "checked_at": "2026-12-22T12:25:42Z",
+          "intake_status": "player_reports"
+        }
+      ],
+      "angle": "Make it a series: one 'what if you call Lucia while...' per day.",
+      "suggested_title": "What Lucia Says If You Call Her Mid-Dance",
+      "signal": "1,128,976 views in 157h on a 19,700-sub channel (57x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=dZTdRn53qiQ",
+      "source_views": 1128976,
+      "source_subs": 19700,
+      "extra_sources": [],
+      "search_seed": "call lucia while dancing",
+      "takedown_risk": {
+        "level": "low",
+        "note": "Nothing to keep off screen"
+      },
+      "channel_id": "UC9UnjGUUlj5MQ7zU6f6MZLg",
+      "channel_handle": "@secret_locations_hub",
+      "views_read_at": "2026-12-22T12:24:02Z",
+      "subscribers_read_at": "2026-12-22T12:24:05Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [],
+      "search_terms_read_at": "2026-12-22T12:26:52Z",
+      "hook": {
+        "hook_line": "Call Lucia while you dance in GTA 6 and watch what she does 😂 #gta6 #shorts",
+        "hook_type": [
+          "humor"
+        ],
+        "first_second": "not checked",
+        "shape": "0:24 long",
+        "sound": null,
+        "checked": false,
+        "source": "auto from title",
+        "flag": null
+      }
     },
     {
-     "text": "The Body Armor cheat unlocks after 100 workouts.",
-     "label": "Verified",
-     "source_url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
-     "source_dated": null,
-     "checked_at": "2026-12-21T12:24:50Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Fix the frustration: 'Typed the code and nothing happened? Here's why.'",
-   "suggested_title": "GTA 6 Cheats Not Working? Here's Why",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=EIvcEn-eiz0",
-   "source_views": 1278551,
-   "source_subs": 3310,
-   "extra_sources": [
-    "https://beebom.com/gta-6-cheat-codes/"
-   ],
-   "channel_id": "UChIm8j-lpRQz7ipZ65B9eog",
-   "channel_handle": "@yashtubeoriginal",
-   "views_read_at": "2026-12-21T12:23:58Z",
-   "subscribers_read_at": "2026-12-21T12:24:01Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "GTA 6 SECRET Cheat Codes! 😱 Save This!",
-    "hook_type": [
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "0:09 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 6,
-   "title": "Meet the actors behind Jason and Lucia",
-   "what_to_make": "Side by side: Dylan Rourke (Jason, his first game role) and Manni L. Perez (Lucia), who won Best Performance at The Game Awards 2026. Real clips of the characters, then the award moment.",
-   "why_now": "GTA Facts Guy (2,230 subscribers) got 3,748,490 views in 156 hours.",
-   "competition": "4 other videos in today's scan match title regex /voice actor|manni|rourke|best performance/i.",
-   "competition_count": 4,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "VGC (19 Nov) confirms Dylan Rourke plays Jason; Beebom (11 Dec) confirms Manni L. Perez won Best Performance. 'Sounds nothing like him' in the source is opinion.",
-   "claims": [
-    {
-     "text": "Dylan Rourke plays Jason Duval and Manni L. Perez plays Lucia; they confirmed it in a joint statement.",
-     "label": "Verified",
-     "source_url": "https://www.videogameschronicle.com/news/see-yall-in-leonida-jasons-actor-finally-confirms-hes-in-gta-6/",
-     "source_dated": "2026-11-19",
-     "checked_at": "2026-12-21T12:24:50Z",
-     "intake_status": "verified"
+      "rank": 8,
+      "title": "Hold: can you respray a police car?",
+      "what_to_make": "Hold. A big creator says yes; a 12 Dec guide says Pay 'n' Spray refuses the police cruiser. Test it on camera before you post a claim.",
+      "why_now": "DarkViperAU's short has 2.16M views, so the question is hot.",
+      "competition": "1 other videos in today's scan match /police car|cop car|respray|pay n spray/ in the title",
+      "competition_count": 1,
+      "disposition": "hold",
+      "trust_badge": "Disputed",
+      "trust_note": "The sources disagree; settle it with your own test first.",
+      "claims": [
+        {
+          "text": "You can respray police cars in GTA 6",
+          "label": "Disputed",
+          "source_url": "https://www.youtube.com/watch?v=yND9wJBu7BA",
+          "source_dated": null,
+          "checked_at": "2026-12-22T12:25:42Z",
+          "intake_status": "unconfirmed"
+        },
+        {
+          "text": "Pay 'n' Spray says 'Not interested' in the police cruiser (Vapid Stanier G2)",
+          "label": "Disputed",
+          "source_url": "https://allthings.how/gta-6-police-car-register/",
+          "source_dated": "2026-12-12",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "unconfirmed"
+        }
+      ],
+      "angle": "If you can do it on camera, 'they said it's impossible' is your hook.",
+      "suggested_title": "Can You Respray a Cop Car in GTA 6? I Tested It",
+      "signal": "2,155,606 views in 109h on a 2,410,000-sub channel (1x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=yND9wJBu7BA",
+      "source_views": 2155606,
+      "source_subs": 2410000,
+      "extra_sources": [],
+      "search_seed": "respray police car",
+      "takedown_risk": {
+        "level": "low",
+        "note": "Nothing to keep off screen"
+      },
+      "channel_id": "UCV6mNrW8CrmWtcxWfQXy11g",
+      "channel_handle": "@darkviperau",
+      "views_read_at": "2026-12-22T12:24:00Z",
+      "subscribers_read_at": "2026-12-22T12:24:06Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [],
+      "search_terms_read_at": "2026-12-22T12:26:53Z",
+      "hook": {
+        "hook_line": "You Can Respray Police Cars In GTA 6 #gta6 #gtavi #gtaonline",
+        "hook_type": [
+          "unlabelled"
+        ],
+        "first_second": "not checked",
+        "shape": "0:39 long",
+        "sound": null,
+        "checked": false,
+        "source": "auto from title",
+        "flag": null
+      }
     },
     {
-     "text": "Manni L. Perez won Best Performance at The Game Awards 2026 for Lucia.",
-     "label": "Verified",
-     "source_url": "https://beebom.com/manni-l-perez-wins-best-performance-at-the-game-awards-2026/",
-     "source_dated": "2026-12-11",
-     "checked_at": "2026-12-21T12:25:20Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Award-season reaction: 'The voice of Lucia just won Best Performance. Here's who plays Jason.'",
-   "suggested_title": "Who Plays Jason and Lucia in GTA 6? (Award Winner)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=359YytbIWG4",
-   "source_views": 3748490,
-   "source_subs": 2230,
-   "extra_sources": [
-    "https://www.youtube.com/watch?v=7KFgD_hInjc"
-   ],
-   "channel_id": "UCbBg-xn_awshCSuLn_khk4g",
-   "channel_handle": "@gtafactsguy",
-   "views_read_at": "2026-12-21T12:24:00Z",
-   "subscribers_read_at": "2026-12-21T12:24:01Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "Jason's Voice Actor Sounds NOTHING Like Him 😳🎙️",
-    "hook_type": [
-     "comparison",
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "0:31 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 7,
-   "title": "Leonida vs real Florida, place by place",
-   "what_to_make": "Split-screen pairs: Vice City = Miami, Ocean Beach = South Beach, Port Vice City = PortMiami, Leonida Keys = Florida Keys, Grassrivers = the Everglades, Port Gellhorn = Panama City.",
-   "why_now": "PixelFlash (673 subscribers) got 1,196,768 views in 137 hours.",
-   "competition": "20 other videos in today's scan match title regex /map in real life|real life|florida/i.",
-   "competition_count": 20,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Comparisons from GTAbase's Leonida vs Florida guide (no date shown). Use real-world photos you have rights to.",
-   "claims": [
-    {
-     "text": "Vice City is based on Miami, Leonida Keys on the Florida Keys, Grassrivers on the Everglades, Port Gellhorn on Panama City and Port Vice City on PortMiami.",
-     "label": "Verified",
-     "source_url": "https://www.gtabase.com/articles/gta-6/how-gta-6-s-leonida-compares-to-real-life-florida-locations",
-     "source_dated": null,
-     "checked_at": "2026-12-21T12:25:20Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "'Every GTA 6 place is real. Here's where.'",
-   "suggested_title": "GTA 6 Map vs Real Florida (Every Location)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=ODh721_Tq00",
-   "source_views": 1196768,
-   "source_subs": 673,
-   "extra_sources": [],
-   "channel_id": "UCHogWrMSOccbIy4ljkIGZ8Q",
-   "channel_handle": "@pixelflash09",
-   "views_read_at": "2026-12-21T12:24:00Z",
-   "subscribers_read_at": "2026-12-21T12:24:01Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "The GTA 6 Map in Real Life",
-    "hook_type": [
-     "unlabelled"
-    ],
-    "first_second": "not checked",
-    "shape": "1:34 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 8,
-   "title": "Test it: the sniper nest the cops can't find",
-   "what_to_make": "Your own challenge run: pick a high sniper spot, hold out as the wanted level rises, and log how long the police take to reach you.",
-   "why_now": "Madd Jason (900 subscribers) got 460,412 views in 136 hours.",
-   "competition": "2 other videos in today's scan match title regex /snip/i.",
-   "competition_count": 2,
-   "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "Two small channels (900 and 941 subs) broke out with this challenge this week; it's gameplay, not a fixed fact, so show your own run. Close to yesterday's 6-star tank pick but still growing.",
-   "claims": [
-    {
-     "text": "Players report sniper spots where police struggle to reach them during high wanted levels.",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=6lOIeu55-8g",
-     "source_dated": null,
-     "checked_at": "2026-12-21T12:25:20Z",
-     "intake_status": "player_reports"
-    }
-   ],
-   "angle": "'How long can I last up here?' with a timer on screen.",
-   "suggested_title": "I Hid in the Best GTA 6 Sniper Nest (Cops Couldn't Find Me)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=6lOIeu55-8g",
-   "source_views": 460412,
-   "source_subs": 900,
-   "extra_sources": [
-    "https://www.youtube.com/watch?v=gwSC4vdrRcw"
-   ],
-   "channel_id": "UCgnVlXH-GH_BPaVnF5gGQWg",
-   "channel_handle": "@maddjasond",
-   "views_read_at": "2026-12-21T12:23:58Z",
-   "subscribers_read_at": "2026-12-21T12:24:02Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "I Found The Perfect Sniper Nest in GTA 6 (Cops Can't Find Me)",
-    "hook_type": [
-     "result first"
-    ],
-    "first_second": "not checked",
-    "shape": "18:42 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 9,
-   "title": "Hold: what body type actually changes",
-   "what_to_make": "Wait. Guides confirm eating and the gym change how Jason and Lucia look, but none we read confirms any effect on speed, stamina or fighting.",
-   "why_now": "VeyronGTA (968 subscribers) got 440,987 views in 158 hours.",
-   "competition": "1 other videos in today's scan match title regex /body type|weight|muscle|\\bgym\\b/i.",
-   "competition_count": 1,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "Kotaku (19 Nov) and All Things How confirm the look changes; gameplay effects are not confirmed in either source.",
-   "claims": [
-    {
-     "text": "Eating and exercise change Jason's and Lucia's muscle and body fat, which changes the character model.",
-     "label": "Verified",
-     "source_url": "https://kotaku.com/grand-theft-auto-6-weight-muscle-gain-fat-jason-lucia-2000758438",
-     "source_dated": "2026-11-19",
-     "checked_at": "2026-12-21T12:25:20Z",
-     "intake_status": "verified"
+      "rank": 9,
+      "title": "Hold: 'the GTA Online character is canon'",
+      "what_to_make": "Hold. Only Valentina's crossover is confirmed. Nothing we found confirms the Online protagonist is canon.",
+      "why_now": "663K views on a 3,470-sub channel in under 3 days.",
+      "competition": "1 other videos in today's scan match /canon|gta online/ in the title",
+      "competition_count": 1,
+      "disposition": "hold",
+      "trust_badge": "Unconfirmed",
+      "trust_note": "The crossover is real; the 'canon' claim isn't confirmed.",
+      "claims": [
+        {
+          "text": "Valentina from GTA Online's Money Fronts appears in GTA 6",
+          "label": "Verified",
+          "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-already-confirmed-the-first-gta-online-character-to-return-and-their-glow-up-for-rockstars-sequel-is-mind-blowing/",
+          "source_dated": "2026-08-28",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        },
+        {
+          "text": "The GTA Online protagonist is canon in GTA 6",
+          "label": "Unconfirmed",
+          "source_url": "https://www.youtube.com/watch?v=4COp9DEvrtY",
+          "source_dated": null,
+          "checked_at": "2026-12-22T12:25:42Z",
+          "intake_status": "unconfirmed"
+        }
+      ],
+      "angle": "If you cover it, make it 'Valentina is back', not 'Online is canon'.",
+      "suggested_title": "This GTA Online Character Is in GTA 6",
+      "signal": "662,773 views in 66h on a 3,470-sub channel (191x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=4COp9DEvrtY",
+      "source_views": 662773,
+      "source_subs": 3470,
+      "extra_sources": [],
+      "search_seed": "gta online character",
+      "takedown_risk": {
+        "level": "medium",
+        "note": "Keep story cutscenes with Valentina off screen; describe them"
+      },
+      "channel_id": "UCiZjz46Gj8O98eI_y0_GmqQ",
+      "channel_handle": "@wakyuz",
+      "views_read_at": "2026-12-22T12:24:01Z",
+      "subscribers_read_at": "2026-12-22T12:24:06Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 gta online character reference",
+        "gta 6 gta 5 online character"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:53Z",
+      "hook": {
+        "hook_line": "GTA 6: GTA Online Character Is Canon #gta6 #gtaonline #canon",
+        "hook_type": [
+          "unlabelled"
+        ],
+        "first_second": "not checked",
+        "shape": "0:14 long",
+        "sound": null,
+        "checked": false,
+        "source": "auto from title",
+        "flag": null
+      }
     },
     {
-     "text": "Body type changes speed, stamina or melee.",
-     "label": "Unconfirmed",
-     "source_url": "https://allthings.how/gta-6-how-the-weight-muscle-and-exhaustion-system-works/",
-     "source_dated": null,
-     "checked_at": "2026-12-21T12:24:30Z",
-     "intake_status": "unconfirmed"
+      "rank": 10,
+      "title": "Skip: 'Glitch a locked bank for $1M'",
+      "what_to_make": "Skip. It's a money glitch video, and Rockstar removes videos that promote money glitches.",
+      "why_now": "484K views, but the format puts a channel at takedown risk.",
+      "competition": "54 other videos in today's scan match /glitch/ in the title",
+      "competition_count": 54,
+      "disposition": "skip",
+      "trust_badge": "Official",
+      "trust_note": "Rockstar's own policy lists money glitch videos for takedown.",
+      "claims": [
+        {
+          "text": "Rockstar removes videos that encourage cheating, including money glitches and exploits",
+          "label": "Official",
+          "source_url": "https://support.rockstargames.com/en-US/articles/7bNaeoMFTV0iUDGhStTXvz",
+          "source_dated": "2025-01-10",
+          "checked_at": "2026-12-22T12:25:00Z",
+          "intake_status": "verified"
+        }
+      ],
+      "angle": "Make the legit money tier list (pick 1) instead.",
+      "suggested_title": "Skip",
+      "signal": "484,408 views in 62h on a 990-sub channel (489x its subs)",
+      "source_url": "https://www.youtube.com/watch?v=ILFYYViUbFE",
+      "source_views": 484408,
+      "source_subs": 990,
+      "extra_sources": [],
+      "search_seed": "bank glitch",
+      "takedown_risk": {
+        "level": "high",
+        "note": "Money glitch promotion; don't make it"
+      },
+      "channel_id": "UCnT3ZYrJZNDf-0ba7Stclmw",
+      "channel_handle": "@vicecrave",
+      "views_read_at": "2026-12-22T12:24:01Z",
+      "subscribers_read_at": "2026-12-22T12:24:06Z",
+      "query_set_id": "collector-v1-24q",
+      "window_start": "2026-12-15T12:23:47Z",
+      "window_end": "2026-12-22T12:23:47Z",
+      "urgency": "normal",
+      "expires_at": null,
+      "search_terms": [
+        "gta 6 bank robbery glitch",
+        "gta 6 bank vault glitch",
+        "gta 6 bank money glitch"
+      ],
+      "search_terms_read_at": "2026-12-22T12:26:54Z",
+      "hook": {
+        "hook_line": "Glitch Inside This LOCKED Bank and Make $1M in GTA 6 🤯",
+        "hook_type": [
+          "unlabelled"
+        ],
+        "first_second": "not checked",
+        "shape": "2:16 long",
+        "sound": null,
+        "checked": false,
+        "source": "auto from title",
+        "flag": null
+      }
     }
-   ],
-   "angle": "Only the look changes are safe to show today.",
-   "suggested_title": "(hold)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=LbIiwFe59Dw",
-   "source_views": 440987,
-   "source_subs": 968,
-   "extra_sources": [],
-   "channel_id": "UCquW4IuEMxNDGHJ6gCqs0ww",
-   "channel_handle": "@veyrongta",
-   "views_read_at": "2026-12-21T12:23:58Z",
-   "subscribers_read_at": "2026-12-21T12:24:01Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "Everything Your Body Type Actually Changes in GTA 6",
-    "hook_type": [
-     "bold claim"
-    ],
-    "first_second": "not checked",
-    "shape": "8:50 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 10,
-   "title": "Skip: 'Jason and Lucia are dead, you play clones'",
-   "what_to_make": "Don't make it. It's a fan theory with no in-game source shown.",
-   "why_now": "@Real OrVice (2,260 subscribers) got 1,544,511 views in 46 hours.",
-   "competition": "2 other videos in today's scan match title regex /clone/i.",
-   "competition_count": 2,
-   "disposition": "skip",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "A theory video; no guide or Rockstar source supports it. Not labelled False because we have no proof either way.",
-   "claims": [
-    {
-     "text": "Jason and Lucia are dead and the player controls clones.",
-     "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=V3IgXYfui38",
-     "source_dated": null,
-     "checked_at": "2026-12-21T12:25:20Z",
-     "intake_status": "unconfirmed"
-    }
-   ],
-   "angle": "None.",
-   "suggested_title": "(skip)",
-   "signal": "breakout",
-   "source_url": "https://www.youtube.com/watch?v=V3IgXYfui38",
-   "source_views": 1544511,
-   "source_subs": 2260,
-   "extra_sources": [],
-   "channel_id": "UCblmYxBXmoAEgdp3E5a7Sug",
-   "channel_handle": "@realorvice",
-   "views_read_at": "2026-12-21T12:23:58Z",
-   "subscribers_read_at": "2026-12-21T12:24:01Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-14T12:23:47Z",
-   "window_end": "2026-12-21T12:23:47Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "hook": {
-    "hook_line": "in GTA 6 Jason and Lucia Are Dead… You're Playing as Their Clones.. 😱 #gta6 #shorts",
-    "hook_type": [
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "1:16 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  }
- ]
+  ]
 }
