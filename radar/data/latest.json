@@ -1,298 +1,346 @@
 {
- "edition": "2026-12-25",
- "videos_scanned": 681,
+ "edition": "2026-12-26",
+ "videos_scanned": 691,
  "featured_rank": 1,
  "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-25T12:24:11Z",
+ "observed_at": "2026-12-26T12:24:09Z",
  "picks": [
   {
-   "rank": 1,
-   "title": "Fastest car in GTA 6: the Hot Rod Build-Elite that maxes speed at 9.9",
-   "what_to_make": "Short build guide: where the Fathom FR36 spawns (Gellhorn Raceway drag strip, save and reload), register it at Pay 'n' Spray ($3,650), Stockyard Speedshop Hot Rod Build-Elite: speed 5.4 to 9.9, acceleration 5.8 to 8.1. Mention the Sultan and Futo also reach 9.9 speed but not 8.1 acceleration.",
-   "why_now": "1,140-sub channel hit 626K views in about 4 days; only 2 other videos on it this week.",
-   "competition": "2 other videos (title regex: fastest car|fathom|hot ?rod|top speed|9\\.9 speed)",
+   "title": "Two legendary guns hidden at the Black Eagle warehouse in Balsero",
+   "what_to_make": "Short walk-up guide: the warehouse behind the Black Eagle Ammu-Nation in Balsero. Enter on the left side, knock out the staff so nobody calls the cops, move the pallets with the forklift, grab the M306 TMR rifle off the counter. Then show the Kalinga from the weapon storage keypad. No story requirement, so anyone can do it now.",
+   "why_now": "2,570-sub channel hit 615K views in under 2 days and is still climbing; only 2 other legendary-weapon videos this week.",
+   "competition": "2 other videos (title regex: legendary|black eagle|kalinga|m306)",
    "competition_count": 2,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "Car, spawn spots, $3,650 registration and the 9.9 / 8.1 stats match Gfinity's guide. The source title's '10.2 speed with nitrous' is not backed by any guide: don't repeat it.",
+   "trust_note": "Rifle location, forklift step and 'no story requirement' match Vulkk's guide; the Kalinga at the same warehouse matches Beebom's legendary list. Beebom says the Kalinga needs a keypad code but doesn't give it, so don't show a code you haven't tested.",
    "claims": [
     {
-     "text": "The Fathom FR36 with the Hot Rod Build-Elite reaches 9.9 max speed and 8.1 acceleration, the best combination in the game",
+     "text": "The legendary Black Eagle Import M306 TMR rifle is on a counter in the warehouse behind the Black Eagle Ammu-Nation in Balsero, behind pallets you move with a forklift; no story requirement",
      "label": "Verified",
-     "source_url": "https://www.gfinityesports.com/article/gta-6-how-to-get-the-fastest-car-in-the-game",
-     "source_dated": "2026-12-18",
-     "checked_at": "2026-12-25T12:22:00Z",
+     "source_url": "https://vulkk.com/2026/11/23/where-to-find-the-legendary-black-eagle-import-m306-tmr-rifle-in-gta-6/",
+     "source_dated": "2026-11-23",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "The Sultan and Futo also reach 9.9 max speed with the build",
+     "text": "The legendary Black Eagle Import Kalinga is in the Black Eagle warehouse weapon storage, opened via a computer keypad",
      "label": "Verified",
-     "source_url": "https://www.gfinityesports.com/article/gta-6-how-to-get-the-fastest-car-in-the-game",
-     "source_dated": "2026-12-18",
-     "checked_at": "2026-12-25T12:22:00Z",
+     "source_url": "https://beebom.com/gta-6-legendary-weapons/",
+     "source_dated": "2026-11-24",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "verified"
-    },
-    {
-     "text": "The Sultan hits 10.2 speed with nitrous",
-     "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=W4jB127Q_vg",
-     "source_dated": null,
-     "checked_at": "2026-12-25T12:24:11Z",
-     "intake_status": "unconfirmed"
     }
    ],
-   "angle": "Open on the speed bar jumping to 9.9 on the Speedshop screen, then 'and it's a car you can steal for free'.",
-   "suggested_title": "The FASTEST Car in GTA 6 Is FREE (Hot Rod Build)",
-   "signal": "625,894 views on a 1,140-sub channel (549x subs)",
-   "source_url": "https://www.youtube.com/watch?v=W4jB127Q_vg",
-   "source_views": 625894,
-   "source_subs": 1140,
+   "angle": "Open on the forklift lifting the last pallet and the rifle on the counter, then 'two legendary guns, one building, no mission needed'.",
+   "suggested_title": "2 LEGENDARY Guns Hidden in ONE Building (GTA 6)",
    "extra_sources": [
-    "https://www.gfinityesports.com/article/gta-6-how-to-get-the-fastest-car-in-the-game"
+    "https://vulkk.com/2026/11/23/where-to-find-the-legendary-black-eagle-import-m306-tmr-rifle-in-gta-6/",
+    "https://beebom.com/gta-6-legendary-weapons/"
    ],
-   "search_seed": "fastest car",
+   "search_seed": "legendary weapons",
    "takedown_risk": {
     "level": "low",
-    "note": "Free-roam car build; no story content."
+    "note": "Free-roam location guide; no story content."
    },
-   "channel_id": "UC1o_J62UtFUJQ1j2jybEdRw",
-   "channel_handle": "@finally-offline",
-   "views_read_at": "2026-12-25T12:24:08Z",
-   "subscribers_read_at": "2026-12-25T12:24:11Z",
+   "source_url": "https://www.youtube.com/watch?v=sanF2-T-_Fw",
+   "source_views": 614798,
+   "source_subs": 2570,
+   "signal": "614,798 views on a 2,570-sub channel (239x subs)",
+   "rank": 1,
+   "channel_id": "UCpHtGHaSriItnVsHl2jJ0Lg",
+   "channel_handle": "@linkedinfelon",
+   "views_read_at": "2026-12-26T12:24:07Z",
+   "subscribers_read_at": "2026-12-26T12:24:09Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 fastest car location",
-    "gta 6 fastest car in the game",
-    "gta 6 fastest car guide"
+    "gta 6 legendary weapons chapter 1",
+    "gta 6 legendary weapons locations",
+    "gta 6 legendary weapons chapter 2"
    ],
-   "search_terms_read_at": "2026-12-25T12:26:36Z",
+   "search_terms_read_at": "2026-12-26T12:26:10Z",
    "hook": {
-    "hook_line": "How to get the fastest car in GTA 6, the Sultan hot rod build hits 10.2 speed with nitrous #GTA6",
+    "hook_line": "How to Get 2 Hidden Legendary Weapons at Black Eagle in GTA 6",
     "hook_type": [
      "teacher (how-to)"
     ],
     "first_second": "not checked",
-    "shape": "0:25 long",
+    "shape": "1:02 long",
     "sound": null,
     "checked": false,
-    "checked_at": "2026-12-25T12:24:30Z",
+    "checked_at": "2026-12-26T12:30:00Z",
     "source": "Research"
    }
   },
   {
-   "rank": 2,
-   "title": "Steal the NPC-only glasses you can't buy in any store",
-   "what_to_make": "Short: slap the NPC, the glasses drop, grab them. Three spots: Charcoal Square Glasses (group of three outside Fabiola's Unisex Salon, Rockridge, 12-6 PM), Faded Black Rectangle Specs (woman at Clip & Fade, Stockyard; knock them off, don't kill her if you want to keep a Professional profile), Faded Black Round Glasses (hotel staff around Washington Beach, Ocean Beach, Bayside).",
-   "why_now": "1,300-sub channel hit 1.87M views in about 5 days; only 1 other video on it this week.",
-   "competition": "1 other video (title regex: glasses|specs|shades|steal.*(hat|accessor)|npc.*(outfit|cloth|item))",
-   "competition_count": 1,
+   "title": "Yasmani's jewelry jobs: do Casa de Empeño first and get the Snap Gun",
+   "what_to_make": "Order guide: the 3 jobs (Casa de Empeño, Richardson Jewelry, Donovan Banks & Co.) unlock after Chapter 3 and can be done in any order. Do Casa de Empeño first (smallest, no back door), hand the loot to Yasmani, get the Snap Gun, then use it on the back doors of the other two with no alarm. Smash the front cases for extra cash. Safe codes 1680 / 6815 / 0104.",
+   "why_now": "838-sub channel hit 394K views; 3 other jewelry videos this week but none on the job order.",
+   "competition": "3 other videos (title regex: yasmani|jewel)",
+   "competition_count": 3,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "Slap mechanic and all three locations match Gfinity (21 Dec); the Rockridge salon group also matches The Tab.",
+   "trust_note": "Unlock, order, Snap Gun, $20,000 base payout and the three safe codes all match PowerPyx's walkthrough (updated 27 Nov).",
    "claims": [
     {
-     "text": "Slap an NPC and their accessory falls off so you can pick it up",
+     "text": "Yasmani's Jewelry Jobs unlock after Chapter 3 and can be done in any order; doing Casa de Empeño first gets you the Snap Gun, which opens doors without alarms",
      "label": "Verified",
-     "source_url": "https://www.gfinityesports.com/article/gta-6-best-accessories-you-can-steal-from-npcs-where-to-find-them",
-     "source_dated": "2026-12-21",
-     "checked_at": "2026-12-25T12:22:00Z",
+     "source_url": "https://powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough",
+     "source_dated": "2026-11-27",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "Charcoal Square Glasses: group of three outside Fabiola's Unisex Salon in Rockridge, 12 PM to 6 PM",
+     "text": "Objective items pay $20,000, plus extra for whatever else you steal; safe codes are 1680, 6815 and 0104",
      "label": "Verified",
-     "source_url": "https://thetab.com/2026/12/21/these-are-the-exact-locations-to-find-gta-6s-rare-npc-only-hats-glasses-and-accessories",
-     "source_dated": "2026-12-21",
-     "checked_at": "2026-12-25T12:22:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "Faded Black Rectangle Specs come from a woman NPC at Clip & Fade in Stockyard",
-     "label": "Verified",
-     "source_url": "https://www.gfinityesports.com/article/gta-6-best-accessories-you-can-steal-from-npcs-where-to-find-them",
-     "source_dated": "2026-12-21",
-     "checked_at": "2026-12-25T12:22:00Z",
+     "source_url": "https://powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough",
+     "source_dated": "2026-11-27",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Open mid-slap with the glasses flying off, then 'no store sells these'.",
-   "suggested_title": "No Store Sells These Glasses in GTA 6 (So Take Them)",
-   "signal": "1,871,196 views on a 1,300-sub channel (1439x subs)",
-   "source_url": "https://www.youtube.com/watch?v=Hly9i4rqvL4",
-   "source_views": 1871196,
-   "source_subs": 1300,
+   "angle": "Open on the Snap Gun popping a back door silently: 'do the jobs in THIS order and you never trip an alarm'.",
+   "suggested_title": "Do Yasmani's Jobs in THIS Order (GTA 6)",
    "extra_sources": [
-    "https://www.gfinityesports.com/article/gta-6-best-accessories-you-can-steal-from-npcs-where-to-find-them",
-    "https://thetab.com/2026/12/21/these-are-the-exact-locations-to-find-gta-6s-rare-npc-only-hats-glasses-and-accessories"
+    "https://powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough"
    ],
-   "search_seed": "npc glasses",
+   "search_seed": "jewelry jobs",
    "takedown_risk": {
     "level": "low",
-    "note": "Free-roam item; no story content."
+    "note": "Story-mode side job, not an online money glitch; skip the Chapter 3 cutscenes."
    },
-   "channel_id": "UCdpOs2Z5JjAIFxPglxCvNaA",
-   "channel_handle": "@gemzapegg",
-   "views_read_at": "2026-12-25T12:24:09Z",
-   "subscribers_read_at": "2026-12-25T12:24:10Z",
+   "source_url": "https://www.youtube.com/watch?v=6JjBQfrIHas",
+   "source_views": 394066,
+   "source_subs": 838,
+   "signal": "394,066 views on a 838-sub channel (470x subs)",
+   "rank": 2,
+   "channel_id": "UCt5tvkSSoHMcbcuXONm1I6g",
+   "channel_handle": "@unpackedgaming",
+   "views_read_at": "2026-12-26T12:24:04Z",
+   "subscribers_read_at": "2026-12-26T12:24:07Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 best npc glasses"
+    "gta 6 yasmani jewelry jobs",
+    "gta 6 yasmani's jewelry jobs walkthrough",
+    "gta 6 yasmani jewelry jobs stealth"
    ],
-   "search_terms_read_at": "2026-12-25T12:26:36Z",
+   "search_terms_read_at": "2026-12-26T12:26:11Z",
    "hook": {
-    "hook_line": "So we're all after that one NPC in gta 6 for these glasses 👓#gta6 #gaming #npc#grandthefta",
+    "hook_line": "How To Get Max Payouts From Yasmani Jewely Jobs In GTA 6 💰 (Here is thr Correct Order) #gta6",
+    "hook_type": [
+     "teacher (how-to)"
+    ],
+    "first_second": "not checked",
+    "shape": "1:45 long",
+    "sound": null,
+    "checked": false,
+    "checked_at": "2026-12-26T12:30:00Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "Spare Felipe the getaway driver and he gifts you a nitrous Impaler",
+   "what_to_make": "Explain the choice, not the story: Felipe ditches the crew only if The Cartel Heist goes badly; in Chapter 4 Andrea sends you after him. Spare him and he later texts you and gives you his black-on-black Impaler with nitrous already fitted; Andrea just replies with a thumbs-up. Show the car, not the cutscenes.",
+   "why_now": "6,810-sub channel hit 3.1M views in 4 days; no other video on Felipe this week.",
+   "competition": "0 other videos (title regex: felipe|getaway driver|bad driver)",
+   "competition_count": 0,
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "Felipe fleeing after a bad heist, the Chapter 4 kill/spare choice and the free Impaler with nitrous all match Insider Gaming (4 Dec).",
+   "claims": [
+    {
+     "text": "Felipe, the Cartel Heist getaway driver, abandons the team if the heist goes badly",
+     "label": "Verified",
+     "source_url": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
+     "source_dated": "2026-12-04",
+     "checked_at": "2026-12-26T12:25:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "If you spare Felipe in Chapter 4 he later gives you his custom black-on-black Impaler with pre-installed nitrous, with no real consequence from Andrea",
+     "label": "Verified",
+     "source_url": "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/",
+     "source_dated": "2026-12-04",
+     "checked_at": "2026-12-26T12:25:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Open on the black Impaler hitting nitrous: 'this car is your reward for NOT killing someone'. Keep the cutscenes off screen; talk about the choice instead.",
+   "suggested_title": "Don't Kill Felipe in GTA 6 (Free Nitrous Car)",
+   "extra_sources": [
+    "https://insider-gaming.com/should-you-kill-or-spare-felipe-in-gta-6-bad-driver-side-mission-explained/"
+   ],
+   "search_seed": "felipe",
+   "takedown_risk": {
+    "level": "medium",
+    "note": "Keep the Chapter 3-4 cutscenes and Felipe's outcome off screen; show the Impaler and talk about the choice instead."
+   },
+   "source_url": "https://www.youtube.com/watch?v=qlINbi6cnXI",
+   "source_views": 3106997,
+   "source_subs": 6810,
+   "signal": "3,106,997 views on a 6,810-sub channel (456x subs)",
+   "rank": 3,
+   "channel_id": "UCiLF9qJ6XrygFKlHKDqDweA",
+   "channel_handle": "@loredonia",
+   "views_read_at": "2026-12-26T12:24:06Z",
+   "subscribers_read_at": "2026-12-26T12:24:08Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 felipe car",
+    "gta 6 felipe gift",
+    "gta 6 felipe death"
+   ],
+   "search_terms_read_at": "2026-12-26T12:26:12Z",
+   "hook": {
+    "hook_line": "Your Getaway Driver Only Ditches You If You Do This",
     "hook_type": [
      "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "0:34 long",
+    "shape": "1:20 long",
     "sound": null,
     "checked": false,
-    "checked_at": "2026-12-25T12:26:00Z",
+    "checked_at": "2026-12-26T12:30:00Z",
     "source": "Research"
    }
   },
   {
-   "rank": 3,
-   "title": "Chapter 4: do these before you pick up the Y Hotel note",
-   "what_to_make": "Checklist short: the note at the Y Hotel front desk ends free roam and starts a long run of missions and freezes your checking account. Before it: finish Chapter 4 missables, refill armor and rifle ammo, carry cash, move money to family savings, make a manual save.",
-   "why_now": "6,550-sub channel hit 819K views in under 3 days; 1 other video on it this week.",
-   "competition": "1 other video (title regex: y hotel|point of no return|chapter 4|before (you )?(pick|start)|missable)",
-   "competition_count": 1,
+   "title": "The 'bulletproof' Zorrusso: only the tires are, here's what that really means",
+   "what_to_make": "Myth-test: the Zorrusso is in a garage in Peacock Estates (south of Peacock Bay), needs a Key Cloner and over $80,000 to register, and only its tires are bulletproof. Test it in a 3-star chase vs the Buckingham Bourbon Windsor or the Devil's Rope Gauntlet, the other two bulletproof cars.",
+   "why_now": "1,340-sub channel hit 665K views; 3 other Zorrusso/bulletproof videos, none correcting the 'cops can't stop it' claim.",
+   "competition": "3 other videos (title regex: bulletproof|zorr?usso|batmobile|armou?red)",
+   "competition_count": 3,
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "Beebom's Chapter 4 guide confirms the note is the point of no return and lists the prep. We covered this on 9 Dec; it's growing again.",
+   "trust_note": "Location, Key Cloner, $80,000+ registration and 'only the tires are bulletproof' match VGC (10 Dec). The source's 'cops can't stop' line is not backed; frame it as a test.",
    "claims": [
     {
-     "text": "Picking up the note at the Y Hotel front desk ends free roam and starts a long run of main missions",
+     "text": "The bulletproof Zorrusso is in a Peacock Estates garage, needs a Key Cloner and over $80,000 to register, and only its tires are bulletproof",
      "label": "Verified",
-     "source_url": "https://beebom.com/gta-6-chapter-4-missables-items/",
-     "source_dated": "2026-12-02",
-     "checked_at": "2026-12-25T12:22:00Z",
+     "source_url": "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/",
+     "source_dated": "2026-12-10",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "Your checking account is frozen after you pick up the note",
-     "label": "Verified",
-     "source_url": "https://beebom.com/gta-6-chapter-4-missables-items/",
-     "source_dated": "2026-12-02",
-     "checked_at": "2026-12-25T12:22:00Z",
-     "intake_status": "verified"
+     "text": "The Zorrusso build is a getaway car cops can't stop",
+     "label": "Unconfirmed",
+     "source_url": "https://www.youtube.com/watch?v=Ms1cy6GQN28",
+     "source_dated": null,
+     "checked_at": "2026-12-26T12:25:00Z",
+     "intake_status": "unconfirmed"
     }
    ],
-   "angle": "Open on the hand reaching for the note: 'stop, you lose everything after this'. Keep the mission cutscenes after the note off screen; talk about it instead.",
-   "suggested_title": "DON'T Pick Up This Note in GTA 6 Until You Do This",
-   "signal": "819,234 views on a 6,550-sub channel (125x subs)",
-   "source_url": "https://www.youtube.com/watch?v=6MQ_qvkUJVU",
-   "source_views": 819234,
-   "source_subs": 6550,
+   "angle": "Open mid-chase with tires shot and still rolling, then 'but the GLASS isn't bulletproof'.",
+   "suggested_title": "GTA 6's 'Bulletproof' Car Has One BIG Problem",
    "extra_sources": [
-    "https://beebom.com/gta-6-chapter-4-missables-items/"
+    "https://www.videogameschronicle.com/guide/gta-6-bulletproof-car-locations/"
    ],
-   "search_seed": "chapter 4",
-   "takedown_risk": {
-    "level": "medium",
-    "note": "Keep the cutscenes after the note off screen; talk about what happens instead."
-   },
-   "channel_id": "UCiLF9qJ6XrygFKlHKDqDweA",
-   "channel_handle": "@loredonia",
-   "views_read_at": "2026-12-25T12:24:09Z",
-   "subscribers_read_at": "2026-12-25T12:24:11Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 chapter 4 walkthrough",
-    "gta 6 chapter 4 ending",
-    "gta 6 chapter 4 tips"
-   ],
-   "search_terms_read_at": "2026-12-25T12:26:37Z",
-   "hook": {
-    "hook_line": "Don't Pick Up This Note In GTA 6 Chapter 4",
-    "hook_type": [
-     "warning / urgency"
-    ],
-    "first_second": "not checked",
-    "shape": "1:16 long",
-    "sound": null,
-    "checked": false,
-    "checked_at": "2026-12-25T12:25:00Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 4,
-   "title": "The Pretender: the secret Port Gellhorn boss and its shotgun",
-   "what_to_make": "Walkthrough: garage with 'Welcome to the Hell hole' graffiti on Gellhorn Avenue (a block south of the water tower), midnight to 4 AM, friendly replies, ride in Steve's van, look into the fire. Rewards: permanent max-health boost, Hellspawn Comshot 12 shotgun, Circles of Hell top, demon tattoos.",
-   "why_now": "3,950-sub channel hit 474K views; 0 other videos on it this week. Covered 6 Dec, new breakout now.",
-   "competition": "0 other videos (title regex: pretender|secret boss|hell ?hole|hellspawn|boss)",
-   "competition_count": 0,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Location, start steps and rewards match guided.news (26 Nov). Source video is Turkish; we did not confirm it shows the same boss.",
-   "claims": [
-    {
-     "text": "The Pretender encounter starts at a garage on Gellhorn Avenue in northern Port Gellhorn, from Chapter 2, best midnight to 4 AM",
-     "label": "Verified",
-     "source_url": "https://guided.news/en/guides/gta-6-the-pretender-doom-boss-hellspawn-shotgun/",
-     "source_dated": "2026-11-26",
-     "checked_at": "2026-12-25T12:22:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "Beating it gives a permanent max-health increase and the Hellspawn Comshot 12 shotgun",
-     "label": "Verified",
-     "source_url": "https://guided.news/en/guides/gta-6-the-pretender-doom-boss-hellspawn-shotgun/",
-     "source_dated": "2026-11-26",
-     "checked_at": "2026-12-25T12:22:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Open on the fire-gazing prompt, then 'this is how you get GTA 6's demon shotgun'.",
-   "suggested_title": "GTA 6's SECRET Boss Gives You a Demon Shotgun",
-   "signal": "473,391 views on a 3,950-sub channel (120x subs)",
-   "source_url": "https://www.youtube.com/watch?v=pzFti7zfCqg",
-   "source_views": 473391,
-   "source_subs": 3950,
-   "extra_sources": [
-    "https://guided.news/en/guides/gta-6-the-pretender-doom-boss-hellspawn-shotgun/"
-   ],
-   "search_seed": "secret boss",
+   "search_seed": "bulletproof car",
    "takedown_risk": {
     "level": "low",
-    "note": "Optional side encounter, not main story."
+    "note": "Free-roam car test; no story content."
    },
-   "channel_id": "UC6sD-3OREWe6n5v_jMpi3sQ",
-   "channel_handle": "@gtabolgesi",
-   "views_read_at": "2026-12-25T12:24:07Z",
-   "subscribers_read_at": "2026-12-25T12:24:10Z",
+   "source_url": "https://www.youtube.com/watch?v=Ms1cy6GQN28",
+   "source_views": 665317,
+   "source_subs": 1340,
+   "signal": "665,317 views on a 1,340-sub channel (497x subs)",
+   "rank": 4,
+   "channel_id": "UC1o_J62UtFUJQ1j2jybEdRw",
+   "channel_handle": "@finally-offline",
+   "views_read_at": "2026-12-26T12:24:05Z",
+   "subscribers_read_at": "2026-12-26T12:24:09Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 secret boss guide",
-    "gta 6 secret boss fight"
+    "gta 6 bulletproof car location",
+    "gta 6 bulletproof car test",
+    "gta 6 bulletproof car ambrosia"
    ],
-   "search_terms_read_at": "2026-12-25T12:26:37Z",
+   "search_terms_read_at": "2026-12-26T12:26:12Z",
    "hook": {
-    "hook_line": "GTA 6 Port Gellhorn Gizli Görev ve Boss Taktiği #gta6 #shorts",
+    "hook_line": "How to build the bulletproof Batmobile in GTA 6, the Zorusso getaway car cops can't stop #GTA6",
+    "hook_type": [
+     "contrarian",
+     "teacher (how-to)"
+    ],
+    "first_second": "not checked",
+    "shape": "1:20 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Rob a clothing store and what you can walk out with",
+   "what_to_make": "Test it on your own save: rob one clothing store, show what drops and what the clerk does. Say it's your test, not a guide claim.",
+   "why_now": "2,240-sub channel hit 996K views; 2 other store-robbery videos.",
+   "competition": "2 other videos (title regex: clothing store|clothes store|loot.*store|rob.*store)",
+   "competition_count": 2,
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "Guides confirm you can rob almost any store, but none lists clothing-store loot. Show your own result.",
+   "claims": [
+    {
+     "text": "You can loot a clothing store in GTA 6 for rare items",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=Y5ztb_7mgRs",
+     "source_dated": null,
+     "checked_at": "2026-12-26T12:25:00Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Open on the clerk's hands going up mid-store.",
+   "suggested_title": "I Robbed a CLOTHING Store in GTA 6",
+   "extra_sources": [],
+   "search_seed": "rob store",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Free-roam robbery; no story content."
+   },
+   "source_url": "https://www.youtube.com/watch?v=Y5ztb_7mgRs",
+   "source_views": 996005,
+   "source_subs": 2240,
+   "signal": "996,005 views on a 2,240-sub channel (445x subs)",
+   "rank": 5,
+   "channel_id": "UCXdRhLNMnfYImG6kmldNAzg",
+   "channel_handle": "@mizlygames",
+   "views_read_at": "2026-12-26T12:24:04Z",
+   "subscribers_read_at": "2026-12-26T12:24:08Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 rob store with beer",
+    "gta 6 rob stores without cops",
+    "gta 6 rob store with 6 pack"
+   ],
+   "search_terms_read_at": "2026-12-26T12:26:13Z",
+   "hook": {
+    "hook_line": "You Must Loot This Clothing Store in GTA 6 🔥",
     "hook_type": [
      "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "1:04 long",
+    "shape": "1:30 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
@@ -300,240 +348,59 @@
    }
   },
   {
-   "rank": 5,
-   "title": "Test it: GTA 5 cops vs GTA 6 cops, side by side",
-   "what_to_make": "Split-screen test: same crime, same star level in GTA 5 and GTA 6; how fast cops arrive, how they search, how long you last.",
-   "why_now": "8,230-sub channel hit 3.26M views in about 2 days; no other side-by-side cop video this week.",
-   "competition": "0 other videos (title regex: GTA 5 vs ... cop pattern, see source)",
-   "competition_count": 0,
+   "title": "Secret car-upgrade spots players keep finding (series format)",
+   "what_to_make": "Numbered series: one hidden upgrade spot per short, 'part 1, part 2'. The source is on part 5. Only show spots you've found yourself.",
+   "why_now": "883-sub channel hit 1.1M views on part 5; 1 other video.",
+   "competition": "1 other video (title regex: upgrade location|secret upgrade)",
+   "competition_count": 1,
    "disposition": "deliver",
    "trust_badge": "Player reports",
-   "trust_note": "Comparison footage, not a factual claim; film your own runs.",
+   "trust_note": "The video doesn't say which upgrade or where in its title; no guide to check against.",
    "claims": [
     {
-     "text": "GTA 6 cops are much harder to escape than GTA 5 cops",
+     "text": "There are secret upgrade locations in GTA 6",
      "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=ZK4QzsZSods",
+     "source_url": "https://www.youtube.com/watch?v=3B29AGRTDcU",
      "source_dated": null,
-     "checked_at": "2026-12-25T12:24:11Z",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "player_reports"
     }
    ],
-   "angle": "Open on GTA 6 cops boxing you in within a second, then cut to GTA 5.",
-   "suggested_title": "GTA 5 Cops vs GTA 6 Cops (There's No Escape)",
-   "signal": "3,256,517 views on a 8,230-sub channel (396x subs)",
-   "source_url": "https://www.youtube.com/watch?v=ZK4QzsZSods",
-   "source_views": 3256517,
-   "source_subs": 8230,
+   "angle": "Open on the upgrade menu already open with a stat jumping.",
+   "suggested_title": "Secret Upgrade Spot in GTA 6 (Part 1)",
    "extra_sources": [],
-   "search_seed": "cops vs gta 5",
+   "search_seed": "car upgrades",
    "takedown_risk": {
     "level": "low",
-    "note": "Free-roam gameplay; no story content."
+    "note": "Free-roam; no story content."
    },
-   "channel_id": "UC0x6S18IiuQnyRPDdYSfRjg",
-   "channel_handle": "@vicenpulse",
-   "views_read_at": "2026-12-25T12:24:09Z",
-   "subscribers_read_at": "2026-12-25T12:24:10Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 cops vs gta 5 cops",
-    "gta 6 cops vs gta v",
-    "gta 4 vs gta 5 vs gta 6 cops"
-   ],
-   "search_terms_read_at": "2026-12-25T12:26:38Z",
-   "hook": {
-    "hook_line": "GTA 5 vs GTA 6 Cops: There Is NO Escape!",
-    "hook_type": [
-     "comparison"
-    ],
-    "first_second": "not checked",
-    "shape": "0:20 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
+   "source_url": "https://www.youtube.com/watch?v=3B29AGRTDcU",
+   "source_views": 1115396,
+   "source_subs": 883,
+   "signal": "1,115,396 views on a 883-sub channel (1263x subs)",
    "rank": 6,
-   "title": "Tips I wish I knew sooner (long video, pick your own 10)",
-   "what_to_make": "A 10-tip short or 20-tip long video from your own playthrough; numbered, one tip per 10 s.",
-   "why_now": "2,300-sub channel hit 356K views on a 20-minute video; tips lists keep working.",
-   "competition": "6 other videos (title regex: \\btips\\b|things i wish|tips and tricks)",
-   "competition_count": 6,
-   "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "Each tip must be tested on your own save; the list format is proven, the tips are on you.",
-   "claims": [
-    {
-     "text": "Long tips lists are breaking out for small channels this week",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=Ws9SncVdeZo",
-     "source_dated": null,
-     "checked_at": "2026-12-25T12:24:11Z",
-     "intake_status": "player_reports"
-    }
-   ],
-   "angle": "Lead with your single most surprising tip in second 1, not a list intro.",
-   "suggested_title": "GTA 6: 20 Tips I Wish I Knew Sooner",
-   "signal": "355,740 views on a 2,300-sub channel (155x subs)",
-   "source_url": "https://www.youtube.com/watch?v=Ws9SncVdeZo",
-   "source_views": 355740,
-   "source_subs": 2300,
-   "extra_sources": [],
-   "search_seed": "tips",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Avoid story reveals in examples."
-   },
-   "channel_id": "UC7NJ86wVJMVUCTnCaLrFPTw",
-   "channel_handle": "@blueboygta",
-   "views_read_at": "2026-12-25T12:24:08Z",
-   "subscribers_read_at": "2026-12-25T12:24:10Z",
+   "channel_id": "UCs5O0408L1d_C7O-ogqseog",
+   "channel_handle": "@vicerush-c3u",
+   "views_read_at": "2026-12-26T12:24:04Z",
+   "subscribers_read_at": "2026-12-26T12:24:07Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 tips and tricks",
-    "gta 6 tips no spoilers",
-    "gta 6 tips for beginners"
+    "gta 6 car upgrades explained",
+    "gta 6 car upgrades guide",
+    "grand theft auto 6 car upgrades"
    ],
-   "search_terms_read_at": "2026-12-25T12:26:38Z",
+   "search_terms_read_at": "2026-12-26T12:26:13Z",
    "hook": {
-    "hook_line": "GTA 6: 50 Tips I Wish I Knew Sooner (Don't Skip #38)",
+    "hook_line": "(part- 5)Secret Upgrade Location in GTA 6 #gta #gta6 #gta6secrets #gta6gameplay  #shorts",
     "hook_type": [
-     "list"
-    ],
-    "first_second": "not checked",
-    "shape": "20:11 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 7,
-   "title": "Test it: who has better aim, Jason or Arthur Morgan?",
-   "what_to_make": "Side-by-side shooting test: Jason in GTA 6 vs Arthur in Red Dead Redemption 2, same targets.",
-   "why_now": "4,990-sub channel hit 1.63M views in under 3 days.",
-   "competition": "4 other videos mention Arthur (title regex: arthur)",
-   "competition_count": 4,
-   "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "Comparison footage; no factual claim beyond what you film.",
-   "claims": [
-    {
-     "text": "Jason vs Arthur aim comparisons are breaking out",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=B-qxxhJmr4M",
-     "source_dated": null,
-     "checked_at": "2026-12-25T12:24:11Z",
-     "intake_status": "player_reports"
-    }
-   ],
-   "angle": "Open on both reticles hitting at the same moment.",
-   "suggested_title": "Who Has Better Aim: Jason or Arthur?",
-   "signal": "1,626,945 views on a 4,990-sub channel (326x subs)",
-   "source_url": "https://www.youtube.com/watch?v=B-qxxhJmr4M",
-   "source_views": 1626945,
-   "source_subs": 4990,
-   "extra_sources": [],
-   "search_seed": "jason vs arthur",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Gameplay only; no story content."
-   },
-   "channel_id": "UCjC61xymkf5vES9q5L9hMWw",
-   "channel_handle": "@lagismygoal",
-   "views_read_at": "2026-12-25T12:24:09Z",
-   "subscribers_read_at": "2026-12-25T12:24:11Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 jason vs arthur morgan",
-    "gta 6 jason vs arthur morgan voice",
-    "gta 6 jason and arthur"
-   ],
-   "search_terms_read_at": "2026-12-25T12:26:39Z",
-   "hook": {
-    "hook_line": "Who has Better Aim, Jason or Arthur? #gta6 #gaming #shorts",
-    "hook_type": [
-     "question"
-    ],
-    "first_second": "not checked",
-    "shape": "0:33 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 8,
-   "title": "Hidden map changes most players drove past",
-   "what_to_make": "Short: 5 map details you can film yourself, each one shown on the map and then on the ground.",
-   "why_now": "1,850-sub channel hit 218K views; 0 other map-change videos this week.",
-   "competition": "0 other videos (title regex: map change|hidden map|map (detail|secret))",
-   "competition_count": 0,
-   "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "We didn't check the source's 25 changes; only show ones you find on your own save.",
-   "claims": [
-    {
-     "text": "The source lists 25 hidden map changes",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=Yv0l4OS3L7w",
-     "source_dated": null,
-     "checked_at": "2026-12-25T12:24:11Z",
-     "intake_status": "player_reports"
-    }
-   ],
-   "angle": "Open zoomed on the map marker, hard cut to the place.",
-   "suggested_title": "5 Map Secrets in GTA 6 You Drove Past",
-   "signal": "218,095 views on a 1,850-sub channel (118x subs)",
-   "source_url": "https://www.youtube.com/watch?v=Yv0l4OS3L7w",
-   "source_views": 218095,
-   "source_subs": 1850,
-   "extra_sources": [],
-   "search_seed": "map secrets",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Free-roam locations only."
-   },
-   "channel_id": "UCUhtFSHekNNYPaFpJAjmGEw",
-   "channel_handle": "@joltzgta",
-   "views_read_at": "2026-12-25T12:24:09Z",
-   "subscribers_read_at": "2026-12-25T12:24:11Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta vi map secrets",
-    "gta 6 map edge secrets",
-    "gta 6 north map secrets"
-   ],
-   "search_terms_read_at": "2026-12-25T12:26:40Z",
-   "hook": {
-    "hook_line": "25 HIDDEN Map Changes in GTA 6!",
-    "hook_type": [
-     "list",
      "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "24:53 long",
+    "shape": "1:41 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
@@ -541,59 +408,189 @@
    }
   },
   {
-   "rank": 9,
-   "title": "Hold: 'Jason IS Arthur Morgan'",
-   "what_to_make": "Hold. Fan theory with no Rockstar source; only make it clearly framed as a theory.",
-   "why_now": "2,860-sub channel hit 699K views; 3 other videos push the same theory.",
-   "competition": "3 other videos (title regex: arthur morgan|jason (is|=) arthur|jason morgan)",
-   "competition_count": 3,
+   "title": "Lucia 'hitwoman' outfit builds from store clothes",
+   "what_to_make": "Build 3 assassin-style Lucia outfits from shop clothes and name where each piece is sold.",
+   "why_now": "1,160-sub channel hit 211K views; 2 other outfit videos.",
+   "competition": "2 other videos (title regex: outfit|hitwoman|assassin)",
+   "competition_count": 2,
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "Fan outfit builds; the pieces are whatever you find in stores. Nothing to fact-check beyond your own screen.",
+   "claims": [
+    {
+     "text": "Lucia can be dressed in assassin-style outfits from in-game stores",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=7APDab2BPbA",
+     "source_dated": null,
+     "checked_at": "2026-12-26T12:25:00Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Open on the finished outfit walking toward camera, then cut back to the store.",
+   "suggested_title": "3 Hitwoman Outfits for Lucia (GTA 6)",
+   "extra_sources": [],
+   "search_seed": "lucia outfits",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Character customization; no story content."
+   },
+   "source_url": "https://www.youtube.com/watch?v=7APDab2BPbA",
+   "source_views": 211298,
+   "source_subs": 1160,
+   "signal": "211,298 views on a 1,160-sub channel (182x subs)",
+   "rank": 7,
+   "channel_id": "UCZl8j0oJ6qn-FEZkrCQ5cTg",
+   "channel_handle": "@clippieredd",
+   "views_read_at": "2026-12-26T12:24:04Z",
+   "subscribers_read_at": "2026-12-26T12:24:08Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 lucia outfits ideas",
+    "gta 6 lucia outfits bikini",
+    "gta 6 lucia outfits tutorial"
+   ],
+   "search_terms_read_at": "2026-12-26T12:26:14Z",
+   "hook": {
+    "hook_line": "Best Lucia Assassin Outfits in GTA 6 (Hitwoman Fits)",
+    "hook_type": [
+     "bold claim"
+    ],
+    "first_second": "not checked",
+    "shape": "0:55 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Test it: recreate a famous movie car jump",
+   "what_to_make": "Recreate one famous movie stunt in-game and show the attempt plus the landing. Pick a different movie than the source.",
+   "why_now": "2,470-sub channel hit 1.08M views; no other movie-stunt video this week.",
+   "competition": "0 other videos (title regex: furious|movie (jump|stunt)|stunt jump)",
+   "competition_count": 0,
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "A stunt test; the only claim is what you show on screen.",
+   "claims": [
+    {
+     "text": "The Furious 7 skyscraper jump can be recreated in GTA 6",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=sbL-GM97Y9k",
+     "source_dated": null,
+     "checked_at": "2026-12-26T12:25:00Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Open in the air mid-jump; land it by second 2.",
+   "suggested_title": "GTA 6 Really Let Me Do the MOVIE Jump",
+   "extra_sources": [],
+   "search_seed": "stunt jump",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Free-roam stunt; no story content."
+   },
+   "source_url": "https://www.youtube.com/watch?v=sbL-GM97Y9k",
+   "source_views": 1075967,
+   "source_subs": 2470,
+   "signal": "1,075,967 views on a 2,470-sub channel (436x subs)",
+   "rank": 8,
+   "channel_id": "UCesu8ghutkUtWu-UJYWJfUA",
+   "channel_handle": "@shini51",
+   "views_read_at": "2026-12-26T12:24:06Z",
+   "subscribers_read_at": "2026-12-26T12:24:09Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 stunt jumps",
+    "gta 6 stunt jump locations",
+    "gta 6 stunt jump speedrun"
+   ],
+   "search_terms_read_at": "2026-12-26T12:26:14Z",
+   "hook": {
+    "hook_line": "GTA 6 Really Did the Furious 7 Jump 💀 #shorts #gta6 #fastandfurious #gta #gtavi",
+    "hook_type": [
+     "humor"
+    ],
+    "first_second": "not checked",
+    "shape": "0:27 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Hold: Michael Jai White's GTA 6 audition story",
+   "what_to_make": "Hold. His role (Kordell Grant, Chapter 4 heist crew leader) is confirmed, but we found no source for what he said about auditioning, and the role's outcome is a story reveal.",
+   "why_now": "14,500-sub channel hit 5.8M views.",
+   "competition": "1 other video (title regex: michael jai white|kordell|audition)",
+   "competition_count": 1,
    "disposition": "hold",
    "trust_badge": "Unconfirmed",
-   "trust_note": "No official or guide source links Jason to Arthur Morgan.",
+   "trust_note": "Role confirmed by Beebom (30 Nov); the audition quote isn't in any source we found.",
    "claims": [
     {
-     "text": "Jason is Arthur Morgan",
+     "text": "Michael Jai White plays Kordell Grant, a heist crew leader who appears in Chapter 4",
+     "label": "Verified",
+     "source_url": "https://beebom.com/gta-6-kordell-grant-michael-jai-white/",
+     "source_dated": "2026-11-30",
+     "checked_at": "2026-12-26T12:25:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "Michael Jai White revealed his first GTA 6 audition",
      "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=v0-qI1twrJ0",
+     "source_url": "https://www.youtube.com/watch?v=g_CDsyqczaQ",
      "source_dated": null,
-     "checked_at": "2026-12-25T12:24:11Z",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "unconfirmed"
     }
    ],
-   "angle": "If made, say 'theory' on screen.",
-   "suggested_title": "Is Jason Secretly Arthur Morgan? (Theory)",
-   "signal": "698,867 views on a 2,860-sub channel (244x subs)",
-   "source_url": "https://www.youtube.com/watch?v=v0-qI1twrJ0",
-   "source_views": 698867,
-   "source_subs": 2860,
-   "extra_sources": [],
-   "search_seed": "jason arthur morgan",
+   "angle": "If you make it, stay on the actor and the audition; keep Kordell's story outcome off screen.",
+   "suggested_title": "Hold",
+   "extra_sources": [
+    "https://beebom.com/gta-6-kordell-grant-michael-jai-white/"
+   ],
+   "search_seed": "michael jai white",
    "takedown_risk": {
-    "level": "low",
-    "note": "Theory talk; no cutscenes."
+    "level": "medium",
+    "note": "Keep Kordell's Chapter 4 outcome and cutscenes off screen; talk about the actor instead."
    },
-   "channel_id": "UCfTYUBdmxkuhUiowvuJ7uJw",
-   "channel_handle": "@sirteodorthethird",
-   "views_read_at": "2026-12-25T12:24:08Z",
-   "subscribers_read_at": "2026-12-25T12:24:10Z",
+   "source_url": "https://www.youtube.com/watch?v=g_CDsyqczaQ",
+   "source_views": 5764208,
+   "source_subs": 14500,
+   "signal": "5,764,208 views on a 14,500-sub channel (398x subs)",
+   "rank": 9,
+   "channel_id": "UCgENcnse3jll9W6fkh0q8iQ",
+   "channel_handle": "@gtaheatside",
+   "views_read_at": "2026-12-26T12:24:04Z",
+   "subscribers_read_at": "2026-12-26T12:24:07Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 jason arthur morgan outfit",
-    "gta 6 jason arthur morgan hat",
-    "gta 6 jason arthur morgan edit"
+    "gta 6 michael jai white reaction",
+    "gta 6 michael jai white scene",
+    "michael jai white gta 6"
    ],
-   "search_terms_read_at": "2026-12-25T12:26:40Z",
+   "search_terms_read_at": "2026-12-26T12:26:15Z",
    "hook": {
-    "hook_line": "GTA 6 Jason IS Arthur Morgan? 🤠",
+    "hook_line": "Michael Jai White Reveals His First GTA 6 Audition",
     "hook_type": [
-     "question"
+     "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "0:45 long",
+    "shape": "0:38 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
@@ -601,58 +598,59 @@
    }
   },
   {
-   "rank": 10,
-   "title": "Skip: 'Jason and Lucia are dead, you're playing their clones'",
-   "what_to_make": "Skip. Unproven theory built on story scenes.",
-   "why_now": "5,340-sub channel hit 3.3M views, but the claim has no source and needs story footage to argue.",
-   "competition": "2 other videos (title regex: clone|are dead|already dead|udah mati)",
-   "competition_count": 2,
+   "title": "Skip: 'glitch inside a locked bank for $1M'",
+   "what_to_make": "Skip. Money-glitch promos are the exact kind of video Rockstar removes, and 15 other videos are already on it.",
+   "why_now": "2,860-sub channel hit 1.27M views, but the space is crowded.",
+   "competition": "15 other videos (title regex: bank.*(glitch|\\$)|money glitch|locked bank)",
+   "competition_count": 15,
    "disposition": "skip",
    "trust_badge": "Unconfirmed",
-   "trust_note": "No source supports it; arguing it means showing story reveals.",
+   "trust_note": "No guide backs a $1M bank glitch; glitch promos carry takedown risk.",
    "claims": [
     {
-     "text": "Jason and Lucia are dead and the player controls clones",
+     "text": "A glitch inside a locked bank pays $1M",
      "label": "Unconfirmed",
-     "source_url": "https://www.youtube.com/watch?v=V3IgXYfui38",
+     "source_url": "https://www.youtube.com/watch?v=ILFYYViUbFE",
      "source_dated": null,
-     "checked_at": "2026-12-25T12:24:11Z",
+     "checked_at": "2026-12-26T12:25:00Z",
      "intake_status": "unconfirmed"
     }
    ],
-   "angle": "Don't make it.",
-   "suggested_title": "(skip)",
-   "signal": "3,295,805 views on a 5,340-sub channel (617x subs)",
-   "source_url": "https://www.youtube.com/watch?v=V3IgXYfui38",
-   "source_views": 3295805,
-   "source_subs": 5340,
+   "angle": "Skip.",
+   "suggested_title": "Skip",
    "extra_sources": [],
-   "search_seed": "clone theory",
+   "search_seed": "bank glitch",
    "takedown_risk": {
     "level": "high",
-    "note": "Relies on story cutscenes and reveals; Rockstar removes those."
+    "note": "Money-glitch promotion; Rockstar removes these."
    },
-   "channel_id": "UCblmYxBXmoAEgdp3E5a7Sug",
-   "channel_handle": "@realorvice",
-   "views_read_at": "2026-12-25T12:24:07Z",
-   "subscribers_read_at": "2026-12-25T12:24:10Z",
+   "source_url": "https://www.youtube.com/watch?v=ILFYYViUbFE",
+   "source_views": 1265824,
+   "source_subs": 2860,
+   "signal": "1,265,824 views on a 2,860-sub channel (443x subs)",
+   "rank": 10,
+   "channel_id": "UCnT3ZYrJZNDf-0ba7Stclmw",
+   "channel_handle": "@vicecrave",
+   "views_read_at": "2026-12-26T12:24:04Z",
+   "subscribers_read_at": "2026-12-26T12:24:08Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-18T12:23:57Z",
-   "window_end": "2026-12-25T12:23:57Z",
+   "window_start": "2026-12-19T12:23:52Z",
+   "window_end": "2026-12-26T12:23:52Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 lucia clone theory",
-    "gta 6 jason clone theory"
+    "gta 6 bank robbery glitch",
+    "gta 6 bank vault glitch",
+    "gta 6 bank money glitch"
    ],
-   "search_terms_read_at": "2026-12-25T12:26:41Z",
+   "search_terms_read_at": "2026-12-26T12:26:16Z",
    "hook": {
-    "hook_line": "in GTA 6 Jason and Lucia Are Dead… You're Playing as Their Clones.. 😱 #gta6 #shorts",
+    "hook_line": "Glitch Inside This LOCKED Bank and Make $1M in GTA 6 🤯",
     "hook_type": [
-     "curiosity gap"
+     "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "1:16 long",
+    "shape": "2:16 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
