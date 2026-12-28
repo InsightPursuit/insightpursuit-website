@@ -1,499 +1,296 @@
 {
- "edition": "2026-12-27",
- "videos_scanned": 715,
+ "edition": "2026-12-28",
+ "videos_scanned": 818,
  "featured_rank": 1,
  "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-27T12:24:00Z",
+ "observed_at": "2026-12-28T12:23:54Z",
  "picks": [
   {
-   "rank": 1,
-   "title": "Boost all 3 stats at once: the alien abduction side mission",
-   "what_to_make": "A 60-second how-to: drive east of Port Gellhorn between 10 PM and 2 AM, follow the abandoned car with its lights on, rescue the woman, then the alien south of Hamlet, and show the health, stamina and focus bars going up.",
-   "why_now": "A 546-sub channel's 'Skip the Dream' short is at 592K views in 4 days; most stat guides are long lists, this is the one boost that raises all three.",
-   "competition": "0 other videos in today's scan match /\\bstats?\\b|alien abduct/ (case-insensitive title match)",
-   "competition_count": 0,
+   "title": "Rob the Fleeca bank at VCIA without a shootout",
+   "source_url": "https://www.youtube.com/watch?v=iaJpl7OR1bs",
+   "source_views": 1110057,
+   "source_subs": 4310,
+   "platform": "youtube",
+   "what_to_make": "A 60-second robbery run: Snap Gun on the south side door, knock out the guards, read the safe code off the security computer, empty the vault and drive off. Show your cash total at the end.",
+   "why_now": "A 4,310-sub channel's no-gun Fleeca VCIA robbery is at 1.1M views in under 2 days. Bank robberies open up in Chapter 3, so lots of players are reaching them right now.",
+   "competition": "5 other videos with this exact angle in today's scan",
+   "competition_count": 5,
+   "competition_match": "case-insensitive title regex: fleeca|bank (robbery|heist|job)|rob (a|the) bank; today's scan only",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "Shacknews' permanent stat upgrade list (16 Dec) lists Alien Abduction as the only boost to all stats, with the same time window and route.",
+   "trust_note": "GamesHedge's guide (28 Nov) shows the same route: Snap Gun door, knockouts, safe code from the security room. It lists about 22K dollars after selling the marked bills, so say your own total rather than 140K.",
    "claims": [
     {
-     "text": "The Alien Abduction encounter east of Port Gellhorn (10 PM to 2 AM) permanently raises all stats",
+     "text": "The Fleeca bank at VCIA can be robbed using the Snap Gun side door, guard knockouts and the safe code from the security computer",
      "label": "Verified",
-     "source_url": "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6",
-     "source_dated": "2026-12-16",
-     "checked_at": "2026-12-27T12:25:27Z",
+     "source_url": "https://www.gameshedge.com/how-to-rob-the-fleeca-bank-at-vcia-for-insane-money-in-gta-6/",
+     "source_dated": "2026-11-28",
+     "checked_at": "2026-12-28T12:25:10Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "A no-gun run can take about 140K dollars",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=iaJpl7OR1bs",
+     "source_dated": null,
+     "checked_at": "2026-12-28T12:25:10Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Open on the vault door swinging open, then cut back to the side door. Keep the money number to what your own run shows.",
+   "suggested_title": "Rob the Fleeca Bank in GTA 6 Without Firing a Shot",
+   "signal": "1,110,057 views on a 4,310-sub channel in 46 hours (read 28 Dec, 12:23 UTC)",
+   "extra_sources": [
+    "https://www.gameshedge.com/how-to-rob-the-fleeca-bank-at-vcia-for-insane-money-in-gta-6/"
+   ],
+   "search_seed": "fleeca bank",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Single-player robbery, not an online glitch; fine to show."
+   },
+   "rank": 1,
+   "channel_id": "UCfdBBTkhiowy0ciPgxRlIvQ",
+   "channel_handle": "@airohs",
+   "views_read_at": "2026-12-28T12:23:51Z",
+   "subscribers_read_at": "2026-12-28T12:23:54Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 fleeca bank code",
+    "gta 6 fleeca bank downtown",
+    "gta 6 fleeca bank key lento"
+   ],
+   "search_terms_read_at": "2026-12-28T12:26:38Z",
+   "hook": {
+    "hook_line": "GTA 6 - Fleeca VCIA Robbery 140k (Professional No Gun) #gta6 #fyp #discover #gaming #foryou #gta",
+    "hook_type": [
+     "teacher (how-to)",
+     "result first"
+    ],
+    "first_second": "not checked",
+    "shape": "3:00 long",
+    "sound": null,
+    "checked": false,
+    "checked_at": "2026-12-28T12:26:55Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "Randy's Wish List: the lots where several of his cars sit together",
+   "source_url": "https://www.instagram.com/reel/DhQSeS6R6Wc",
+   "source_views": 3300000,
+   "source_subs": 30900,
+   "platform": "instagram",
+   "channel_id": "gta6wtb",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "what_to_make": "A 30 to 45 second reel: show one lot with several Wish List cars parked side by side, steal one, deliver it clean to Randy, then show the payout and the Tempesta you get for finishing the list.",
+   "why_now": "On Instagram Reels, posted 22 Dec: a 30,900-follower account's 'this single location can finish Randy's list' reel is at 3.3M views, about 159 times that creator's usual views.",
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_count": 0,
+   "competition_match": "case-insensitive title regex: randy; today's scan only",
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "Allthings.how's Wish List guide (updated 25 Dec) names lots where several list cars sit together, a clean-delivery bonus, and the Tempesta reward for the full list. Whether one spot finishes the whole list is the creator's claim.",
+   "claims": [
+    {
+     "text": "Several Wish List cars can be found together at the Gallivanter lot in Southside and at Status Auto Imports",
+     "label": "Verified",
+     "source_url": "https://allthings.how/gta-6-randys-wish-list-car-locations/",
+     "source_dated": "2026-12-25",
+     "checked_at": "2026-12-28T12:26:30Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "Randy pays the car's value plus a clean-delivery bonus, and finishing the list gives a Pegassi Tempesta",
+     "label": "Verified",
+     "source_url": "https://allthings.how/gta-6-randys-wish-list-car-locations/",
+     "source_dated": "2026-12-25",
+     "checked_at": "2026-12-28T12:26:30Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "One single location can finish the whole list",
+     "label": "Player reports",
+     "source_url": "https://www.instagram.com/reel/DhQSeS6R6Wc",
+     "source_dated": null,
+     "checked_at": "2026-12-28T12:26:30Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Lead with the row of cars and say 'one spot' in the first second. Then the delivery and the payout.",
+   "suggested_title": "This One Spot Fills Randy's Wish List in GTA 6",
+   "signal": "On Instagram Reels: 3.3M views on a 30,900-follower account, about 159x its usual views (vidIQ numbers read 28 Dec, 08:30 UTC)",
+   "extra_sources": [
+    "https://allthings.how/gta-6-randys-wish-list-car-locations/",
+    "https://alcasthq.com/gta-6-randys-wish-list/"
+   ],
+   "search_seed": "randy wish list",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Side activity, not story; fine to show."
+   },
+   "rank": 2,
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 randy wishlist pegassi infernus",
+    "gta 6 randy wishlist locations",
+    "gta 6 randy's wishlist cars"
+   ],
+   "search_terms_read_at": "2026-12-28T12:26:38Z",
+   "hook": {
+    "hook_line": "📍This SINGLE LOCATION can finish RANDY’S WANTED LIST✅",
+    "hook_type": [
+     "teacher (how-to)",
+     "bold claim"
+    ],
+    "first_second": "not checked",
+    "shape": "length not shown in the source data",
+    "sound": null,
+    "checked": false,
+    "checked_at": "2026-12-28T12:26:55Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "Backyard fight club: beat The Gentrifier for the Luchador mask",
+   "source_url": "https://www.tiktok.com/@hadess317/video/7721950459593755918",
+   "source_views": 303100,
+   "source_subs": 10800,
+   "platform": "tiktok",
+   "channel_id": "hadess317",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "what_to_make": "A 30-second reel: the backyard ring near Hamlet, throw cans at the trailer, knock twice, win the fight, then grab the Luchador mask off his trailer table.",
+   "why_now": "On TikTok, posted 22 Dec: a 10,800-follower account's 'I joined a fight club in GTA 6' clip is at 303K views, about 842 times their usual. A 233-follower account's backyard fight clip from the same day is at 302K.",
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_count": 0,
+   "competition_match": "case-insensitive title regex: wrestl|gentrifier|fight club|luchador; today's scan only",
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "Insider Gaming (22 Nov) and PowerUp Gaming (18 Dec) both describe the backyard wrestling fight with The Gentrifier near Hamlet and the Luchador mask reward.",
+   "claims": [
+    {
+     "text": "A backyard wrestling fight with The Gentrifier near Hamlet starts after riling him up and knocking twice",
+     "label": "Verified",
+     "source_url": "https://insider-gaming.com/backyard-wrestling-gta-6/",
+     "source_dated": "2026-11-22",
+     "checked_at": "2026-12-28T12:25:10Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "Winning gives the Luchador mask",
+     "label": "Verified",
+     "source_url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+     "source_dated": "2026-12-18",
+     "checked_at": "2026-12-28T12:25:10Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Lead with the stat bars filling, then the route. Say 'all three' in the first second.",
-   "suggested_title": "This Side Mission Boosts ALL 3 Stats in GTA 6 👽",
-   "signal": "592,122 views on a 546-sub channel in 97h",
-   "source_url": "https://www.youtube.com/watch?v=AHlpQQIPP4w",
-   "source_views": 592122,
-   "source_subs": 546,
+   "angle": "Open mid-punch in the ring with the crowd lit up. The reveal is the mask at the end.",
+   "suggested_title": "GTA 6 Has a Secret Backyard Fight Club",
+   "signal": "On TikTok: 303,100 views on a 10,800-follower account, about 842x its usual views (vidIQ numbers read 28 Dec, 08:30 UTC)",
    "extra_sources": [
-    "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6"
+    "https://insider-gaming.com/backyard-wrestling-gta-6/",
+    "https://www.tiktok.com/@gta6mustwatch/video/7722151074957692190"
    ],
-   "search_seed": "alien abduction",
+   "search_seed": "backyard wrestling",
    "takedown_risk": {
     "level": "low",
     "note": "Side encounter, not story; fine to show."
    },
-   "channel_id": "UCLqjiNOT2AJMpTFFwMqq2ug",
-   "channel_handle": "@playbooktips",
-   "views_read_at": "2026-12-27T12:23:54Z",
-   "subscribers_read_at": "2026-12-27T12:23:58Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 alien abduction location",
-    "gta 6 alien abduction dream",
-    "gta 6 alien abduction walkthrough"
-   ],
-   "search_terms_read_at": "2026-12-27T12:26:14Z",
-   "hook": {
-    "hook_line": "Skip the Dream! Permanently Boost ALL 3 Stats in GTA 6 👽",
-    "hook_type": [
-     "teacher (how-to)",
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "1:04 long",
-    "sound": null,
-    "checked": false,
-    "checked_at": "2026-12-27T12:25:27Z",
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 2,
-   "title": "The hitman in your car: the choice that gets you the warehouse loot",
-   "what_to_make": "Show the stranger pulling a gun in Jason's car, pick Take It Easy, drive him to Harborside Park, then hit him after he exits and clear the gang for the warehouse loot. End on the loot.",
-   "why_now": "Critical Geek (50.8K subs) is at 427K views in under 3 days; only 1 other video on it in today's scan.",
-   "competition": "1 other videos in today's scan match /hitman|carjack|in your car/ (case-insensitive title match)",
-   "competition_count": 1,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Gamertweak's walkthrough (5 Dec) describes the same encounter, choices and that attacking him after he exits gives the warehouse loot (may bring 2 stars).",
-   "claims": [
-    {
-     "text": "A gunman can get into Jason's car; cooperating and attacking him after he leaves lets you loot the warehouse",
-     "label": "Verified",
-     "source_url": "https://gamertweak.com/should-you-follow-carjackers-orders-gta-6/",
-     "source_dated": "2026-12-05",
-     "checked_at": "2026-12-27T12:25:27Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Open on the gun in Jason's face. Frame it as 'every option, ranked'; best one last.",
-   "suggested_title": "Never Do What The Hitman In Your Car Says (GTA 6)",
-   "signal": "426,577 views on a 50,800-sub channel in 65h",
-   "source_url": "https://www.youtube.com/watch?v=pgyNPkHG8eg",
-   "source_views": 426577,
-   "source_subs": 50800,
-   "extra_sources": [
-    "https://gamertweak.com/should-you-follow-carjackers-orders-gta-6/"
-   ],
-   "search_seed": "hitman in car",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Random encounter, not story; fine to show."
-   },
-   "channel_id": "UCeDHLImFr-Rpvw7MUV773dg",
-   "channel_handle": "@criticalgeek",
-   "views_read_at": "2026-12-27T12:23:56Z",
-   "subscribers_read_at": "2026-12-27T12:23:59Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 hitman in your car",
-    "gta 6 hitman gets in your car"
-   ],
-   "search_terms_read_at": "2026-12-27T12:26:14Z",
-   "hook": {
-    "hook_line": "Best Way To Deal With The Hitman In Your Car In GTA 6",
-    "hook_type": [
-     "teacher (how-to)"
-    ],
-    "first_second": "not checked",
-    "shape": "1:07 long",
-    "sound": null,
-    "checked": false,
-    "checked_at": "2026-12-27T12:25:27Z",
-    "source": "Research"
-   }
-  },
-  {
    "rank": 3,
-   "title": "The mutant crocodile in the toxic swamp (it has an extra hand)",
-   "what_to_make": "Find the mutant crocodile in the toxic-waste swamp, zoom in on the extra hand between its legs, then test what happens when you get close.",
-   "why_now": "Beans World (31.2K subs) hit 586K views in 19 hours, the fastest riser in today's scan; 0 other videos on it.",
-   "competition": "0 other videos in today's scan match /crocodile|alligator|\\bgator|mutant/ (case-insensitive title match)",
-   "competition_count": 0,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Dexerto's GTA 6 wiki has a pinned Mutant Crocodile encounter: a crocodile in a toxic-waste swamp with a small extra hand. Its page shows no date.",
-   "claims": [
-    {
-     "text": "A mutant crocodile with an extra hand lives in a toxic-waste swamp",
-     "label": "Verified",
-     "source_url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/mutant-crocodile/",
-     "source_dated": null,
-     "checked_at": "2026-12-27T12:25:27Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Frame 0 = the extra hand close-up. Short and creepy; ask 'what else is in that swamp?' for comments.",
-   "suggested_title": "Don't Go Near This Crocodile in GTA 6",
-   "signal": "585,706 views on a 31,200-sub channel in 19h",
-   "source_url": "https://www.youtube.com/watch?v=aQXImwW55_0",
-   "source_views": 585706,
-   "source_subs": 31200,
-   "extra_sources": [
-    "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/mutant-crocodile/"
-   ],
-   "search_seed": "mutant crocodile",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Animal encounter, not story; fine to show."
-   },
-   "channel_id": "UCFcyW8mb11JCnCib6rvokXw",
-   "channel_handle": "@beansworld-mc",
-   "views_read_at": "2026-12-27T12:23:55Z",
-   "subscribers_read_at": "2026-12-27T12:23:59Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "mutant crocodile gta 6 location"
+    "gta 6 backyard wrestling location",
+    "gta 6 backyard wrestling cards",
+    "gta 6 backyard wrestling lucia"
    ],
-   "search_terms_read_at": "2026-12-27T12:26:15Z",
+   "search_terms_read_at": "2026-12-28T12:26:39Z",
    "hook": {
-    "hook_line": "NEVER Go Near This Crocodile in GTA 6 (Mutant Creatures)",
+    "hook_line": "I actually joined a fight club in GTA 6 #1",
     "hook_type": [
-     "warning / urgency",
-     "curiosity gap"
+     "story in progress",
+     "series"
     ],
     "first_second": "not checked",
-    "shape": "1:10 long",
+    "shape": "length not shown in the source data",
     "sound": null,
     "checked": false,
-    "checked_at": "2026-12-27T12:25:27Z",
+    "checked_at": "2026-12-28T12:26:55Z",
     "source": "Research"
    }
   },
   {
-   "rank": 4,
-   "title": "Scarface easter egg: the Little Friend SMG, Tony's car and shirt",
-   "what_to_make": "Show Bobby Hurricane's on Ocean Beach around midday, knock on the first door up the stairs, go out the back and around, then grab the Little Friend W-10 SMG; finish at Waxman Island pier for the car and the Hawaiian shirt.",
-   "why_now": "A 444-sub channel's short is at 230K views; 0 other videos on it in today's scan.",
-   "competition": "0 other videos in today's scan match /scarface|little friend|tony montana/ (case-insensitive title match)",
-   "competition_count": 0,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Insider Gaming's guide (9 Dec) lists both spots and rewards. Its time window is inconsistent (11:30 AM vs 12 to 1 PM), so test the time yourself.",
-   "claims": [
-    {
-     "text": "Bobby Hurricane's on Ocean Beach unlocks the Little Friend W-10 SMG; Waxman Island pier has Tony's car with his shirt",
-     "label": "Verified",
-     "source_url": "https://insider-gaming.com/how-to-find-and-trigger-the-scarface-easter-egg-in-gta-6-little-friend-w-10-smg-free-shirt-vehicle",
-     "source_dated": "2026-12-09",
-     "checked_at": "2026-12-27T12:25:27Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Open with the SMG firing, then 'say hello to my little friend' as on-screen text only (no movie audio).",
-   "suggested_title": "GTA 6 Has a Secret Scarface Gun 🔫",
-   "signal": "229,556 views on a 444-sub channel in 117h",
-   "source_url": "https://www.youtube.com/watch?v=XGzlyWsiHYo",
-   "source_views": 229556,
-   "source_subs": 444,
-   "extra_sources": [
-    "https://insider-gaming.com/how-to-find-and-trigger-the-scarface-easter-egg-in-gta-6-little-friend-w-10-smg-free-shirt-vehicle"
-   ],
-   "search_seed": "scarface easter egg",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Easter egg, not story; fine to show. Don't use clips from the film."
-   },
-   "channel_id": "UCSprY5-UlLyplPPi7sN_hzQ",
-   "channel_handle": "@itsstheblitz",
-   "views_read_at": "2026-12-27T12:23:54Z",
-   "subscribers_read_at": "2026-12-27T12:23:59Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 scarface easter egg not working",
-    "gta 6 scarface easter egg location",
-    "gta 6 scarface easter egg car"
-   ],
-   "search_terms_read_at": "2026-12-27T12:26:15Z",
-   "hook": {
-    "hook_line": "GTA 6 Scarface Easter Egg: How to Get Tony's Little Friend",
-    "hook_type": [
-     "teacher (how-to)",
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "1:01 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 5,
-   "title": "5 dinosaur easter eggs: T-Rex, Jurassic Park car, fossil prints",
-   "what_to_make": "A countdown of the 5 dino secrets: the 'RAWWRR' Jurassic Park car in Millport, the scrap T-Rex near Dawson Dam, the fossil footprints in Lennox, the Cracosaurio bat at Dino Golf, the mosasaur skeleton underwater.",
-   "why_now": "Beans World's 'You can find a DINOSAUR' is at 565K views in 37 hours; 0 other videos on it.",
-   "competition": "0 other videos in today's scan match /dinosaur|jurassic|t-?rex|\\bdino/ (case-insensitive title match)",
-   "competition_count": 0,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Vandal's GTA VI guide (2 Dec) lists all five with locations.",
-   "claims": [
-    {
-     "text": "GTA 6 has 5 dinosaur/Jurassic Park easter eggs (car, scrap T-Rex, fossil prints, Cracosaurio bat, mosasaur skeleton)",
-     "label": "Verified",
-     "source_url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/jurassic-park",
-     "source_dated": "2026-12-02",
-     "checked_at": "2026-12-27T12:25:27Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Open on the T-Rex. Ranking format, best last (the free bat).",
-   "suggested_title": "There Are DINOSAURS in GTA 6 🦖",
-   "signal": "565,456 views on a 31,200-sub channel in 37h",
-   "source_url": "https://www.youtube.com/watch?v=8tfqB0F07Vo",
-   "source_views": 565456,
-   "source_subs": 31200,
-   "extra_sources": [
-    "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/jurassic-park"
-   ],
-   "search_seed": "dinosaur",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Easter eggs; fine to show."
-   },
-   "channel_id": "UCFcyW8mb11JCnCib6rvokXw",
-   "channel_handle": "@beansworld-mc",
-   "views_read_at": "2026-12-27T12:23:55Z",
-   "subscribers_read_at": "2026-12-27T12:23:59Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 dinosaur easter egg",
-    "gta 6 dinosaur location",
-    "gta 6 dinosaur mission"
-   ],
-   "search_terms_read_at": "2026-12-27T12:26:16Z",
-   "hook": {
-    "hook_line": "You Can Find DINOSAUR in GTA 6",
-    "hook_type": [
-     "unlabelled"
-    ],
-    "first_second": "not checked",
-    "shape": "1:11 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 6,
-   "title": "Cartel Heist: Perfect ($150K) vs Emergency Escape ($100K), which to pick",
-   "what_to_make": "Compare the two Cartel Heist results: all 10 stacks before the alarm (Felipe shows, $150K) vs the Emergency Escape ($100K, bus and freeway chase). Show the heist gameplay, talk about who lives instead of showing it.",
-   "why_now": "A 2,370-sub channel's 'Why you should FAIL the Cartel Heist' is at 1.15M views in 43 hours. We covered the 10 stacks on 24 Dec; this is the 'which ending' angle and it's still growing.",
-   "competition": "1 other videos in today's scan match /cartel heist/ (case-insensitive title match)",
-   "competition_count": 1,
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "VGC's walkthrough (28 Nov) gives both payouts and says both unlock the Break the Bank trophy.",
-   "claims": [
-    {
-     "text": "Perfect Heist pays $150,000 and Emergency Escape pays $100,000; both unlock Break the Bank",
-     "label": "Verified",
-     "source_url": "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/",
-     "source_dated": "2026-11-28",
-     "checked_at": "2026-12-27T12:25:27Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Keep Nicole's outcome cutscene off screen; talk about it instead. Open mid-chase.",
-   "suggested_title": "Should You FAIL the Cartel Heist in GTA 6?",
-   "signal": "1,152,222 views on a 2,370-sub channel in 43h",
-   "source_url": "https://www.youtube.com/watch?v=ubsDPccAQJ0",
-   "source_views": 1152222,
-   "source_subs": 2370,
-   "extra_sources": [
-    "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
-   ],
-   "search_seed": "cartel heist",
-   "takedown_risk": {
-    "level": "medium",
-    "note": "Keep Nicole's outcome and the heist cutscenes off screen; talk about it instead."
-   },
-   "channel_id": "UCw7EcvXOnPxi5Dtmmsp-t1Q",
-   "channel_handle": "@thegtalobby",
-   "views_read_at": "2026-12-27T12:23:56Z",
-   "subscribers_read_at": "2026-12-27T12:23:58Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 cartel heist perfect",
-    "gta 6 cartel heist vault",
-    "gta 6 cartel heist bad ending"
-   ],
-   "search_terms_read_at": "2026-12-27T12:26:17Z",
-   "hook": {
-    "hook_line": "Why You Should FAIL the Cartel Heist in GTA 6",
-    "hook_type": [
-     "question",
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": "0:58 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 7,
-   "title": "Stealth tips I wish I knew sooner (pick your best 5)",
-   "what_to_make": "A short list video: approach from behind, use tall grass and shadows, listen for footsteps, and the takedown input (hold R2 + tap Square on PS5). Pick your 5 best from playing.",
-   "why_now": "GrandGecko (29.5K subs) has 425K views in under 3 days on a 30-minute stealth tips video; a 60-second cut is missing.",
-   "competition": "2 other videos in today's scan match /stealth/ (case-insensitive title match)",
+   "title": "Freddie's bunker: what happens if Lucia stays through the hurricane",
+   "source_url": "https://www.youtube.com/watch?v=H46InWVqQOs",
+   "source_views": 1567315,
+   "source_subs": 6570,
+   "platform": "youtube",
+   "what_to_make": "A 60-second test: break into Freddie's bunker on Lake Leonida's northwest shore, come back days later as Lucia, choose to stay for the hurricane, and show what she walks out with (the bunny print pajamas).",
+   "why_now": "A 6,570-sub channel's 'Lucia spends a week in a bunker' video is at 1.57M views in under 3 days. It works as a what-happens-if test with a missable reward.",
+   "competition": "2 other videos with this exact angle in today's scan",
    "competition_count": 2,
+   "competition_match": "case-insensitive title regex: bunker|freddie|hurricane; today's scan only",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "NoobFeed's guide (Nov) confirms the takedown input and cover tips; the rest should come from your own play.",
+   "trust_note": "PowerUp Gaming's missable outfits list (18 Dec) describes the same steps: infiltrate Freddie's bunker, return as Lucia after a few days, stay during the hurricane, get the bunny print pajamas.",
    "claims": [
     {
-     "text": "Stealth takedowns: approach unseen from behind, hold R2 and tap Square (PS5) / RT and X (Xbox)",
+     "text": "Returning to Freddie's bunker as Lucia and staying during the hurricane gives the cream bunny print pajamas",
      "label": "Verified",
-     "source_url": "https://www.noobfeed.com/articles/gta-6-stealth-takedowns",
-     "source_dated": "2026-11-22",
-     "checked_at": "2026-12-27T12:25:27Z",
+     "source_url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+     "source_dated": "2026-12-18",
+     "checked_at": "2026-12-28T12:25:10Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Open on a clean takedown. Number each tip on screen.",
-   "suggested_title": "Stealth Tips I Wish I Knew Sooner in GTA 6",
-   "signal": "424,861 views on a 29,500-sub channel in 69h",
-   "source_url": "https://www.youtube.com/watch?v=F7BSEb4fzPw",
-   "source_views": 424861,
-   "source_subs": 29500,
+   "angle": "Ask the question on screen in the first second, then jump to the storm. Keep it about the bunker and the reward.",
+   "suggested_title": "I Left Lucia in a Bunker Through the Hurricane in GTA 6",
+   "signal": "1,567,315 views on a 6,570-sub channel in 68 hours (read 28 Dec, 12:23 UTC)",
    "extra_sources": [
-    "https://www.noobfeed.com/articles/gta-6-stealth-takedowns"
+    "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/"
    ],
-   "search_seed": "stealth tips",
+   "search_seed": "lucia bunker",
    "takedown_risk": {
     "level": "low",
-    "note": "Gameplay tips; fine to show."
+    "note": "Side event; fine to show. Don't add main story cutscenes."
    },
-   "channel_id": "UCkF597cv6R5Sa570_CxPoTw",
-   "channel_handle": "@grandgecko",
-   "views_read_at": "2026-12-27T12:23:54Z",
-   "subscribers_read_at": "2026-12-27T12:23:58Z",
+   "rank": 4,
+   "channel_id": "UC9j87if2vpyr2-GOAJvMUyQ",
+   "channel_handle": "@lobbyhoppergta",
+   "views_read_at": "2026-12-28T12:23:52Z",
+   "subscribers_read_at": "2026-12-28T12:23:54Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 stealth tips and tricks",
-    "gta 6 stealth tips no spoilers",
-    "gta six stealth tips"
+    "gta 6 lucia bunker secret",
+    "gta 6 bunker lucia",
+    "gta 6 bunker mission lucia"
    ],
-   "search_terms_read_at": "2026-12-27T12:26:17Z",
+   "search_terms_read_at": "2026-12-28T12:26:40Z",
    "hook": {
-    "hook_line": "32 ABSURD Stealth Tips I WISH I Knew Sooner in GTA 6",
-    "hook_type": [
-     "list"
-    ],
-    "first_second": "not checked",
-    "shape": "29:34 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 8,
-   "title": "Test it: what happens if Lucia visits Jason's house in the prologue",
-   "what_to_make": "Try it yourself and film the reaction. If nothing special happens, say so; that's still a test.",
-   "why_now": "A 903-sub channel's 15-minute test is at 416K views; 0 other videos on it.",
-   "competition": "0 other videos in today's scan match /jason.?s house|prologue/ (case-insensitive title match)",
-   "competition_count": 0,
-   "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "Only the video itself shows it. Guides cover bringing Lucia to the burned house in Chapter 3, not the prologue.",
-   "claims": [
-    {
-     "text": "Lucia can visit Jason's house during the prologue with unique reactions",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=m2jotTNQ3xs",
-     "source_dated": null,
-     "checked_at": "2026-12-27T12:25:27Z",
-     "intake_status": "player_reports"
-    }
-   ],
-   "angle": "'I tested it' format; show the result in the first second.",
-   "suggested_title": "What If Lucia Goes to Jason's House Early?",
-   "signal": "415,766 views on a 903-sub channel in 65h",
-   "source_url": "https://www.youtube.com/watch?v=m2jotTNQ3xs",
-   "source_views": 415766,
-   "source_subs": 903,
-   "extra_sources": [],
-   "search_seed": "jason's house",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Early-game free roam; fine to show."
-   },
-   "channel_id": "UCfBBtJWvV6j89BiTN0NUPng",
-   "channel_handle": "@yetanothergta",
-   "views_read_at": "2026-12-27T12:23:56Z",
-   "subscribers_read_at": "2026-12-27T12:23:58Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 jason's house burning",
-    "gta 6 jason's house burning mission"
-   ],
-   "search_terms_read_at": "2026-12-27T12:26:18Z",
-   "hook": {
-    "hook_line": "What Happens If Lucia Visits Jason’s House in GTA 6’s Prologue?",
+    "hook_line": "What happens if Lucia spends a week in a bunker with another man in GTA 6",
     "hook_type": [
      "question",
      "experiment"
     ],
     "first_second": "not checked",
-    "shape": "15:38 long",
+    "shape": "1:05 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
@@ -501,120 +298,383 @@
    }
   },
   {
-   "rank": 9,
-   "title": "Hold: break into Giorgio's penthouse before Chapter 5",
-   "what_to_make": "Hold until someone shows it working. Guides say the penthouse opens after the Chapter 5 heist.",
-   "why_now": "Beans World's video is at 434K views in 43 hours, but the claim isn't backed by guides.",
-   "competition": "1 other videos in today's scan match /penthouse|giorgio/ (case-insensitive title match)",
-   "competition_count": 1,
-   "disposition": "hold",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "allthings.how (updated 25 Dec) says it becomes a safehouse after Operation Savage Glory and doesn't mention early entry.",
-   "claims": [
-    {
-     "text": "You can get into Giorgio's penthouse before Chapter 5",
-     "label": "Unconfirmed",
-     "source_url": "https://allthings.how/gta-6-giorgios-penthouse-safehouse/",
-     "source_dated": "2026-12-25",
-     "checked_at": "2026-12-27T12:25:27Z",
-     "intake_status": "unconfirmed"
-    }
-   ],
-   "angle": "If you make it, call it a test, not a guide.",
-   "suggested_title": "Can You Get Into Giorgio's Penthouse Early?",
-   "signal": "434,057 views on a 31,200-sub channel in 43h",
-   "source_url": "https://www.youtube.com/watch?v=yUoGXK7b33M",
-   "source_views": 434057,
-   "source_subs": 31200,
-   "extra_sources": [
-    "https://allthings.how/gta-6-giorgios-penthouse-safehouse/"
-   ],
-   "search_seed": "giorgio penthouse",
-   "takedown_risk": {
-    "level": "medium",
-    "note": "Don't show Chapter 5 story scenes; show the building only."
-   },
-   "channel_id": "UCFcyW8mb11JCnCib6rvokXw",
-   "channel_handle": "@beansworld-mc",
-   "views_read_at": "2026-12-27T12:23:55Z",
-   "subscribers_read_at": "2026-12-27T12:23:59Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [],
-   "search_terms_read_at": "2026-12-27T12:26:18Z",
-   "hook": {
-    "hook_line": "How to Break Into Giorgio's LOCKED Penthouse in GTA 6 (Before Chapter 5)",
-    "hook_type": [
-     "warning / urgency",
-     "bold claim"
-    ],
-    "first_second": "not checked",
-    "shape": "1:06 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 10,
-   "title": "Skip: 'How to unlock the 4th ending'",
-   "what_to_make": "Don't make it. Endings are what Rockstar removes, and 23 other videos already crowd it.",
-   "why_now": "1.18M views in 46 hours, but a takedown magnet.",
-   "competition": "20 other videos in today's scan match /\\bendings?\\b/ (case-insensitive title match)",
-   "competition_count": 20,
-   "disposition": "skip",
+   "title": "Benson Rentals in Grayson: follow the black cat to open the creepy office",
+   "source_url": "https://www.instagram.com/reel/DhV0AHoAdSQ",
+   "source_views": 947300,
+   "source_subs": 1000,
+   "platform": "instagram",
+   "channel_id": "avnmgaming",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "what_to_make": "A 30-second creepy reel: candles at the pet cemetery, the black cat meowing, the office door finally open at night, the deer and the writing on the walls, then the Zombie Deer tattoo you unlock.",
+   "why_now": "On Instagram Reels, posted 24 Dec: a 1,000-follower account's 'don't enter this place' reel is at 947K views, about 513 times that creator's usual views.",
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_count": 0,
+   "competition_match": "case-insensitive title regex: benson|black cat|grayson|pet cemetery|zombie deer; today's scan only",
+   "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "Gfinity (updated 9 Dec) lists four main and three secret endings, so the idea is real; the risk is the problem.",
+   "trust_note": "MagicGameWorld (19 Dec) explains the black cat steps that open Benson Rentals and the Zombie Deer Motif tattoo found inside.",
    "claims": [
     {
-     "text": "GTA 6 has four main endings plus secret ones",
+     "text": "Following the black cat in Grayson on separate days opens Benson Rentals at night",
      "label": "Verified",
-     "source_url": "https://www.gfinityesports.com/article/all-gta-6-story-endings-and-how-to-unlock-them",
-     "source_dated": "2026-12-09",
-     "checked_at": "2026-12-27T12:25:27Z",
+     "source_url": "https://www.magicgameworld.com/gta-6-how-to-open-benson-rentals-and-get-the-zombie-deer-tattoo-in-grayson/",
+     "source_dated": "2026-12-19",
+     "checked_at": "2026-12-28T12:25:10Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "A magazine inside unlocks the Zombie Deer Motif tattoo for Jason",
+     "label": "Verified",
+     "source_url": "https://www.magicgameworld.com/gta-6-how-to-open-benson-rentals-and-get-the-zombie-deer-tattoo-in-grayson/",
+     "source_dated": "2026-12-19",
+     "checked_at": "2026-12-28T12:25:10Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Skip.",
-   "suggested_title": "None: skipped",
-   "signal": "1,180,812 views on a 10,000-sub channel in 46h",
-   "source_url": "https://www.youtube.com/watch?v=nLQ_93xkp6s",
-   "source_views": 1180812,
-   "source_subs": 10000,
+   "angle": "Horror tone: no music for the first second, just the meow, then the door creaks open.",
+   "suggested_title": "DON'T Follow the Black Cat in GTA 6",
+   "signal": "On Instagram Reels: 947,300 views on a 1,000-follower account, about 513x its usual views (vidIQ numbers read 28 Dec, 08:30 UTC)",
    "extra_sources": [
-    "https://www.gfinityesports.com/article/all-gta-6-story-endings-and-how-to-unlock-them"
+    "https://www.magicgameworld.com/gta-6-how-to-open-benson-rentals-and-get-the-zombie-deer-tattoo-in-grayson/"
    ],
-   "search_seed": "endings",
+   "search_seed": "black cat",
    "takedown_risk": {
-    "level": "high",
-    "note": "Shows endings; Rockstar removes these."
+    "level": "low",
+    "note": "Side secret, not story; fine to show."
    },
-   "channel_id": "UCUFuNAR0q6f6eKWyhC0gC7A",
-   "channel_handle": "@wasted.clips67",
-   "views_read_at": "2026-12-27T12:23:54Z",
-   "subscribers_read_at": "2026-12-27T12:23:57Z",
+   "rank": 5,
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-20T12:23:42Z",
-   "window_end": "2026-12-27T12:23:42Z",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 endings explained",
-    "gta 6 endings all",
-    "gta 6 endings with music"
+    "gta 6 black cat easter egg",
+    "gta 6 black cat tattoo",
+    "gta 6 black cat grayson"
    ],
-   "search_terms_read_at": "2026-12-27T12:26:19Z",
+   "search_terms_read_at": "2026-12-28T12:26:40Z",
    "hook": {
-    "hook_line": "How to Unlock the 4th Ending in GTA 6",
+    "hook_line": "DON’T enter this place in GTA 6 😳🕯️",
     "hook_type": [
-     "teacher (how-to)"
+     "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "1:11 long",
+    "shape": "length not shown in the source data",
+    "sound": null,
+    "checked": false,
+    "checked_at": null,
+    "source": "auto from title"
+   }
+  },
+  {
+   "title": "Lucia's free respirator mask in Capri (Jason can't get it)",
+   "source_url": "https://www.instagram.com/reel/DhO6Cd1RxWo",
+   "source_views": 280000,
+   "source_subs": 585,
+   "platform": "instagram",
+   "channel_id": "daboozer1",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "what_to_make": "A 20-second find-it reel: Vela Rota Drive in north Capri, the paint-splattered house, the workbench by the pool, grab the mask as Lucia, then show it on.",
+   "why_now": "On Instagram Reels, posted 22 Dec: a 585-follower account's 'how to find Lucia's secret respirator mask' reel is at 280K views, about 93 times that creator's usual views.",
+   "competition": "1 other video with this exact angle in today's scan",
+   "competition_count": 1,
+   "competition_match": "case-insensitive title regex: respirator|gas mask; today's scan only",
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "GamingDeputy (9 Dec) gives the same spot on Vela Rota Drive and says only Lucia can take it.",
+   "claims": [
+    {
+     "text": "The half respirator mask is free on a workbench at a paint-splattered house on Vela Rota Drive, Capri, and only Lucia can take it",
+     "label": "Verified",
+     "source_url": "https://www.gamingdeputy.com/france/gta-6-masque-demi-respirateur/",
+     "source_dated": "2026-12-09",
+     "checked_at": "2026-12-28T12:26:30Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Say 'Jason can't get this' in the first second; it makes the reel feel exclusive.",
+   "suggested_title": "Lucia's Secret Free Mask in GTA 6",
+   "signal": "On Instagram Reels: 280,000 views on a 585-follower account, about 93x its usual views (vidIQ numbers read 28 Dec, 08:30 UTC)",
+   "extra_sources": [
+    "https://www.gamingdeputy.com/france/gta-6-masque-demi-respirateur/"
+   ],
+   "search_seed": "respirator mask",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Item location; fine to show."
+   },
+   "rank": 6,
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 respirator mask for jason",
+    "gta 6 respirator mask location",
+    "gta 6 full respirator mask"
+   ],
+   "search_terms_read_at": "2026-12-28T12:26:41Z",
+   "hook": {
+    "hook_line": "HOW TO FIND LUCIA'S SECRET RESPIRATOR MASK ✅ #gta6 #gtavi #gta6clips",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "length not shown in the source data",
+    "sound": null,
+    "checked": false,
+    "checked_at": null,
+    "source": "auto from title"
+   }
+  },
+  {
+   "title": "Get arrested in Capri and the crooked cops take you somewhere else",
+   "source_url": "https://www.instagram.com/reel/DhT-GzRM4uK",
+   "source_views": 388900,
+   "source_subs": 482,
+   "platform": "instagram",
+   "channel_id": "heist_radar",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "what_to_make": "A 30-second warning reel: get busted in Capri, show the crooked cops driving you to their own compound instead of the station, and what it costs you.",
+   "why_now": "On Instagram Reels, posted 24 Dec: a 482-follower account's 'never get arrested in Capri' reel is at 389K views, about 149 times that creator's usual views.",
+   "competition": "1 other video with this exact angle in today's scan",
+   "competition_count": 1,
+   "competition_match": "case-insensitive title regex: capri.*(arrest|jail|cell|cops)|(arrest|jail|cell|cops).*capri|by invitation only; today's scan only",
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "Dexerto's encounter wiki 'By Invitation Only' says getting arrested in Capri sends you with the town's crooked cops to a secret compound. Its page shows no date.",
+   "claims": [
+    {
+     "text": "Getting arrested in Capri starts an encounter where crooked cops take you to a secret compound",
+     "label": "Verified",
+     "source_url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/",
+     "source_dated": null,
+     "checked_at": "2026-12-28T12:26:30Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Warning hook: 'never get arrested here', then show the van turning away from the station.",
+   "suggested_title": "NEVER Get Arrested in Capri in GTA 6",
+   "signal": "On Instagram Reels: 388,900 views on a 482-follower account, about 149x its usual views (vidIQ numbers read 28 Dec, 08:30 UTC)",
+   "extra_sources": [
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/",
+    "https://xboxplay.games/gta-6/gta-6-how-to-escape-the-capri-cells-walkthrough-guide-77569"
+   ],
+   "search_seed": "capri cops",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Side encounter; fine to show."
+   },
+   "rank": 7,
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 capri cops mission",
+    "gta 6 capri cops arrest",
+    "gta 6 capri cops secret mission"
+   ],
+   "search_terms_read_at": "2026-12-28T12:26:41Z",
+   "hook": {
+    "hook_line": "NEVER GET ARRESTED IN CAPRI",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "length not shown in the source data",
+    "sound": null,
+    "checked": false,
+    "checked_at": null,
+    "source": "auto from title"
+   }
+  },
+  {
+   "title": "Test it: what the Secret Service does when one agent stops responding",
+   "source_url": "https://www.tiktok.com/@hayastack2/video/7721757593663769887",
+   "source_views": 2100000,
+   "source_subs": 31400,
+   "platform": "tiktok",
+   "channel_id": "hayastack2",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "what_to_make": "A 30-second test reel: find the agents, take one out quietly, and film how the rest react. Show the reaction, not a how-to.",
+   "why_now": "On TikTok, posted 21 Dec: a 31,400-follower account's Secret Service test is at 2.1M views, about 4,900 times that creator's usual views, the biggest jump in today's TikTok read.",
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_count": 0,
+   "competition_match": "case-insensitive title regex: secret service; today's scan only",
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "Only the creator's clip shows this; no guide covers it yet, so film your own reaction and don't promise a fixed result.",
+   "claims": [
+    {
+     "text": "Secret Service agents react as a group when one agent stops responding",
+     "label": "Player reports",
+     "source_url": "https://www.tiktok.com/@hayastack2/video/7721757593663769887",
+     "source_dated": null,
+     "checked_at": "2026-12-28T12:26:30Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "'Part 1' style test with a cliffhanger; it invites a part 2.",
+   "suggested_title": "What the Secret Service Does If an Agent Goes Quiet in GTA 6",
+   "signal": "On TikTok: 2.1M views on a 31,400-follower account, about 4,915x its usual views (vidIQ numbers read 28 Dec, 08:30 UTC)",
+   "extra_sources": [],
+   "search_seed": "secret service",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Free-roam test; fine to show."
+   },
+   "rank": 8,
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 secret service camp",
+    "gta 6 secret service location"
+   ],
+   "search_terms_read_at": "2026-12-28T12:26:42Z",
+   "hook": {
+    "hook_line": "Yes… The Secret Service Do This If an Agent Stops Responding in GTA 6 Part 1 #grandtheftauto6 #gamin... #gaming #GamingOnTikTok",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "length not shown in the source data",
+    "sound": null,
+    "checked": false,
+    "checked_at": null,
+    "source": "auto from title"
+   }
+  },
+  {
+   "title": "Missable outfits you lose forever if you skip them",
+   "source_url": "https://www.youtube.com/watch?v=8EYWaYPfOzI",
+   "source_views": 1081954,
+   "source_subs": 3420,
+   "platform": "youtube",
+   "what_to_make": "A 60-second list: the Rusty Anchor shirt (buy it before 'Swamped'), Donnie's aviators in the 'Don Gone' trailer, the yard sale gator shirt, the Luchador mask, Lucia's bunny pajamas. One clip each.",
+   "why_now": "A 3,420-sub channel's '5 secret outfits' is at 1.08M views in under 4 days, and on TikTok a 2,000-follower account's '3 secret outfits' (22 Dec) is at 369K.",
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_count": 0,
+   "competition_match": "case-insensitive title regex: secret outfit|hidden outfit|rare outfit|missable outfit; today's scan only",
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "PowerUp Gaming's missable outfits list (18 Dec) gives where and when to get each one.",
+   "claims": [
+    {
+     "text": "Several outfits are missable, such as the Rusty Anchor shirt that must be bought before the 'Swamped' mission",
+     "label": "Verified",
+     "source_url": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+     "source_dated": "2026-12-18",
+     "checked_at": "2026-12-28T12:25:10Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Lead with 'gone forever', then the fastest one to grab.",
+   "suggested_title": "5 GTA 6 Outfits You Can Miss Forever",
+   "signal": "1,081,954 views on a 3,420-sub channel in 88 hours (read 28 Dec, 12:23 UTC)",
+   "extra_sources": [
+    "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+    "https://www.tiktok.com/@vodvaultyt/video/7722209265305292063"
+   ],
+   "search_seed": "secret outfits",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Clothing items; fine to show."
+   },
+   "rank": 9,
+   "channel_id": "UCPC7YMVhBr124gTHHx3z32A",
+   "channel_handle": "@wes-wanted",
+   "views_read_at": "2026-12-28T12:23:51Z",
+   "subscribers_read_at": "2026-12-28T12:23:54Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta six secret outfits"
+   ],
+   "search_terms_read_at": "2026-12-28T12:26:42Z",
+   "hook": {
+    "hook_line": "5 Secret Outfits Rockstar Hid in GTA 6",
+    "hook_type": [
+     "list",
+     "curiosity gap"
+    ],
+    "first_second": "not checked",
+    "shape": "1:09 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Skip: the 'invisible 2 million dollar' Yasmani money glitch",
+   "source_url": "https://www.youtube.com/watch?v=l2qC-juYgWs",
+   "source_views": 140995,
+   "source_subs": 3800,
+   "platform": "youtube",
+   "what_to_make": "Don't make this one. Money glitch videos are what Rockstar removes, and 13 other money glitch videos are already in today's scan.",
+   "why_now": "It is pulling views (141K in 20 hours on a 3,800-sub channel), but the takedown risk is high.",
+   "competition": "13 other videos with this exact angle in today's scan",
+   "competition_count": 13,
+   "competition_match": "case-insensitive title regex: money glitch; today's scan only",
+   "disposition": "skip",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "Not checked against a guide; we skip money glitch videos because of Rockstar's takedown policy.",
+   "claims": [
+    {
+     "text": "Rockstar removes videos promoting money or item glitches in its online titles",
+     "label": "Official",
+     "source_url": "https://support.rockstargames.com/en-US/articles/7bNaeoMFTV0iUDGhStTXvz",
+     "source_dated": "2025-01-10",
+     "checked_at": "2026-12-28T12:26:37Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Make a normal Yasmani payout video instead, without the glitch.",
+   "suggested_title": "Skip",
+   "signal": "140,995 views on a 3,800-sub channel in 20 hours (read 28 Dec, 12:23 UTC)",
+   "extra_sources": [],
+   "search_seed": "yasmani",
+   "takedown_risk": {
+    "level": "high",
+    "note": "Money glitch promo; don't make it."
+   },
+   "rank": 10,
+   "channel_id": "UCnT3ZYrJZNDf-0ba7Stclmw",
+   "channel_handle": "@vicecrave",
+   "views_read_at": "2026-12-28T12:23:52Z",
+   "subscribers_read_at": "2026-12-28T12:23:53Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-21T12:23:42Z",
+   "window_end": "2026-12-28T12:23:42Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 yasmani vault mission",
+    "gta 6 yasmani missions",
+    "gta 6 yasmani bank jobs"
+   ],
+   "search_terms_read_at": "2026-12-28T12:26:43Z",
+   "hook": {
+    "hook_line": "*NEW* Yasmani $2,000,000 INVISIBLE Money Glitch in GTA 6 🤯 (SOLO)",
+    "hook_type": [
+     "bold claim"
+    ],
+    "first_second": "not checked",
+    "shape": "1:07 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
