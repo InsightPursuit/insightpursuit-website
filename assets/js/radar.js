@@ -116,10 +116,13 @@
       scored.filter(function (p) { return GOOD.test(p.trust_badge || ""); })[0] || scored[0] || top[0];
     scored = scored.filter(function (p) { return p !== s; });
 
+    // Instagram/TikTok picks count followers, not subscribers (28 Dec). (written by Claude)
+    function audience(p) { return /^(instagram|tiktok)$/i.test(p.platform || "") ? "followers" : "subscribers"; }
     // Hero: the day's strongest breakout, in one glance.
     if (s.source_views && s.source_subs) {
       $("#hp-title").textContent = s.title;
       $("#hp-subs").textContent = fmt(s.source_subs);
+      var hsl = $("#hp-subs-l"); if (hsl) hsl.textContent = audience(s);
       $("#hp-views").textContent = fmt(s.source_views);
       $("#hp-comp").textContent = s.competition || "";
       $("#hp-sugg").textContent = s.suggested_title || "";
@@ -130,7 +133,7 @@
     var proof = scored.slice(0, 3);
     if (proof.length === 3) $("#proof-list").innerHTML = proof.map(function (p) {
       return '<div class="rd-proof-row"><span class="rd-proof-t">' + esc(p.title) + '</span><span class="rd-proof-n"><b>' + fmt(p.source_subs) +
-        '</b> subs</span><span class="rd-proof-v"><b>' + fmt(p.source_views) + "</b> views</span>" +
+        '</b> ' + (audience(p) === "followers" ? "followers" : "subs") + '</span><span class="rd-proof-v"><b>' + fmt(p.source_views) + "</b> views</span>" +
         (hookTag(p.hook) ? '<span class="rd-proof-h">' + hookTag(p.hook) + "</span>" : "") + "</div>";
     }).join("");
 
@@ -154,7 +157,7 @@
     if (s.source_views && s.source_subs) {
       stat.className = "rd-stat";
       stat.innerHTML = "<div><b>" + fmt(s.source_views) + "</b><span>views</span></div><div><b>" + fmt(s.source_subs) +
-        "</b><span>channel subscribers</span></div><div><b>" + fmt(Math.round(s.source_views / s.source_subs)) + "×</b><span>breakout</span></div>";
+        "</b><span>" + (audience(s) === "followers" ? "followers" : "channel subscribers") + "</span></div><div><b>" + fmt(Math.round(s.source_views / s.source_subs)) + "×</b><span>breakout</span></div>";
     } else if (s.signal) { stat.className = "rd-stat-text"; stat.textContent = s.signal; }
     putHook(card, inTop(s) ? hookLines(s.hook) : hookTag(s.hook), $(".rd-dl", card));
     var src = $('[data-f="source"]', card);
@@ -237,7 +240,7 @@
     $(".rd-hw-ex", sec).innerHTML = ex.map(function (e) {
       var t = esc(e.title), link = /^https:\/\//.test(e.url || "") ? '<a href="' + esc(e.url) + '" target="_blank" rel="noopener">' + t + " \u2197</a>" : t;
       return '<div class="rd-hw-row"><span class="rd-hw-t">' + link + '</span><span class="rd-proof-n"><b>' + fmt(e.subs) +
-        '</b> subs</span><span class="rd-proof-v"><b>' + fmt(e.views) + "</b> views</span></div>";
+        '</b> ' + (audience(p) === "followers" ? "followers" : "subs") + '</span><span class="rd-proof-v"><b>' + fmt(e.views) + "</b> views</span></div>";
     }).join("");
     sec.hidden = false;
   }
