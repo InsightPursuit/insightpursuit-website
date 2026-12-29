@@ -37,7 +37,7 @@
     <button class="btn btn-quiet btn-sm nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="#proof">Why it works</a>
-      <a href="#sample">Today's sample</a>
+      <a href="#sample">Free pick</a>
       <a href="#pricing">Pricing</a>
       <a href="#guarantee">Guarantee</a>
       <a class="btn btn-primary btn-sm" href="#pricing" data-checkout>Start free trial</a>
@@ -73,8 +73,7 @@
           <div class="rd-hp-big"><b id="hp-views">547,454</b><span>views on one video</span></div>
         </div>
         <p class="rd-hp-comp"><b>Competition:</b> <span id="hp-comp">Low. 2 videos this week, both from channels under 2,000 subscribers.</span></p>
-        <p class="rd-hp-make"><span>Your title</span><b id="hp-sugg">Do This With Your Money Before GTA 6 Chapter 4</b></p>
-        <figcaption id="hp-cap">A real pick from <span data-edition-long>1 December</span>. Huge views for a small channel, fast. <a href="#sample">See the full pick</a></figcaption>
+        <figcaption id="hp-cap">A real pick from <span data-edition-long>1 December</span>. Huge views for a small channel, fast. <a href="#sample">Get today's #1 pick free</a></figcaption>
       </figure>
     </div>
   </section>
@@ -153,9 +152,9 @@
   <section class="section rd-sample-sec" id="sample" aria-labelledby="sample-title">
     <div class="wrap">
       <div class="section-head">
-        <span class="label">Today's free sample</span>
-        <h2 id="sample-title" class="display">One full pick. The rest are for members.</h2>
-        <p>A real pick from <span data-sample-edition-long>November 30</span>, exactly as members get it.</p>
+        <span class="label">Today's free pick</span>
+        <h2 id="sample-title" class="display">Today's #1 pick, sent to you personally</h2>
+        <p>The numbers behind our #1 pick from <span data-sample-edition-long>November 30</span>. Tell us your channel and we'll email you the full pick: what to make, the opening line and the search words.</p>
       </div>
       <div class="rd-sample-grid">
         <article class="rd-pick" id="sample-pick" data-card="every-gta-5-character-gta-6-mentions-fact-vs-theory" data-edition="2026-11-30" data-rank="3" data-video-id="1a1xzIdZdA8" data-digest="" data-digest-note="hand-made card, no daily JSON file exists for 2026-11-30">
@@ -169,15 +168,18 @@
             <div><b>1,180</b><span>channel subscribers</span></div>
             <div><b>3,634×</b><span>breakout</span></div>
           </div>
-          <dl class="rd-dl">
-            <dt>What to make</dt><dd data-f="what_to_make">One complete list of every returning character reference, with the clip for each.</dd>
-            <dt>Why now</dt><dd data-f="why_now">Still climbing 10 days after launch, and most videos cover one clip each.</dd>
-            <dt>Competition</dt><dd data-f="competition">About 7 to 8 videos, mostly single clips. Nobody has the full list.</dd>
-            <dt>Trust</dt><dd data-f="trust_note">The audio clips are real in-game content. What they "confirm" about story fates is fan reading. Label each one.</dd>
-            <dt>Angle</dt><dd data-f="angle">Two columns on screen: "said in game" and "people think it means".</dd>
-            <dt>Title</dt><dd class="rd-title-pick" data-f="suggested_title">Every GTA 5 Character Mentioned in GTA 6 (Confirmed vs Theory)</dd>
-          </dl>
-          <p class="rd-src" data-f="source"><a href="https://www.youtube.com/watch?v=1a1xzIdZdA8" target="_blank" rel="noopener">See the video behind this pick ↗</a></p>
+          <form class="rd-verify-form rd-request-form" name="radar-request" method="POST" data-netlify="true" netlify-honeypot="company" data-ip-form data-hp="company" data-ok-title="Thanks. We'll check your channel." data-ok-detail="We'll email you today's pick within 24 hours." novalidate>
+            <input type="hidden" name="form-name" value="radar-request">
+            <input type="hidden" name="campaign" value="">
+            <label for="r-channel">Your channel link</label>
+            <input id="r-channel" name="channel" type="url" inputmode="url" maxlength="300" placeholder="https://www.youtube.com/@yourchannel">
+            <label for="r-email">Your email</label>
+            <input id="r-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="you@example.com">
+            <div class="field-error" id="r-email-error" hidden></div>
+            <div class="hp" aria-hidden="true"><label for="r-company">Leave this field empty</label><input id="r-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+            <button class="btn btn-primary" type="submit">Send me today's pick</button>
+            <div class="form-status" role="status" hidden></div>
+          </form>
         </article>
 
         <div class="rd-locked" aria-label="More picks for members">

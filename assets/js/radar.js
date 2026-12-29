@@ -125,9 +125,9 @@
       var hsl = $("#hp-subs-l"); if (hsl) hsl.textContent = audience(s);
       $("#hp-views").textContent = fmt(s.source_views);
       $("#hp-comp").textContent = s.competition || "";
-      $("#hp-sugg").textContent = s.suggested_title || "";
+      var hsg = $("#hp-sugg"); if (hsg) hsg.textContent = s.suggested_title || "";
       var hb = $("#hp-badge"); hb.className = "badge " + badgeClass(s.trust_badge); hb.textContent = s.trust_badge || "Unconfirmed";
-      var hp = $(".rd-hero-pick"); putHook(hp, inTop(s) ? hookLines(s.hook) : hookTag(s.hook), $(".rd-hp-make", hp));
+      // The hook and title stay out of the page: the full pick is sent by email only (matt, 28 Dec). (written by Claude)
     }
     // Proof rows: the next 3 breakouts.
     var proof = scored.slice(0, 3);
@@ -159,10 +159,8 @@
       stat.innerHTML = "<div><b>" + fmt(s.source_views) + "</b><span>views</span></div><div><b>" + fmt(s.source_subs) +
         "</b><span>" + (audience(s) === "followers" ? "followers" : "channel subscribers") + "</span></div><div><b>" + fmt(Math.round(s.source_views / s.source_subs)) + "×</b><span>breakout</span></div>";
     } else if (s.signal) { stat.className = "rd-stat-text"; stat.textContent = s.signal; }
-    putHook(card, inTop(s) ? hookLines(s.hook) : hookTag(s.hook), $(".rd-dl", card));
     var src = $('[data-f="source"]', card);
-    if (s.source_url && /^https:\/\//.test(s.source_url)) src.innerHTML = '<a href="' + esc(s.source_url) + '" target="_blank" rel="noopener">See the video behind this pick ↗</a>';
-    else src.hidden = true;
+    if (src) src.hidden = true;
 
     var locked = top.filter(function (p) { return p !== s; }).slice(0, 2);
     $$(".rd-lock-card").forEach(function (c, i) {
@@ -251,7 +249,7 @@
   getJSON("latest.json")
     .then(function (d) { if (d) render(d); })
     .catch(function () { /* keep the copy already in the page */ })
-    .then(addFeedback);
+    ;
 
   /* ---------- Feedback on the sample ---------- */
   function addFeedback() {
