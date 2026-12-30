@@ -1,93 +1,85 @@
 {
- "edition": "2026-12-29",
- "videos_scanned": 820,
+ "edition": "2026-12-30",
+ "videos_scanned": 817,
  "featured_rank": 1,
  "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-29T12:24:11Z",
+ "observed_at": "2026-12-30T12:24:05Z",
  "picks": [
   {
    "rank": 1,
-   "title": "The yellow '55 Stanier you can never get rid of",
+   "title": "Rob a store with nothing but a beer bottle (part 5 of a series)",
    "platform": "youtube",
-   "what_to_make": "A short test video: try every way to get rid of the free yellow '55 Vapid Stanier (sell it, repaint it, abandon it, blow it up) and show what happens each time.",
-   "why_now": "Posted 26 Dec, this Short from a 7,650-subscriber channel had 963,132 views when read on 29 Dec, about 126 times its subscriber count.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: stanier|yellow car; today's scan only",
+   "what_to_make": "A short that opens on the clerk dropping from a thrown bottle, then the back office where you smash the camera recording, then you walking out with the cash and no wanted level.",
+   "why_now": "Posted 28 Dec: a 10,800-subscriber channel's fifth beer robbery short reached 10.5M views in about 46 hours. The series format is still climbing, so a numbered run of your own fits.",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "A Dec 15 guide confirms bonus cars like the '55 Stanier can't be sold: the Sell option shows a padlock. Whether it really comes back after being destroyed is the creator's claim, so test it on camera.",
+   "trust_note": "A guide dated 27 Nov confirms clerks don't treat a beer bottle as a weapon, a thrown bottle knocks them out, and destroying the back-office recording clears the camera icon.",
    "claims": [
     {
-     "text": "The '55 Vapid Stanier from the Vintage Vice City Pack cannot be sold at a Pay 'n' Spray",
+     "text": "Store clerks don't see a beer bottle as a weapon, and a thrown bottle can knock them out",
      "label": "Verified",
-     "source_url": "https://www.magicgameworld.com/can-you-actually-sell-the-7250-vintage-vice-city-stanier-in-gta-6/",
-     "source_dated": "2026-12-15",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "source_url": "https://beebom.com/gta-6-beer-bottle-trick-make-store-robberies-easy/",
+     "source_dated": "2026-11-27",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "The car waits outside the Ocean View Hotel in Ocean Beach",
+     "text": "Destroying the recording in the back office clears the camera icon and keeps your criminal profile clean",
      "label": "Verified",
-     "source_url": "https://www.magicgameworld.com/can-you-actually-sell-the-7250-vintage-vice-city-stanier-in-gta-6/",
-     "source_dated": "2026-12-15",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "source_url": "https://beebom.com/gta-6-beer-bottle-trick-make-store-robberies-easy/",
+     "source_dated": "2026-11-27",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
-    },
-    {
-     "text": "The car returns to stored vehicles after it is blown up",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=h4ROSjsZ3vA",
-     "source_dated": "2026-12-26",
-     "checked_at": "2026-12-29T12:25:00Z",
-     "intake_status": "player_reports"
     }
    ],
-   "angle": "The 'cursed free gift' angle: viewers love watching someone fail to get rid of something. End by asking what they'd do with it.",
-   "suggested_title": "I Tried Everything to Get Rid of This Yellow Car in GTA 6",
-   "signal": "963,132 views on a 7,650-subscriber channel in about 61 hours (YouTube numbers read 29 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=h4ROSjsZ3vA",
-   "source_views": 963132,
-   "source_subs": 7650,
+   "angle": "Make it a numbered series (Beer robbery #1, #2...) with one new store each time. Open on the bottle hitting the clerk.",
+   "suggested_title": "I Robbed a GTA 6 Store With Only a Beer Bottle",
+   "signal": "10,540,074 views on a 10,800-subscriber channel, about 976 times its subscriber count, 46 hours after posting (YouTube, read 30 Dec 2026, 12:24 UTC).",
+   "source_url": "https://www.youtube.com/watch?v=3G8ASCgxsRo",
+   "source_views": 10540074,
+   "source_subs": 10800,
    "extra_sources": [
-    "https://www.rockstargames.com/VI/add-ons/vintage-vice-city"
+    "https://powerupgaming.co.uk/2026/12/08/gta-6-rob-stores-using-beer-bottles/"
    ],
-   "search_seed": "55 stanier",
+   "search_seed": "rob store",
    "takedown_risk": {
     "level": "low",
-    "note": "Free-roam car test, nothing from the story to keep off screen."
+    "note": "Normal free-roam robbery; nothing to hide. Don't show any online money glitch."
    },
-   "channel_id": "UCiLF9qJ6XrygFKlHKDqDweA",
-   "channel_handle": "@loredonia",
-   "views_read_at": "2026-12-29T12:24:09Z",
-   "subscribers_read_at": "2026-12-29T12:24:11Z",
+   "shot_list": [
+    "0-2s: the thrown bottle hits the clerk and he drops behind the counter",
+    "2-6s: walk behind the counter and empty the register",
+    "6-10s: kick into the back office and smash the camera recorder",
+    "10-14s: the camera icon disappears from the screen",
+    "14-18s: walk out the front door with the cash, no stars"
+   ],
+   "caption": "Robbed a whole store with one beer bottle. gta 6 rob store with beer #gta6 #gtavi #gta6tips",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: beer; today's scan only",
+   "channel_id": "UCRdb5UMBIBgOu_s-EpO_tgA",
+   "channel_handle": "@kaiincyt",
+   "views_read_at": "2026-12-30T12:24:02Z",
+   "subscribers_read_at": "2026-12-30T12:24:05Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 55 stanier customization",
-    "gta 6 55 stanier sell",
-    "gta 6 55 stanier build"
+    "gta 6 rob store with beer",
+    "gta 6 rob stores without cops",
+    "gta 6 rob store with poop"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:03Z",
-   "shot_list": [
-    "0-2s: the yellow '55 Stanier explodes, then cut to it parked back in your garage list",
-    "2-6s: Pay 'n' Spray menu with the padlock on the Sell option",
-    "6-10s: repaint it and try to sell again, padlock still there",
-    "10-15s: drive it to a quiet street and walk away from it",
-    "15-20s: check stored vehicles to show whether it's back, then ask what viewers would do"
-   ],
-   "caption": "Tried every way to ditch the free '55 Stanier in GTA 6. It's still mine. gta 6 55 stanier sell #gta6 #gtavi #gta6cars",
+   "search_terms_read_at": "2026-12-30T12:28:06Z",
    "hook": {
-    "hook_line": "Never Take This Yellow Car or You're Stuck With It in GTA 6",
+    "hook_line": "Beer is All You Need to Rob a Store in GTA 6 #5",
     "hook_type": [
-     "warning / urgency",
-     "curiosity gap"
+     "bold claim",
+     "series"
     ],
     "first_second": "not checked",
-    "shape": "1:17 long",
+    "shape": "52 seconds long",
     "sound": null,
     "checked": false,
     "checked_at": null,
@@ -96,78 +88,87 @@
   },
   {
    "rank": 2,
-   "title": "Survive the Hyde Island hunt and walk away with $30,000",
-   "platform": "tiktok",
-   "what_to_make": "A clip that starts with you waking up on Hyde Island with nothing, then shows the dog, the sniper in green night-vision goggles, and the boat with your gear and the cash.",
-   "why_now": "On TikTok, posted 24 Dec: a 2,600-follower account got 886,300 views, about 114 times its usual views. We covered the sniper reward on 24 Dec; this post shows the hunt itself is still pulling big numbers.",
-   "competition": "1 other video with this exact angle in today's scan",
-   "competition_count": 1,
-   "competition_match": "case-insensitive title regex: hyde island|manhunt|island hunt; today's scan only",
+   "title": "Kill or spare the Red Hulk: what each choice gets you",
+   "platform": "youtube",
+   "what_to_make": "A side-by-side test: one run where you take down Kyle and get the $5,000, one where you stay hidden, he wins the fight, and later shows up again.",
+   "why_now": "Posted 26 Dec: a 2,110-subscriber channel's 'Don't Kill the Red Hulk' reached 4.29M views in about 4 days. A Portuguese video on finding him after you save him is at 3.56M.",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "A walkthrough dated 23 Nov confirms the start (boat to Hyde Island, or the couch-loading stranger in Vice City), the dog and sniper, and the $30,000 reward ($15,000 BuckMe plus $15,000 cash).",
+   "trust_note": "A guide dated 5 Dec says killing Kyle pays $5,000 and ends his story; sparing him means no money but he can show up again later, for example at the Farm Fix meth lab.",
    "claims": [
     {
-     "text": "Taking a boat to Hyde Island in Lummox County starts the hunt",
+     "text": "Killing Kyle pays $5,000 by BuckMe and you won't see the Red Hulk again in that playthrough",
      "label": "Verified",
-     "source_url": "https://powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/",
-     "source_dated": "2026-11-23",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "source_url": "https://gamertweak.com/should-you-spare-or-kill-kyle-hulk-in-gta-6/",
+     "source_dated": "2026-12-05",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "Surviving pays $30,000 in total, half by BuckMe and half in cash",
+     "text": "If you spare him he can reappear later, such as at the Farm Fix meth lab",
      "label": "Verified",
-     "source_url": "https://powerpyx.com/gta-6-hyde-island-kidnapping-easter-egg/",
-     "source_dated": "2026-11-23",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "source_url": "https://gamertweak.com/should-you-spare-or-kill-kyle-hulk-in-gta-6/",
+     "source_dated": "2026-12-05",
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "Kyle's missions start from the Pilot Wanted poster at the Starlet Motel in Chapter 2",
+     "label": "Verified",
+     "source_url": "https://www.playnews.gg/en/guides/red-hulk-in-gta-6-where-to-find-him-and-should-you-give-him-a-hug",
+     "source_dated": "2026-11-29",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Survival story told in the first person, with the money on screen at the end. Open on the sniper's green goggles in the dark.",
-   "suggested_title": "GTA 6 Dropped Me on an Island and Hunted Me",
-   "signal": "886,300 views, 2,600 followers, about 114 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.tiktok.com/@pureblackstudios/video/7722824240126250279",
-   "source_views": 886300,
-   "source_subs": 2600,
+   "angle": "Choice video: $5,000 now or a Hulk who comes back to help you. Ask viewers which they picked.",
+   "suggested_title": "Kill the Red Hulk or Let Him Live? GTA 6 Tested",
+   "signal": "4,289,661 views on a 2,110-subscriber channel, about 2,033 times its subscriber count, 102 hours after posting (YouTube, read 30 Dec 2026, 12:24 UTC).",
+   "source_url": "https://www.youtube.com/watch?v=-qMeVBjqkHk",
+   "source_views": 4289661,
+   "source_subs": 2110,
    "extra_sources": [
-    "https://www.dexerto.com/wikis/gta-6/easter-eggs/hyde-island-hunt-easter-egg-manhuntsaw/"
+    "https://www.youtube.com/watch?v=5uQAfOsJ5Ag",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/red-hulk-easter-egg/"
    ],
-   "search_seed": "hyde island",
+   "search_seed": "red hulk",
    "takedown_risk": {
-    "level": "low",
-    "note": "A side encounter, not the main story. Play it yourself rather than using any cutscene."
+    "level": "medium",
+    "note": "A side mission choice. Play both choices yourself and keep the mission cutscenes off screen; talk about them instead."
    },
-   "channel_id": "@pureblackstudios",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "shot_list": [
+    "0-2s: the Red Hulk throwing a cop across the farm",
+    "2-6s: you hiding behind cover with no weapon drawn",
+    "6-10s: run 1, you take him down and the $5,000 BuckMe text lands",
+    "10-15s: run 2, you stay hidden and he clears the cops himself",
+    "15-20s: Kyle showing up again later in free roam"
+   ],
+   "caption": "Kill the Red Hulk for $5,000 or let him live? gta 6 red hulk easter egg #gta6 #gtavi #gta6secrets",
+   "competition_count": 2,
+   "competition": "2 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: red hulk|hulk|kyle; today's scan only",
+   "channel_id": "UCv_i6FjKKIHuFrRndQw0ojQ",
+   "channel_handle": "@n8games-v8w",
+   "views_read_at": "2026-12-30T12:24:02Z",
+   "subscribers_read_at": "2026-12-30T12:24:05Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 hyde island guide",
-    "gta 6 hyde island hunt",
-    "gta 6 hyde island location"
+    "gta 6 red hulk mission guide",
+    "gta 6 red hulk easter egg",
+    "gta 6 red hulk reaction"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:03Z",
-   "shot_list": [
-    "0-2s: green night-vision goggles in the dark as the sniper spots you",
-    "2-5s: wake up on Hyde Island with no weapons",
-    "5-10s: grab the pistol in the lit area and take down the dog",
-    "10-15s: shotgun the sniper and loot his rifle",
-    "15-20s: the bag on the boat seat and the $30,000 landing"
-   ],
-   "caption": "GTA 6 dropped me on Hyde Island and hunted me for sport. gta 6 hyde island hunt #gta6 #gtavi #gta6secrets",
+   "search_terms_read_at": "2026-12-30T12:28:06Z",
    "hook": {
-    "hook_line": "One of the craziest Easter eggs in GTA 6… Survive the hunt and walk away with $30,000 and an insanel...",
+    "hook_line": "Don't Kill the Red Hulk in GTA 6",
     "hook_type": [
-     "bold claim",
-     "challenge / quiz"
+     "warning / urgency"
     ],
     "first_second": "not checked",
-    "shape": "1:14 long",
+    "shape": "1:12 long",
     "sound": null,
     "checked": false,
     "checked_at": null,
@@ -176,76 +177,83 @@
   },
   {
    "rank": 3,
-   "title": "The Christmas house in Key Lento, with its poodle and Santa boat",
+   "title": "The haunted Marbelle Hotel: the door that opens itself and the safe code",
    "platform": "instagram",
-   "what_to_make": "A quick tour of the decorated stilt house on Sunset Drive in Key Lento: the giant Santa, the festive poodle in the backyard and the Rudolph speedboat outside.",
-   "why_now": "On Instagram Reels, posted 24 Dec: a 333-follower account got 106,800 views, about 59 times its usual views. Holiday searches are still on this week.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: christmas house; today's scan only",
+   "what_to_make": "A creepy walk through the Marbelle Hotel: the door that swings open on its own, red markings on the walls, the foggy rooftop note, then the safe with the cash and the watch.",
+   "why_now": "On Instagram Reels, posted 24 Dec: a 643-follower account got 136,500 views, about 78 times its usual views, with the line 'the walls told me to GET OUT'.",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "A Dec 25 guide confirms the house behind the Key Lento Fleeca bank, the poodle and the Rudolph boat. It doesn't say whether the decorations stay after the holidays, so film it soon.",
+   "trust_note": "A guide dated 25 Nov confirms the hotel in southern Crosstown, the rear door, the door that opens by itself, red markings on the walls, the rooftop note and safe code 955214 with cash and a Crowex watch.",
    "claims": [
     {
-     "text": "A Christmas-decorated house sits on Sunset Drive in Key Lento, behind the Fleeca bank",
+     "text": "The Marbelle Hotel is in southern Crosstown, Vice City; you go in through the unlocked rear door",
      "label": "Verified",
-     "source_url": "https://beebom.com/gta-6-christmas-house/",
-     "source_dated": "2026-12-25",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "source_url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "source_dated": "2026-11-25",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "A festive poodle is in the backyard and a decorated Rudolph boat is outside",
+     "text": "A door opens on its own, the lights go out and red markings appear on the walls on the way to the roof",
      "label": "Verified",
-     "source_url": "https://beebom.com/gta-6-christmas-house/",
-     "source_dated": "2026-12-25",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "source_url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "source_dated": "2026-11-25",
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "The ground floor safe code is 955214 and it holds cash and the Crowex Ambassador watch",
+     "label": "Verified",
+     "source_url": "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/",
+     "source_dated": "2026-11-25",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Cozy, quick holiday secret. Lead with the giant Santa, end on the poodle.",
-   "suggested_title": "Rockstar Hid a Christmas House in GTA 6",
-   "signal": "106,800 views, 333 followers, about 59 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.instagram.com/reel/DhVa-kCBt85",
-   "source_views": 106800,
-   "source_subs": 333,
+   "angle": "Horror pacing: start on the door opening by itself, no talking for the first second, then the reward.",
+   "suggested_title": "Don't Go Into This Hotel in GTA 6",
+   "signal": "136,500 views, 643 followers, about 78 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
+   "source_url": "https://www.instagram.com/reel/DhVKvYbozyJ",
+   "source_views": 136500,
+   "source_subs": 643,
    "extra_sources": [
-    "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-christmas-house-easter-egg/"
+    "https://beebom.com/gta-6-marbelle-hotel-safe-code/"
    ],
-   "search_seed": "christmas house",
+   "search_seed": "marbelle hotel",
    "takedown_risk": {
     "level": "low",
-    "note": "Free-roam location, nothing to keep off screen."
+    "note": "A free-roam easter egg, not the story. Nothing to hide."
    },
-   "channel_id": "@mantaa_gaming",
+   "shot_list": [
+    "0-2s: the hallway door swings open on its own",
+    "2-6s: lights flicker out and red markings cover the walls",
+    "6-10s: kick the roof door open into the fog",
+    "10-14s: read the circled numbers on the rooftop note",
+    "14-18s: open the ground floor safe, cash and the watch inside"
+   ],
+   "caption": "This GTA 6 hotel told me to get out. gta 6 marbelle hotel silent hill #gta6 #gtavi #gta6secrets",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: marbelle|silent hill|haunted hotel; today's scan only",
+   "channel_id": "@vice.city.sausage",
    "views_read_at": "2026-12-28T08:30:00Z",
    "subscribers_read_at": "2026-12-28T08:30:00Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 christmas house location",
-    "gta 6 christmas house mission",
-    "gta six christmas house"
+    "gta 6 marbelle hotel silent hill"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:04Z",
-   "shot_list": [
-    "0-2s: the giant Santa display on the stilt house in Key Lento",
-    "2-6s: walk past the candy canes and snowmen on Sunset Drive",
-    "6-10s: pet the festive poodle in the backyard",
-    "10-14s: the decorated Rudolph speedboat on its trailer out front"
-   ],
-   "caption": "Rockstar hid a whole Christmas house in Key Lento. gta 6 christmas house location #gta6 #gtavi #christmas",
+   "search_terms_read_at": "2026-12-30T12:28:07Z",
    "hook": {
-    "hook_line": "Rockstar really went all out with this hidden Christmas house in GTA 6! There’s even a festive speed...",
+    "hook_line": "The door opened on its own. Then the walls told me to GET OUT.",
     "hook_type": [
      "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "length not shown in the source data",
+    "shape": "length not read",
     "sound": null,
     "checked": false,
     "checked_at": null,
@@ -254,75 +262,78 @@
   },
   {
    "rank": 4,
-   "title": "The settings that make fishing and mini-games easy on your thumbs",
-   "platform": "tiktok",
-   "what_to_make": "Show the settings screen and turn on the options that swap reeling inputs while fishing, switch holds to taps and simplify mini-games, then show a catch with them on.",
-   "why_now": "On TikTok, posted 25 Dec: a 3,600-follower account got 307,500 views, about 281 times its usual views.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: fishing|mini.?game|accessibility; today's scan only",
+   "title": "Rob a bank, then change outfits to walk out unnoticed",
+   "platform": "youtube",
+   "what_to_make": "A robbery that ends with a clothes change: grab the cash, break line of sight, swap to a different full outfit and a hat, then walk past the police.",
+   "why_now": "Posted 24 Dec: a 5,240-subscriber channel's 'Robbing then going incognito inside the bank' reached 4.57M views in about 6 days.",
    "disposition": "deliver",
-   "trust_badge": "Official",
-   "trust_note": "Rockstar's own accessibility page lists simplified mini-games and input assists, including a switch for the fishing reel inputs.",
+   "trust_badge": "Verified",
+   "trust_note": "A guide dated 19 Nov confirms police track the outfit you wore during the crime and a full outfit swap clears that, but only once they lose sight of you; your face and hair are tracked separately (a hat, glasses or mask helps).",
    "claims": [
     {
-     "text": "GTA 6 has a setting that switches the inputs for reeling while fishing",
-     "label": "Official",
-     "source_url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features",
-     "source_dated": "2026-11-23",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "text": "Swapping to a different full outfit clears the clothing part of your heat once police lose sight of you",
+     "label": "Verified",
+     "source_url": "https://www.gtaboom.com/how-to-lose-heat-in-gta-6-by-swapping-outfits-from-your-trunk-bfb7",
+     "source_dated": "2026-11-19",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "A simplified mini-games option covers things like exercising and hotwiring",
-     "label": "Official",
-     "source_url": "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features",
-     "source_dated": "2026-11-23",
-     "checked_at": "2026-12-29T12:25:00Z",
+     "text": "Face, hair and build are tracked separately, so add a hat, glasses or a mask",
+     "label": "Verified",
+     "source_url": "https://www.gtaboom.com/how-to-lose-heat-in-gta-6-by-swapping-outfits-from-your-trunk-bfb7",
+     "source_dated": "2026-11-19",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "A practical 'change this now' tip. Open on the struggle, then the fix.",
-   "suggested_title": "Turn This On Before You Fish Again in GTA 6",
-   "signal": "307,500 views, 3,600 followers, about 281 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.tiktok.com/@tonynpclive/video/7723372433297788174",
-   "source_views": 307500,
-   "source_subs": 3600,
-   "extra_sources": [],
-   "search_seed": "fishing",
+   "angle": "Heist-movie style: the cash grab, then the quick change, then strolling past the cops. Show the white stars flashing before you change.",
+   "suggested_title": "I Robbed a Bank in GTA 6 and Just Changed My Clothes",
+   "signal": "4,574,229 views on a 5,240-subscriber channel, about 873 times its subscriber count, 144 hours after posting (YouTube, read 30 Dec 2026, 12:24 UTC).",
+   "source_url": "https://www.youtube.com/watch?v=MQRmwaOTEZs",
+   "source_views": 4574229,
+   "source_subs": 5240,
+   "extra_sources": [
+    "https://www.dexerto.com/wikis/gta-6/heist-tips/"
+   ],
+   "search_seed": "change outfit",
    "takedown_risk": {
     "level": "low",
-    "note": "Menus and fishing only."
+    "note": "Free-roam robbery. Don't use story heist cutscenes."
    },
-   "channel_id": "@tonynpclive",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "shot_list": [
+    "0-2s: walking calmly past a police car in a new outfit",
+    "2-6s: grabbing the cash at the bank counter",
+    "6-10s: breaking line of sight as the stars flash white",
+    "10-14s: swapping to a full new outfit and a hat from the trunk",
+    "14-18s: heat clears and you stroll away"
+   ],
+   "caption": "Robbed the bank, then just changed clothes. gta 6 change outfit in car #gta6 #gtavi #gta6tips",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: incognito|disguise|change (your )?(clothes|outfit)|outfit swap; today's scan only",
+   "channel_id": "UCfdBBTkhiowy0ciPgxRlIvQ",
+   "channel_handle": "@airohs",
+   "views_read_at": "2026-12-30T12:24:02Z",
+   "subscribers_read_at": "2026-12-30T12:24:05Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 fishing tips",
-    "gta 6 fishing shacks",
-    "gta 6 fishing lures"
+    "gta 6 change outfit in car",
+    "gta 6 change outfit without car",
+    "gta 6 change outfits anywhere"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:05Z",
-   "shot_list": [
-    "0-2s: a fish fighting the line while the thumb mashes",
-    "2-6s: open Settings and turn on the fishing reel input switch",
-    "6-9s: turn on hold-to-tap and simplified mini-games",
-    "9-14s: land the same kind of fish with no struggle"
-   ],
-   "caption": "Stop killing your thumb on every fish. Turn these on. gta 6 fishing tips #gta6 #gtavi #gta6tips",
+   "search_terms_read_at": "2026-12-30T12:28:07Z",
    "hook": {
-    "hook_line": "Stop killing your thumb on every fish. GTA 6 has a setting for that All three are in Settings > Game...",
+    "hook_line": "GTA 6 - Robbing then Going INCOGNITO Inside the Bank (184k) #gta6 #fyp #discover #gaming #foryou",
     "hook_type": [
-     "contrarian",
-     "curiosity gap"
+     "result first"
     ],
     "first_second": "not checked",
-    "shape": "0:35 long",
+    "shape": "2:58 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
@@ -331,147 +342,72 @@
   },
   {
    "rank": 5,
-   "title": "Clear Kingpin Bowling without being spotted",
-   "platform": "tiktok",
-   "what_to_make": "A stealth run of the Kingpin Bowling robbery: in through the back by the hair salon, a thrown bottle to pull a guard, quiet takedowns, then the safe.",
-   "why_now": "On TikTok, posted 23 Dec: a 6,300-follower account got 304,200 views, about 96 times its usual views.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: kingpin|bowling; today's scan only",
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "A guide dated 29 Nov confirms Kingpin Bowling is a robbery opportunity after Breakfast Run (Chapter 2), with a back entrance by the hair salon and safe code 0300.",
-   "claims": [
-    {
-     "text": "Kingpin Bowling is a robbery you can do after the Breakfast Run mission",
-     "label": "Verified",
-     "source_url": "https://vulkk.com/2026/11/29/how-to-hit-kingpin-bowling-without-being-spotted-in-gta-6/",
-     "source_dated": "2026-11-29",
-     "checked_at": "2026-12-29T12:26:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "The safe code is 0300 and it holds $2,000 to $4,000",
-     "label": "Verified",
-     "source_url": "https://vulkk.com/2026/11/29/how-to-hit-kingpin-bowling-without-being-spotted-in-gta-6/",
-     "source_dated": "2026-11-29",
-     "checked_at": "2026-12-29T12:26:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Clean, satisfying stealth. Open on the safe opening, then rewind to how you got in.",
-   "suggested_title": "I Robbed Kingpin Bowling Without Anyone Seeing Me",
-   "signal": "304,200 views, 6,300 followers, about 96 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.tiktok.com/@gtaivguy17/video/7722376281748376855",
-   "source_views": 304200,
-   "source_subs": 6300,
-   "extra_sources": [
-    "https://www.gtabase.com/gta-6/missions/hit-kingpin-bowling"
-   ],
-   "search_seed": "kingpin bowling",
-   "takedown_risk": {
-    "level": "low",
-    "note": "An open-world robbery; skip any story cutscene before it."
-   },
-   "channel_id": "@gtaivguy17",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 kingpin bowling safe code",
-    "gta 6 kingpin bowling stealth",
-    "gta 6 kingpin bowling key valuables"
-   ],
-   "search_terms_read_at": "2026-12-29T12:29:05Z",
-   "shot_list": [
-    "0-2s: the Kingpin Bowling safe swinging open",
-    "2-5s: hop the back fence by the hair salon",
-    "5-9s: throw a bottle, guard walks over, quiet takedown",
-    "9-14s: shoot out the lights and slip past the rest",
-    "14-18s: grab the cash and leave without an alarm"
-   ],
-   "caption": "Robbed Kingpin Bowling without a single alarm. gta 6 kingpin bowling stealth #gta6 #gtavi #stealth",
-   "hook": {
-    "hook_line": "How to Stealth Wipe Out Kingpin Bowling in GTA 6!",
-    "hook_type": [
-     "teacher (how-to)"
-    ],
-    "first_second": "not checked",
-    "shape": "1:02 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 6,
-   "title": "Chrome wheels: the cheap lookalike vs the real Pro Build rims",
+   "title": "Build the Thrax to take head-on crashes at Wasteland Off-Road",
    "platform": "instagram",
-   "what_to_make": "Side by side: the few-hundred-dollar Anodized Chrome Lip rims at Vice Vinyl or Vice Auto Customs, and the real chrome Pro Build wheels at Capri Classic or Coastal Auto Care.",
-   "why_now": "On Instagram Reels, posted 24 Dec: a 1,700-follower account got 140,500 views, about 34 times its usual views.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: chrome|rims?\\b; today's scan only",
+   "what_to_make": "A before and after crash test: the stock Thrax wrecked by one head-on hit, then the same car after off-road parts at Wasteland Off-Road, hitting the same wall.",
+   "why_now": "On Instagram Reels, posted 26 Dec: a 4,100-follower account got 982,300 views, about 153 times its usual views, with a Thrax build at Wasteland.",
    "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "A GTABase guide (no date shown) confirms both routes: Pro Build chrome on select cars, and Anodized Chrome Lip rims under Wheels, Rim Colors, Anodized.",
+   "trust_badge": "Player reports",
+   "trust_note": "Wasteland Off-Road in Port Gellhorn and its off-road parts are confirmed by a 7 Dec guide. That a kit there makes the Thrax survive head-on hits is shown by players, not in guides yet; test it before you claim it.",
    "claims": [
     {
-     "text": "Real chrome wheels come with Pro Builds at shops like Capri Classic and Coastal Auto Care, only on some cars",
+     "text": "Wasteland Off-Road is a mod shop in Port Gellhorn that sells lift kits, snorkels, bed cages and winches",
      "label": "Verified",
-     "source_url": "https://www.gtabase.com/gta-6/articles/how-to-get-chrome-wheels-in-gta-6",
-     "source_dated": null,
-     "checked_at": "2026-12-29T12:26:00Z",
+     "source_url": "https://www.magicgameworld.com/gta-6-off-road-mod-shops-wasteland-dirt-merchants-trucks-bikes/",
+     "source_dated": "2026-12-07",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "Anodized Chrome Lip rims cost a few hundred dollars at Vice Vinyl, Vice Auto Customs or Rideout Customs",
-     "label": "Verified",
-     "source_url": "https://www.gtabase.com/gta-6/articles/how-to-get-chrome-wheels-in-gta-6",
+     "text": "Off-road parts there let the Thrax survive head-on crashes that used to wreck it",
+     "label": "Player reports",
+     "source_url": "https://www.instagram.com/reel/DhbGtbFxO79",
      "source_dated": null,
-     "checked_at": "2026-12-29T12:26:00Z",
-     "intake_status": "verified"
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "player_reports"
     }
    ],
-   "angle": "'Save your money' comparison. Show the price tags.",
-   "suggested_title": "Don't Pay for Chrome Rims in GTA 6 Until You See This",
-   "signal": "140,500 views, 1,700 followers, about 34 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.instagram.com/reel/DhV62lZtO-g",
-   "source_views": 140500,
-   "source_subs": 1700,
-   "extra_sources": [],
-   "search_seed": "chrome rims",
+   "angle": "Crash test format: same wall, same speed, before and after. Let the result speak.",
+   "suggested_title": "I Made the Thrax Uncrashable in GTA 6",
+   "signal": "982,300 views, 4,100 followers, about 153 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
+   "source_url": "https://www.instagram.com/reel/DhbGtbFxO79",
+   "source_views": 982300,
+   "source_subs": 4100,
+   "extra_sources": [
+    "https://gta.wiki/w/Thrax"
+   ],
+   "search_seed": "thrax",
    "takedown_risk": {
     "level": "low",
-    "note": "Car customization only."
+    "note": "Car customizing in free roam. Nothing to hide."
    },
-   "channel_id": "@undisclosedman",
+   "shot_list": [
+    "0-2s: the upgraded Thrax slams a wall head-on and drives off",
+    "2-5s: the stock Thrax wrecked by the same hit",
+    "5-10s: pulling into Wasteland Off-Road in Port Gellhorn",
+    "10-14s: picking the off-road parts in the menu",
+    "14-18s: the same crash again, car still running"
+   ],
+   "caption": "Same wall, same speed, different Thrax. gta 6 thrax location #gta6 #gtavi #gta6cars",
+   "competition_count": 2,
+   "competition": "2 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: thrax|wasteland|off-?road; today's scan only",
+   "channel_id": "@chaz.sg",
    "views_read_at": "2026-12-28T08:30:00Z",
    "subscribers_read_at": "2026-12-28T08:30:00Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 all chrome rims",
-    "gta 6 full chrome rims"
+    "gta 6 thrax location",
+    "gta 6 thrax glitch",
+    "gta 6 thrax location randy"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:06Z",
-   "shot_list": [
-    "0-2s: close-up of shiny chrome wheels spinning",
-    "2-6s: Vice Auto Customs menu: Wheels, Rim Colors, Anodized, with the low price",
-    "6-10s: Pro Build chrome at Capri Classic with its much bigger price",
-    "10-14s: both cars side by side, ask which one viewers would pick"
-   ],
-   "caption": "Real chrome or the cheap lookalike? You decide. gta 6 all chrome rims #gta6 #gtavi #gta6cars",
+   "search_terms_read_at": "2026-12-30T12:28:08Z",
    "hook": {
-    "hook_line": "GTA 6 Chrome Rim Tutorial - Show me what you got",
+    "hook_line": "My Thrax used to be wrecked after one head-on. Not any more 🤫🏁",
     "hook_type": [
      "unlabelled"
     ],
@@ -484,72 +420,200 @@
    }
   },
   {
-   "rank": 7,
-   "title": "Fist-fight the loose pet tiger (and see how long you last)",
-   "platform": "instagram",
-   "what_to_make": "Find the escaped pet tiger encounter where it mauls a gang at their base, then try to take it on with fists only and show how much damage you survive.",
-   "why_now": "On Instagram Reels, posted 24 Dec: a 310-follower account got 1,600,000 views, about 856 times its usual views, with a tiger attack where the character takes damage but survives.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: tiger; today's scan only",
+   "rank": 6,
+   "title": "The homeless challenge: start with nothing and climb",
+   "platform": "tiktok",
+   "what_to_make": "A challenge run: no money, no car, no guns. Show day one sleeping rough, the first small job, and how far you get by the end.",
+   "why_now": "On TikTok, posted 24 Dec: a 16,600-follower account got 76,300 views, about 199 times its usual views, with a GTA 6 homeless challenge.",
    "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "Dexerto lists a 'Loose Pet Tiger' encounter (an escaped tiger mauling gang members). The source reel's claim about a story character's 'plot armor' was not checked, so leave it out.",
+   "trust_badge": "Player reports",
+   "trust_note": "This is a self-set challenge format, not a game feature, so there is nothing to confirm beyond the post itself. Set your own rules on screen.",
    "claims": [
     {
-     "text": "An escaped pet tiger encounter has the tiger mauling gang members at their base",
-     "label": "Verified",
-     "source_url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/loose-pet-tiger/",
+     "text": "A GTA 6 homeless challenge post did about 199 times the account's usual views",
+     "label": "Player reports",
+     "source_url": "https://www.tiktok.com/@saba.shahar.1/video/7722829572814753055",
      "source_dated": null,
-     "checked_at": "2026-12-29T12:26:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "Players have filmed Jason losing a fist fight with a tiger",
-     "label": "Verified",
-     "source_url": "https://www.notebookcheck.net/Slapstick-moment-GTA-6-video-shows-what-happens-when-you-encounter-a-tiger.1454354.0.html",
-     "source_dated": "2026-11-19",
-     "checked_at": "2026-12-29T12:26:00Z",
-     "intake_status": "verified"
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "player_reports"
     }
    ],
-   "angle": "Pure chaos test. Open mid-pounce.",
-   "suggested_title": "I Fought a Tiger With My Fists in GTA 6",
-   "signal": "1,600,000 views, 310 followers, about 856 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.instagram.com/reel/DhU4skugeuL",
-   "source_views": 1600000,
-   "source_subs": 310,
+   "angle": "Make it a series with a day counter on screen. Rules card in the caption, not in the video.",
+   "suggested_title": "I Started GTA 6 With Nothing (Homeless Challenge Day 1)",
+   "signal": "76,300 views, 16,600 followers, about 199 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
+   "source_url": "https://www.tiktok.com/@saba.shahar.1/video/7722829572814753055",
+   "source_views": 76300,
+   "source_subs": 16600,
    "extra_sources": [],
-   "search_seed": "tiger",
+   "search_seed": "homeless challenge",
    "takedown_risk": {
-    "level": "medium",
-    "note": "Use the free-roam tiger encounter, not a story mission scene; keep mission cutscenes off screen."
+    "level": "low",
+    "note": "Free roam only. Don't use story cutscenes to show progress."
    },
-   "channel_id": "@breakit007gaming",
+   "shot_list": [
+    "0-2s: your character waking up on a bench with empty pockets",
+    "2-6s: the first odd job or small theft",
+    "6-10s: buying the first cheap item",
+    "10-15s: the money counter at the end of the day"
+   ],
+   "caption": "Day 1 of starting GTA 6 with nothing. #gta6 #gtavi #gta6challenge",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: homeless|rags to riches|no money challenge; today's scan only",
+   "channel_id": "@saba.shahar.1",
    "views_read_at": "2026-12-28T08:30:00Z",
    "subscribers_read_at": "2026-12-28T08:30:00Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [],
+   "search_terms_read_at": "2026-12-30T12:28:09Z",
+   "hook": {
+    "hook_line": "#GTA6 #GTA6Gameplay #GTA6Challenge #GamingChallenge #RockstarGames (1)",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "2:33 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "rank": 7,
+   "title": "Pull a wreck out of the swamp and restore it",
+   "platform": "youtube",
+   "what_to_make": "A restoration short: find a wrecked car in the swamp, tow or drive it out, then a mod shop build and a reveal shot.",
+   "why_now": "Posted 24 Dec: a 6,010-subscriber channel's 'From Swamp Wreck to Upgraded Beast' reached 2.28M views in about 6 days. Two other restoration builds are also in today's scan.",
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "Restoration builds are a player-made format. Mod shops and their off-road parts are confirmed by a 7 Dec guide; how much a wreck can be repaired is shown by players.",
+   "claims": [
+    {
+     "text": "Mod shops let you rebuild and upgrade a found car, including off-road parts",
+     "label": "Verified",
+     "source_url": "https://www.magicgameworld.com/gta-6-off-road-mod-shops-wasteland-dirt-merchants-trucks-bikes/",
+     "source_dated": "2026-12-07",
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "A swamp wreck can be restored into a full build",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=_u8dvPRvKBc",
+     "source_dated": null,
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Before and after reveal. Open on the finished car, then cut back to the wreck.",
+   "suggested_title": "I Found a Wreck in the GTA 6 Swamp and Rebuilt It",
+   "signal": "2,278,472 views on a 6,010-subscriber channel, about 379 times its subscriber count, 146 hours after posting (YouTube, read 30 Dec 2026, 12:24 UTC).",
+   "source_url": "https://www.youtube.com/watch?v=_u8dvPRvKBc",
+   "source_views": 2278472,
+   "source_subs": 6010,
+   "extra_sources": [],
+   "search_seed": "car customization",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Free-roam car build. Nothing to hide."
+   },
+   "shot_list": [
+    "0-2s: the finished car rolling out of the mod shop",
+    "2-6s: the same car rusted in the swamp",
+    "6-10s: dragging it out of the water",
+    "10-15s: picking parts in the mod shop menu",
+    "15-18s: side by side, before and after"
+   ],
+   "caption": "Swamp wreck to full build. gta 6 car customization guide #gta6 #gtavi #gta6cars",
+   "competition_count": 2,
+   "competition": "2 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: restor|wreck to|rebuild|mcqueen; today's scan only",
+   "channel_id": "UCIT9aDk6wu9AbAT__dIQsjA",
+   "channel_handle": "@olepixels",
+   "views_read_at": "2026-12-30T12:24:03Z",
+   "subscribers_read_at": "2026-12-30T12:24:05Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 tiger in van",
-    "gta 6 tiger attack",
-    "gta 6 tiger mission"
+    "gta 6 car customization leak",
+    "gta 6 car customization guide",
+    "gta 6 car customization donk"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:06Z",
-   "shot_list": [
-    "0-2s: the tiger mid-pounce on your character",
-    "2-6s: the escaped tiger tearing into the gang at their base",
-    "6-12s: put the gun away and fight it with fists",
-    "12-16s: the health bar and the result of the fight"
-   ],
-   "caption": "Took on a loose tiger with my fists in GTA 6. Bad idea. gta 6 tiger attack #gta6 #gtavi",
+   "search_terms_read_at": "2026-12-30T12:28:09Z",
    "hook": {
-    "hook_line": "ROCKSTAR ALLOWED THE DAMAGE… BUT NOT THE DEATH! 🐅💀",
+    "hook_line": "From Swamp Wreck to Upgraded Beast⁠ #gta6 #automobile #carrestoration",
     "hook_type": [
-     "humor",
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "0:42 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "rank": 8,
+   "title": "Hold: the gold truck sunk off a pier full of cash",
+   "platform": "instagram",
+   "what_to_make": "Hold until it is confirmed. If you find it yourself, film the dive and the truck before claiming any cash amount.",
+   "why_now": "On Instagram Reels, posted 26 Dec: a 4,000-follower account got 86,000 views, about 33 times its usual views.",
+   "disposition": "hold",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "A 19 Nov treasure guide lists six shipwrecks near Key Lento but no sunken truck or gold-plated vehicle. Only the post shows it so far.",
+   "claims": [
+    {
+     "text": "A gold-plated truck full of cash sits underwater off a pier",
+     "label": "Unconfirmed",
+     "source_url": "https://www.slashgear.com/2322274/gta-6-how-to-make-money-early-underwater-shipwreck-treasure-dives-locations/",
+     "source_dated": "2026-11-19",
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "unconfirmed"
+    }
+   ],
+   "angle": "Only once you have found it yourself.",
+   "suggested_title": "Hold",
+   "signal": "86,000 views, 4,000 followers, about 33 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
+   "source_url": "https://www.instagram.com/reel/Dhan7fbB9GW",
+   "source_views": 86000,
+   "source_subs": 4000,
+   "extra_sources": [],
+   "search_seed": "underwater",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Free-roam dive; nothing to hide if it exists."
+   },
+   "shot_list": [],
+   "caption": "",
+   "competition_count": 2,
+   "competition": "2 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: sunken|underwater|shipwreck; today's scan only",
+   "channel_id": "@jozuemovierex",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 underwater facility",
+    "gta 6 underwater discoveries",
+    "gta 6 underwater mission"
+   ],
+   "search_terms_read_at": "2026-12-30T12:28:10Z",
+   "hook": {
+    "hook_line": "One panicked drive off the pier left a fortune—and a gold-plated truck—underwater. Would you dive fo...",
+    "hook_type": [
      "curiosity gap"
     ],
     "first_second": "not checked",
@@ -561,150 +625,62 @@
    }
   },
   {
-   "rank": 8,
-   "title": "Take the shark tooth Itali RSX out of a street race",
-   "platform": "youtube",
-   "what_to_make": "Show the rare shark tooth Itali RSX at a Hit 'n' Run street race and how players say they're getting it into their garage. Talk through the steps; don't sell it as a guaranteed glitch.",
-   "why_now": "Posted 28 Dec, this video from a 43,800-subscriber channel had 2,318,132 views when read on 29 Dec, about 53 times its subscriber count, in about 31 hours.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: shark tooth|itali rsx|\\brsx\\b; today's scan only",
-   "disposition": "deliver",
-   "trust_badge": "Player reports",
-   "trust_note": "A Dec 10 guide describes a stash bag bug with Jason and Lucia that takes protected street-race cars, but no source confirms the shark tooth RSX itself or that it stays for good. Keep off screen: present it as a car showcase; it may be patched.",
-   "claims": [
-    {
-     "text": "A stash bag bug using both characters takes cars from Hit 'n' Run street races that are normally protected from theft",
-     "label": "Player reports",
-     "source_url": "https://xboxplay.games/gta-6/gta-6-how-to-steal-register-street-racing-cars-glitch-77898",
-     "source_dated": "2026-12-10",
-     "checked_at": "2026-12-29T12:25:00Z",
-     "intake_status": "player_reports"
-    },
-    {
-     "text": "A shark tooth version of the Itali RSX appears at the Hit and Run race in the Gloriana Keys",
-     "label": "Player reports",
-     "source_url": "https://www.youtube.com/watch?v=spVWKMhBvls",
-     "source_dated": "2026-12-28",
-     "checked_at": "2026-12-29T12:25:00Z",
-     "intake_status": "player_reports"
-    }
-   ],
-   "angle": "Rare car showcase first, method second. Keep it in story mode and say it may be patched.",
-   "suggested_title": "This Shark Tooth RSX Isn't Supposed to Be Yours in GTA 6",
-   "signal": "2,318,132 views on a 43,800-subscriber channel in about 31 hours (YouTube numbers read 29 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=spVWKMhBvls",
-   "source_views": 2318132,
-   "source_subs": 43800,
-   "extra_sources": [
-    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/"
-   ],
-   "search_seed": "itali rsx",
-   "takedown_risk": {
-    "level": "medium",
-    "note": "Rockstar removes glitch promos; show the car and talk about the method, don't promote it as an exploit."
-   },
-   "channel_id": "UCyRC25lX3AoghyOx6sqo_Dw",
-   "channel_handle": "@topten-gaming",
-   "views_read_at": "2026-12-29T12:24:09Z",
-   "subscribers_read_at": "2026-12-29T12:24:10Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 itali rsx location",
-    "gta 6 itali rsx customization",
-    "gta 6 itali rsx no tracker"
-   ],
-   "search_terms_read_at": "2026-12-29T12:29:07Z",
-   "shot_list": [
-    "0-2s: the shark tooth Itali RSX tearing off the start line",
-    "2-6s: a slow walk around the car at the street race",
-    "6-12s: the car parked in your garage, while you explain the steps out loud",
-    "12-15s: end on the car with a note that it may be patched"
-   ],
-   "caption": "The shark tooth RSX in GTA 6 might be the rarest car in the street races. gta 6 itali rsx location #gta6 #gtavi",
-   "hook": {
-    "hook_line": "NEVER STEAL This SHARK TOOTH CAR in GTA 6",
-    "hook_type": [
-     "warning / urgency"
-    ],
-    "first_second": "not checked",
-    "shape": "1:24 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
    "rank": 9,
-   "title": "Hold: the 'Olivia Rodrigo car' in Kelly County",
-   "platform": "youtube",
-   "what_to_make": "Hold until the plate is confirmed in-game. What is confirmed: her song plays on Flash FM.",
-   "why_now": "Posted 26 Dec, this Short from a 10,500-subscriber channel had 1,312,888 views when read on 29 Dec, about 125 times its subscriber count.",
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_count": 0,
-   "competition_match": "case-insensitive title regex: olivia|rodrigo; today's scan only",
+   "title": "Hold: the secret phone number that names a killer",
+   "platform": "tiktok",
+   "what_to_make": "Hold. The number and what it reveals could not be confirmed, and it may give away a story reveal.",
+   "why_now": "On TikTok, posted 23 Dec: a 14,400-follower account got 110,400 views, about 117 times its usual views.",
    "disposition": "hold",
    "trust_badge": "Unconfirmed",
-   "trust_note": "A Dec 27 article calls the 'LIV' plate car a fan theory; Rockstar hasn't confirmed a cameo. Her song 'good 4 u' on Flash FM is reported as confirmed.",
+   "trust_note": "A 10 Dec article on GTA 6's phone numbers and QR codes mentions no number tied to a killer. If it points to a story mystery, it may also be a story reveal.",
    "claims": [
     {
-     "text": "A car with a 'LIV' plate in Kelly County is a nod to Olivia Rodrigo",
+     "text": "Calling a hidden number in GTA 6 reveals a killer's identity",
      "label": "Unconfirmed",
-     "source_url": "https://khelnow.com/gaming/gta-6-olivia-rodrigo-easter-egg-location-202612",
-     "source_dated": "2026-12-27",
-     "checked_at": "2026-12-29T12:26:00Z",
+     "source_url": "https://thetab.com/2026/12/10/there-are-some-hidden-secrets-in-the-qr-codes-and-phone-numbers-in-gta-6",
+     "source_dated": "2026-12-10",
+     "checked_at": "2026-12-30T12:25:00Z",
      "intake_status": "unconfirmed"
-    },
-    {
-     "text": "'good 4 u' plays on Flash FM",
-     "label": "Verified",
-     "source_url": "https://khelnow.com/gaming/gta-6-olivia-rodrigo-easter-egg-location-202612",
-     "source_dated": "2026-12-27",
-     "checked_at": "2026-12-29T12:26:00Z",
-     "intake_status": "verified"
     }
    ],
-   "angle": "If confirmed: 'pop star hidden in the woods' reveal, with the song playing.",
-   "suggested_title": "Is Olivia Rodrigo Hiding in GTA 6?",
-   "signal": "1,312,888 views on a 10,500-subscriber channel (YouTube numbers read 29 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=ElfenVeCya8",
-   "source_views": 1312888,
-   "source_subs": 10500,
+   "angle": "Hold until the number and what it shows are confirmed.",
+   "suggested_title": "Hold",
+   "signal": "110,400 views, 14,400 followers, about 117 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
+   "source_url": "https://www.tiktok.com/@dotemvoc/video/7722614061682281750",
+   "source_views": 110400,
+   "source_subs": 14400,
    "extra_sources": [],
-   "search_seed": "olivia rodrigo",
+   "search_seed": "phone numbers",
    "takedown_risk": {
-    "level": "low",
-    "note": "Free-roam car and radio only."
+    "level": "medium",
+    "note": "If it reveals a story twist, talk about it instead of showing it."
    },
-   "channel_id": "UCW0iXS7rlCwB7Fy6cKab41g",
-   "channel_handle": "@leonidaantics",
-   "views_read_at": "2026-12-29T12:24:09Z",
-   "subscribers_read_at": "2026-12-29T12:24:11Z",
+   "shot_list": [],
+   "caption": "",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: phone number|secret number; today's scan only",
+   "channel_id": "@dotemvoc",
+   "views_read_at": "2026-12-28T08:30:00Z",
+   "subscribers_read_at": "2026-12-28T08:30:00Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 olivia rodrigo good 4 u",
-    "gta 6 olivia rodrigo song",
-    "caseoh gta 6 olivia rodrigo"
+    "gta six phone numbers",
+    "gta 6 getting phone numbers",
+    "gta 6 all phone numbers"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:07Z",
-   "shot_list": [],
-   "caption": "",
+   "search_terms_read_at": "2026-12-30T12:28:10Z",
    "hook": {
-    "hook_line": "Did You Know Olivia Rodrigo Might Be In GTA 6?",
+    "hook_line": "I Called a Secret Number Nobody Talks About in GTA 6!",
     "hook_type": [
-     "question"
+     "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "0:33 long",
+    "shape": "4:01 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
@@ -713,62 +689,64 @@
   },
   {
    "rank": 10,
-   "title": "Skip: the 'infinite hot dog trunk' money glitch",
+   "title": "Skip: the 'glitch inside any bank vault' guide",
    "platform": "youtube",
-   "what_to_make": "Skip. Rockstar removes videos that promote money glitches, and it may get patched.",
-   "why_now": "Posted 28 Dec, 201,679 views on a 4,710-subscriber channel when read on 29 Dec.",
-   "competition": "1 other video with this exact angle in today's scan",
-   "competition_count": 1,
-   "competition_match": "case-insensitive title regex: hot ?dog|trunk money; today's scan only",
+   "what_to_make": "Skip. Glitching into vaults for money is the kind of video Rockstar removes.",
+   "why_now": "Posted 29 Dec: a 1,230-subscriber channel's vault glitch guide reached 247,000 views in about 14 hours.",
    "disposition": "skip",
-   "trust_badge": "Player reports",
-   "trust_note": "Not tested; money duplication claims like this are often patched and fall under Rockstar's takedown policy.",
+   "trust_badge": "Unconfirmed",
+   "trust_note": "Not checked further: Rockstar's policy says it removes videos that promote money or item glitches, so this angle is not worth the strike risk.",
    "claims": [
     {
-     "text": "Rockstar takes down videos about glitches and illegitimate money",
-     "label": "Official",
-     "source_url": "https://support.rockstargames.com/en-US/articles/7bNaeoMFTV0iUDGhStTXvz",
-     "source_dated": "2025-01-10",
-     "checked_at": "2026-12-29T12:25:00Z",
-     "intake_status": "verified"
+     "text": "A glitch lets you get inside any bank vault",
+     "label": "Unconfirmed",
+     "source_url": "https://www.youtube.com/watch?v=_r98iW9uEoU",
+     "source_dated": null,
+     "checked_at": "2026-12-30T12:25:00Z",
+     "intake_status": "unconfirmed"
     }
    ],
-   "angle": "Not recommended.",
-   "suggested_title": "None: skipped",
-   "signal": "201,679 views on a 4,710-subscriber channel (YouTube numbers read 29 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=TbrJsYqTQDM",
-   "source_views": 201679,
-   "source_subs": 4710,
-   "extra_sources": [],
-   "search_seed": "money glitch",
+   "angle": "Make a clean, legit vault heist instead.",
+   "suggested_title": "Skip",
+   "signal": "246,965 views on a 1,230-subscriber channel, 14 hours after posting (YouTube, read 30 Dec 2026, 12:24 UTC).",
+   "source_url": "https://www.youtube.com/watch?v=_r98iW9uEoU",
+   "source_views": 246965,
+   "source_subs": 1230,
+   "extra_sources": [
+    "https://support.rockstargames.com/en-US/articles/7bNaeoMFTV0iUDGhStTXvz"
+   ],
+   "search_seed": "vault",
    "takedown_risk": {
     "level": "high",
-    "note": "Money glitch promotion; don't make it."
+    "note": "Money glitch promotion; Rockstar removes these. Don't make it."
    },
-   "channel_id": "UCnT3ZYrJZNDf-0ba7Stclmw",
-   "channel_handle": "@vicecrave",
-   "views_read_at": "2026-12-29T12:24:09Z",
-   "subscribers_read_at": "2026-12-29T12:24:11Z",
+   "shot_list": [],
+   "caption": "",
+   "competition_count": 1,
+   "competition": "1 other video with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: vault glitch|glitch\\w* (inside|into); today's scan only",
+   "channel_id": "UCBphPM7YQBIN-W-3X4LJDrQ",
+   "channel_handle": "@juke_box_ego",
+   "views_read_at": "2026-12-30T12:24:04Z",
+   "subscribers_read_at": "2026-12-30T12:24:05Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-22T12:23:59Z",
-   "window_end": "2026-12-29T12:23:59Z",
+   "window_start": "2026-12-23T12:23:54Z",
+   "window_end": "2026-12-30T12:23:54Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 money glitch chapter 1",
-    "gta 6 money glitch chapter 2",
-    "gta 6 money glitch ladder"
+    "gta 6 vault robbery",
+    "gta 6 vaults",
+    "gta 6 vault practice"
    ],
-   "search_terms_read_at": "2026-12-29T12:29:08Z",
-   "shot_list": [],
-   "caption": "",
+   "search_terms_read_at": "2026-12-30T12:28:11Z",
    "hook": {
-    "hook_line": "INFINITE HOTDOG TRUNK MONEY GLITCH IN GTA 6 🤯 *NEW*",
+    "hook_line": "GTA 6 Glitching Inside Any Bank Vault In GTA 6 How To Guide #Gta6 #gta6glitch #gta6guide #fyp #viral",
     "hook_type": [
-     "bold claim"
+     "teacher (how-to)"
     ],
     "first_second": "not checked",
-    "shape": "0:51 long",
+    "shape": "1:04 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
