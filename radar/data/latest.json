@@ -1,493 +1,353 @@
 {
- "edition": "2026-12-31",
- "videos_scanned": 840,
+ "edition": "2027-01-01",
+ "videos_scanned": 725,
  "featured_rank": 1,
  "query_set_id": "collector-v1-24q",
- "observed_at": "2026-12-31T12:24:14Z",
+ "observed_at": "2027-01-01T12:24:13Z",
  "picks": [
   {
-   "rank": 1,
-   "title": "Open the Black Eagle safe and grab 2 hidden legendary guns",
-   "platform": "youtube",
-   "what_to_make": "A quick guide at the Black Eagle warehouse in Balsero: the office door code, the safe code from the sticky note, the Kalinga .50 pistol inside, then the suppressed rifle hidden behind the pallets.",
-   "why_now": "Posted 24 Dec: a 5,420-subscriber channel's guide to the two hidden Black Eagle guns reached 1.76M views in about 6.5 days, roughly 325 times its subscriber count.",
+   "title": "Every code for the hidden Brainwasher 1922 pistol",
+   "what_to_make": "A step-by-step code guide: the Little Cuba apartment clue, the island bunker (010317), the safe (2975), the tree hatch east of Tola Bay (085355), the clinic door (090607) and the computer login, ending on the pistol lying next to the TV.",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "A guide dated 29 Dec confirms the warehouse in Balsero, door code 789987, safe code 031462 from the 'Mom's birthday' note, the Kalinga .50 pistol in the safe and the suppressed M306 TMR rifle behind the pallets.",
+   "trust_note": "A weapon guide updated 27 Dec lists the same clinic door code 090607, the President, Russo, 0612 login, the Find the Source and Break the Cycle choices, and the pistol by the spiral TV.",
    "claims": [
     {
-     "text": "The Black Eagle warehouse is in Balsero, west Vice City, on the same lot as the Black Eagle Ammu-Nation",
+     "text": "The pistol is a reward at the end of a bunker code chain that starts after the Cold War 556 bunker hunt",
      "label": "Verified",
-     "source_url": "https://www.player.one/gta-6-black-eagle-warehouse-safe-codes-how-unlock-two-secret-weapons-free-164955",
-     "source_dated": "2026-12-29",
-     "checked_at": "2026-12-31T12:25:00Z",
+     "source_url": "https://rankedboost.com/gta/weapon/brainwasher-1922/",
+     "source_dated": "2026-12-27",
+     "checked_at": "2027-01-01T12:33:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "The office door code is 789987 and the safe code is 031462, from a sticky note on the office computer",
+     "text": "Door code 090607 opens the clinic office; the computer login is President, Russo, 0612",
      "label": "Verified",
-     "source_url": "https://www.player.one/gta-6-black-eagle-warehouse-safe-codes-how-unlock-two-secret-weapons-free-164955",
-     "source_dated": "2026-12-29",
-     "checked_at": "2026-12-31T12:25:00Z",
+     "source_url": "https://rankedboost.com/gta/weapon/brainwasher-1922/",
+     "source_dated": "2026-12-27",
+     "checked_at": "2027-01-01T12:33:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "The safe holds the Kalinga .50 pistol; the suppressed M306 TMR rifle sits in a cage behind pallets at the back (Lucia squeezes through, Jason uses the forklift)",
+     "text": "After Break the Cycle, the Brainwasher 1922 lies on the table next to the spiral TV",
      "label": "Verified",
-     "source_url": "https://www.player.one/gta-6-black-eagle-warehouse-safe-codes-how-unlock-two-secret-weapons-free-164955",
-     "source_dated": "2026-12-29",
-     "checked_at": "2026-12-31T12:25:00Z",
+     "source_url": "https://rankedboost.com/gta/weapon/brainwasher-1922/",
+     "source_dated": "2026-12-27",
+     "checked_at": "2027-01-01T12:33:00Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Lead with the safe swinging open and the gun in hand, then rewind to the codes. Show both ways into the rifle cage (Lucia squeezes, Jason uses the forklift).",
-   "suggested_title": "2 Free Legendary Guns Hidden at Black Eagle in GTA 6",
-   "signal": "1,759,820 views on a 5,420-subscriber channel, about 325 times its subscriber count, 160 hours after posting (YouTube, read 31 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=sanF2-T-_Fw",
-   "source_views": 1759820,
-   "source_subs": 5420,
+   "angle": "Open on the pistol by the TV, then count down the codes on screen in order. Keep the clinic and President Russo scenes off screen; show keypads, codes and the gun.",
+   "suggested_title": "Every Code for the Hidden Brainwasher 1922 Pistol in GTA 6",
    "extra_sources": [
-    "https://vulkk.com/2026/11/23/where-to-find-the-legendary-black-eagle-import-m306-tmr-rifle-in-gta-6/"
+    "https://www.gtabase.com/it/gta-6/armi/1922-brainwasher"
    ],
-   "search_seed": "black eagle",
+   "search_seed": "brainwasher",
    "takedown_risk": {
-    "level": "low",
-    "note": "Free-roam location guide; nothing to hide."
+    "level": "medium",
+    "note": "Keep the brainwash clinic scenes with President Russo off screen; show the keypads, codes and the pistol instead."
    },
-   "competition_count": 1,
-   "competition": "1 other video with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: black eagle|legendary weapon; today's scan only",
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=Njg28i6aDhw",
+   "source_views": 804768,
+   "source_subs": 839,
+   "signal": "804,768 views on a 839-subscriber channel, about 959 times its subscriber count, 42 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 1,
+   "why_now": "Posted 30 Dec: an 839-subscriber channel's code guide to the hidden Brainwasher 1922 pistol reached 805K views in about 42 hours, roughly 959 times its subscriber count.",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: brain ?wash|1922; today's scan only",
    "shot_list": [
-    "0-2s: the safe door swings open and the Kalinga .50 pistol is in your hand",
-    "2-5s: the gun store back room, the clipboard and target that hint at door code 789987",
-    "5-9s: the office computer's 'Mom's birthday' note, then typing 031462 into the safe",
-    "9-14s: Lucia squeezing past the pallets (or Jason on the forklift) to the rifle cage",
-    "14-18s: firing the suppressed rifle outside the warehouse"
+    "0-2s: the Brainwasher 1922 pistol lying in the dark next to the TV, then in your hand",
+    "2-6s: the island bunker keypad, typing 010317, then the safe opening on 2975",
+    "6-10s: the keypad on the tree east of Tola Bay, typing 085355, the hatch opening",
+    "10-14s: the clinic office keypad with 090607 and the computer login, codes on screen",
+    "14-18s: firing the pistol outside the bunker"
    ],
-   "caption": "2 free legendary guns behind one safe code. gta 6 black eagle warehouse code #gta6 #gtavi #gta6tips",
-   "channel_id": "UCpHtGHaSriItnVsHl2jJ0Lg",
-   "channel_handle": "@linkedinfelon",
-   "views_read_at": "2026-12-31T12:24:11Z",
-   "subscribers_read_at": "2026-12-31T12:24:13Z",
+   "caption": "One pistol, five codes. gta 6 brainwasher 1922 pistol #gta6 #gtavi #gta6secrets",
+   "channel_id": "UCfhXtRxuXcEJoM1Ah_KNFrQ",
+   "channel_handle": "@vicityhub",
+   "views_read_at": "2027-01-01T12:24:11Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 black eagle warehouse",
-    "gta 6 black eagle import",
-    "gta 6 black eagle warehouse code"
+    "gta 6 brainwasher 1922",
+    "gta 6 brainwasher pistol",
+    "gta 6 brainwasher 1922 pistol"
    ],
-   "search_terms_read_at": "2026-12-31T12:27:27Z",
+   "search_terms_read_at": "2027-01-01T12:27:39Z",
+   "buildable_today": false,
+   "buildable_clips": [],
    "hook": {
-    "hook_line": "How to Get 2 Hidden Legendary Weapons at Black Eagle in GTA 6",
+    "hook_line": "Every Code for the HIDDEN Brainwasher 1922 Pistol in GTA 6",
     "hook_type": [
-     "teacher (how-to)",
-     "curiosity gap"
+     "list",
+     "teacher (how-to)"
     ],
     "first_second": "not checked",
-    "shape": "1:02 long",
+    "shape": "1:49 long",
     "sound": null,
     "checked": false,
-    "checked_at": null,
+    "checked_at": "2027-01-01T12:50:00Z",
     "source": "Research"
    }
   },
   {
-   "rank": 2,
-   "title": "Test it: follow every traffic law for a whole drive",
-   "platform": "youtube",
-   "what_to_make": "A challenge short: stop at every red light, signal, keep to the speed limit, and show what the city and your passengers do while you play it straight. End on the one moment the rules break down.",
-   "why_now": "Posted 29 Dec: a 1,060-subscriber channel's 'What Happens If You Follow Every Law' reached 476,000 views in about 38 hours, roughly 449 times its subscriber count.",
+   "title": "Rob the big Lombank in Ocean Beach fast",
+   "what_to_make": "A fast robbery route for the south Lombank in Ocean Beach: the Business Access Only back door with the snap gun, the security room computer for the safe code, the safe and vault, then out before the four stars land.",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "A police guide confirms cops respond when a crime is reported (a witness call, an alarm, a stolen car's tracker). A 19 Nov PC Gamer piece describes passengers scolding the driver mid-mission for driving too slowly.",
+   "trust_note": "A robbery guide updated 24 Dec confirms the back door opened with the snap gun, the safe code on the security computer, a take of 135,000 to 205,000 dollars, and four stars once you take vault money.",
    "claims": [
     {
-     "text": "Police respond when a crime is reported, for example by a witness call, an alarm or a stolen car's tracker",
+     "text": "The south Lombank in Ocean Beach is the high-security branch with a take of about 135,000 to 205,000 dollars",
      "label": "Verified",
-     "source_url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
-     "source_dated": null,
-     "checked_at": "2026-12-31T12:26:00Z",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-rob-lombank-ocean-beach/",
+     "source_dated": "2026-12-24",
+     "checked_at": "2027-01-01T12:34:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "Passengers in missions can complain when you drive too slowly",
+     "text": "Its west-side Business Access Only back door opens with the snap gun and the safe code is on the security room computer",
+     "label": "Verified",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-rob-lombank-ocean-beach/",
+     "source_dated": "2026-12-24",
+     "checked_at": "2027-01-01T12:34:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "Taking vault money brings four stars, leaving about 30 to 40 seconds to get out",
+     "label": "Verified",
+     "source_url": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-rob-lombank-ocean-beach/",
+     "source_dated": "2026-12-24",
+     "checked_at": "2027-01-01T12:34:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Start on the cash coming out of the vault, then show the route in under a minute with a running money counter. Say the safe code changes, so read it on the computer.",
+   "suggested_title": "Rob the Ocean Beach Lombank in 60 Seconds in GTA 6",
+   "extra_sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-best-way-to-rob-lombank-in-ocean-beach/"
+   ],
+   "search_seed": "lombank",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Single-player robbery, not a glitch; nothing to hide."
+   },
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=_xV2HKX7vSQ",
+   "source_views": 611955,
+   "source_subs": 2050,
+   "signal": "611,955 views on a 2,050-subscriber channel, about 299 times its subscriber count, 128 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 2,
+   "why_now": "Posted 27 Dec: a 2,050-subscriber channel's quick Lombank Ocean Beach robbery route reached 612K views in about 5.3 days, roughly 299 times its subscriber count.",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: lombank; today's scan only",
+   "shot_list": [
+    "0-2s: cash stacks coming off the vault cart into the bag",
+    "2-5s: the snap gun on the Business Access Only back door",
+    "5-9s: the security room computer showing the safe code",
+    "9-13s: the safe swinging open, then the vault",
+    "13-17s: four stars pop and you sprint out to the car"
+   ],
+   "caption": "The fast way in and out of the big Ocean Beach bank. gta 6 lombank ocean beach #gta6 #gtavi #gta6tips",
+   "channel_id": "UCJZR924IS5kbWtjqrecDnEQ",
+   "channel_handle": "@qwaee",
+   "views_read_at": "2027-01-01T12:24:11Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 lombank ocean beach",
+    "gta 6 lombank downtown",
+    "gta 6 lombank bayside"
+   ],
+   "search_terms_read_at": "2027-01-01T12:27:40Z",
+   "buildable_today": true,
+   "buildable_clips": [
+    "/mnt/project-files/footage-library/clips/cc/AQJt0V3xLxQ_2.mp4",
+    "/mnt/project-files/footage-library/clips/cc/AQJt0V3xLxQ_135.mp4",
+    "/mnt/project-files/footage-library/clips/cc/AQJt0V3xLxQ_145.mp4",
+    "/mnt/project-files/footage-library/clips/cc/5IAL9lWCN-A_140.mp4",
+    "/mnt/project-files/footage-library/clips/cc/AQJt0V3xLxQ_88.mp4"
+   ],
+   "hook": {
+    "hook_line": "How to ROB the Lombank in Ocean Beach QUICKLY and make $205,000!",
+    "hook_type": [
+     "teacher (how-to)",
+     "result first"
+    ],
+    "first_second": "not checked",
+    "shape": "1:41 long",
+    "sound": null,
+    "checked": false,
+    "checked_at": "2027-01-01T12:50:00Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "Go to hell and fight the demon boss",
+   "what_to_make": "The Circles of Hell secret: the metalheads' garage in Port Gellhorn at night, the painted van, holding the button at the fire, the demon path with the endless-ammo shotgun, and the boss fight. End on the rewards.",
+   "disposition": "deliver",
+   "trust_badge": "Verified",
+   "trust_note": "A walkthrough from 24 Dec confirms the Port Gellhorn garage at night, the van ride, the fire, the demon boss and the rewards: more health, a shirt, a tattoo and the Hellspawn shotgun.",
+   "claims": [
+    {
+     "text": "Go alone at night (about 8 pm to 5 am) to the metalheads' garage in Port Gellhorn, then ride in the painted van",
+     "label": "Verified",
+     "source_url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+     "source_dated": "2026-12-24",
+     "checked_at": "2027-01-01T12:35:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "Standing by the fire and holding the aim button sends you to the demon path with an unlimited-ammo shotgun",
+     "label": "Verified",
+     "source_url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+     "source_dated": "2026-12-24",
+     "checked_at": "2027-01-01T12:35:00Z",
+     "intake_status": "verified"
+    },
+    {
+     "text": "Beating the boss gives a health increase, the Circles of Hell shirt, a tattoo and the Hellspawn Comshot 12",
+     "label": "Verified",
+     "source_url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+     "source_dated": "2026-12-24",
+     "checked_at": "2027-01-01T12:35:00Z",
+     "intake_status": "verified"
+    }
+   ],
+   "angle": "Open in hell mid-fight with the huge demon, then cut back to the garage to show how you got there. Finish on the rewards.",
+   "suggested_title": "You Can Actually Go to Hell in GTA 6",
+   "extra_sources": [
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-satan-fight-easter-egg"
+   ],
+   "search_seed": "hell easter egg",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Optional secret side mission; nothing to hide."
+   },
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=-vSHpbkWPuo",
+   "source_views": 690345,
+   "source_subs": 2480,
+   "signal": "690,345 views on a 2,480-subscriber channel, about 278 times its subscriber count, 114 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 3,
+   "why_now": "Posted 27 Dec: a 2,480-subscriber channel's 'You Can Go to HELL' short reached 690K views in about 4.8 days, roughly 278 times its subscriber count.",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: go(es)? to hell|circles of hell|satan fight|demon boss; today's scan only",
+   "shot_list": [
+    "0-2s: blasting demons on the fiery path with the shotgun",
+    "2-5s: the metalheads' open garage in Port Gellhorn at night",
+    "5-8s: climbing into the back of the painted van",
+    "8-11s: standing by the fire and holding the button",
+    "11-16s: the huge demon boss going down, then the Hellspawn shotgun by the throne"
+   ],
+   "caption": "Yes, you can go to hell. gta 6 hells easter egg #gta6 #gtavi #gta6easteregg",
+   "channel_id": "UCv_i6FjKKIHuFrRndQw0ojQ",
+   "channel_handle": "@n8games-v8w",
+   "views_read_at": "2027-01-01T12:24:10Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 hells easter egg",
+    "gta 6 hell's easter egg location",
+    "gta 6 hell hole easter egg"
+   ],
+   "search_terms_read_at": "2027-01-01T12:27:40Z",
+   "buildable_today": false,
+   "buildable_clips": [],
+   "hook": {
+    "hook_line": "You Can Go to HELL in GTA 6",
+    "hook_type": [
+     "bold claim"
+    ],
+    "first_second": "not checked",
+    "shape": "1:12 long",
+    "sound": null,
+    "checked": false,
+    "checked_at": "2027-01-01T12:50:00Z",
+    "source": "Research"
+   }
+  },
+  {
+   "title": "Take the blue Elegy off the lift at Whisler Motorsport",
+   "what_to_make": "The blue Elegy with gold rims parked on a lift at Whisler Motorsport, and the trick the creator uses with a Sandking XL to get it down and into your garage.",
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "Shown in the creator's own video; we found no written guide for this car yet, so film it yourself before you promise it works.",
+   "claims": [
+    {
+     "text": "A blue Elegy with gold rims sits on a lift at Whisler Motorsport and can be taken with help from a Sandking XL",
      "label": "Player reports",
-     "source_url": "https://pcgamer.com/games/grand-theft-auto/help-i-cant-stop-obeying-traffic-laws-in-gta-6",
-     "source_dated": "2026-11-19",
-     "checked_at": "2026-12-31T12:25:00Z",
+     "source_url": "https://www.youtube.com/watch?v=0zJZmrsJNJ4",
+     "source_dated": "2026-12-29",
+     "checked_at": "2027-01-01T12:36:00Z",
      "intake_status": "player_reports"
     }
    ],
-   "angle": "Make it an experiment with a scoreboard on screen (red lights stopped at, minutes without a star). Open on the funniest moment, not the first red light.",
-   "suggested_title": "I Followed Every Law in GTA 6",
-   "signal": "475,987 views on a 1,060-subscriber channel, about 449 times its subscriber count, 38 hours after posting (YouTube, read 31 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=_Txu7r8HoD0",
-   "source_views": 475987,
-   "source_subs": 1060,
+   "angle": "Open with the car dropping off the lift, then show the Sandking trick. Made in German so far, so an English version is open.",
+   "suggested_title": "How to Steal the Blue Elegy Off the Lift in GTA 6",
    "extra_sources": [],
-   "search_seed": "traffic laws",
+   "search_seed": "elegy location",
    "takedown_risk": {
     "level": "low",
-    "note": "Free-roam driving; if you use a mission drive, keep its cutscenes off screen."
+    "note": "Free-roam car trick; nothing to hide."
    },
-   "competition_count": 0,
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: (follow|obey)(ing)? (every|all|the)? ?(law|rule|traffic)|traffic law|law.?abiding; today's scan only",
-   "shot_list": [
-    "0-2s: the funniest moment of the drive (a crash into you while you wait at a red light)",
-    "2-6s: stopping at a red light with traffic flying past",
-    "6-10s: signalling and holding the speed limit on the highway, on-screen counter of lights obeyed",
-    "10-15s: the passenger or the street reacting to your slow driving",
-    "15-20s: the moment you finally snap and the stars appear"
-   ],
-   "caption": "I tried obeying every law for one drive. gta 6 obeying traffic laws #gta6 #gtavi #gta6challenge",
-   "channel_id": "UCThGfr-XqqhYTyTb4tZAwiA",
-   "channel_handle": "@whoisbean-n5j",
-   "views_read_at": "2026-12-31T12:24:11Z",
-   "subscribers_read_at": "2026-12-31T12:24:13Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 obeying traffic laws",
-    "gta 6 following traffic laws",
-    "gta 6 breaking traffic laws"
-   ],
-   "search_terms_read_at": "2026-12-31T12:27:27Z",
-   "hook": {
-    "hook_line": "What Happens If You Follow Every Law In GTA 6?",
-    "hook_type": [
-     "experiment",
-     "question"
-    ],
-    "first_second": "not checked",
-    "shape": "1:11 long",
-    "sound": null,
-    "checked": false,
-    "checked_at": null,
-    "source": "Research"
-   }
-  },
-  {
-   "rank": 3,
-   "title": "Free cars locked in secret garages, and the codes that open them",
-   "platform": "instagram",
-   "what_to_make": "One garage per video: the keypad code, the shutter rolling up, the car inside. Start with Southside Storage (code 1010, a Grotti Cheetah) or the Del Rio Boulevard garage (code 92665, Vanessa's pink Growler).",
-   "why_now": "On Instagram Reels, posted 24 Dec: a 1,300-follower account got 133,300 views, about 48 times its usual views, with 'How I Got This IMPOSSIBLE Car'.",
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "A guide updated 30 Dec lists six free garages with their codes and cars, and warns two of them can be missed (one during Chapter 3, one needs opening before Chapter 4).",
-   "claims": [
-    {
-     "text": "Southside Storage in southern Salton opens with code 1010 after you photograph all five 1010 murals, and holds a Grotti Cheetah",
-     "label": "Verified",
-     "source_url": "https://gamertagmythras.com/blog/gta-6/gta-6-secret-garages-locations",
-     "source_dated": "2026-12-30",
-     "checked_at": "2026-12-31T12:26:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "The Del Rio Boulevard garage in southern La Perle opens with code 92665 from the laptop in the Chapter 3 apartment, and holds Vanessa's Growler",
-     "label": "Verified",
-     "source_url": "https://gamertagmythras.com/blog/gta-6/gta-6-secret-garages-locations",
-     "source_dated": "2026-12-30",
-     "checked_at": "2026-12-31T12:26:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "Both of these garages can be missed if you don't open them in time",
-     "label": "Verified",
-     "source_url": "https://gamertagmythras.com/blog/gta-6/gta-6-secret-garages-locations",
-     "source_dated": "2026-12-30",
-     "checked_at": "2026-12-31T12:26:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Lead with the car rolling out of the dark garage, then the code. The 'you can miss this forever' angle adds urgency.",
-   "suggested_title": "This GTA 6 Garage Hides a Free Supercar",
-   "signal": "133,300 views, 1,300 followers, about 48 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.instagram.com/reel/DhT4HrCRvq8",
-   "source_views": 133300,
-   "source_subs": 1300,
-   "extra_sources": [
-    "https://www.altchar.com/guides/grand-theft-auto-6-how-to-get-a-free-mercury-comet-from-a-hidden-ambrosia-garage-aS35x5Q86nl0"
-   ],
-   "search_seed": "secret garage",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Skip the post-story McClane garage, which gives away the ending; the others are free roam."
-   },
-   "competition_count": 0,
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: (secret|hidden) garage|impossible car; today's scan only",
-   "channel_id": "thatsjxsh",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
-   "shot_list": [
-    "0-2s: the shutter rolls up and the car's headlights come on in the dark garage",
-    "2-6s: driving up to the garage and the keypad on the wall",
-    "6-10s: typing the code (1010 at Southside Storage or 92665 at Del Rio Boulevard)",
-    "10-15s: walk around the car, then drive it out"
-   ],
-   "caption": "Free car behind a keypad, and you can miss it. gta 6 secret garage code #gta6 #gtavi #gta6secrets",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 secret garage chapter 3",
-    "gta 6 secret garage code",
-    "gta 6 secret garage guide"
-   ],
-   "search_terms_read_at": "2026-12-31T12:27:28Z",
-   "hook": {
-    "hook_line": "How I Got This IMPOSSIBLE Car…",
-    "hook_type": [
-     "curiosity gap",
-     "bold claim"
-    ],
-    "first_second": "not checked",
-    "shape": "length not read",
-    "sound": null,
-    "checked": false,
-    "checked_at": null,
-    "source": "Research"
-   }
-  },
-  {
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=0zJZmrsJNJ4",
+   "source_views": 935938,
+   "source_subs": 2000,
+   "signal": "935,938 views on a 2,000-subscriber channel, about 468 times its subscriber count, 68 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
    "rank": 4,
-   "title": "The fastest way to max out Focus",
-   "platform": "youtube",
-   "what_to_make": "A tip short: the repeatable shooting range challenge at Rodgers Ranch for $5, then quick add-ons (fishing off your dock, the free coffee machine at home, feeding the snake for a small boost) with the Focus bar filling on screen.",
-   "why_now": "Posted 26 Dec: a 4,600-subscriber channel's 'The Fastest Way to Max Focus' reached 1.2M views in about 5 days, roughly 262 times its subscriber count.",
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "A guide updated 23 Nov names the repeatable Market Range Beginner challenge at Rodgers Ranch ($5 waiver) as the quickest way to raise Focus, plus golf, pool, fishing, meditation, the home coffee machine and feeding the snake.",
-   "claims": [
-    {
-     "text": "Repeating the Market Range Beginner shooting challenge at Rodgers Ranch ($5 waiver) is the fastest way to raise Focus",
-     "label": "Verified",
-     "source_url": "https://dotesports.com/gta/guides/gta-6-focus-how-to-increase",
-     "source_dated": "2026-11-23",
-     "checked_at": "2026-12-31T12:25:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "Fishing, golf, pool and meditation also raise Focus; the home coffee machine and feeding the snake give short boosts",
-     "label": "Verified",
-     "source_url": "https://dotesports.com/gta/guides/gta-6-focus-how-to-increase",
-     "source_dated": "2026-11-23",
-     "checked_at": "2026-12-31T12:25:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Show the Focus bar before and after. Open on the slowed-down Focus aim, then the bar jumping.",
-   "suggested_title": "Max Your Focus FAST in GTA 6",
-   "signal": "1,204,178 views on a 4,600-subscriber channel, about 262 times its subscriber count, 121 hours after posting (YouTube, read 31 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=eQdhwqsVkYE",
-   "source_views": 1204178,
-   "source_subs": 4600,
-   "extra_sources": [
-    "https://www.redbull.com/au-en/gta-6-focus-mode-guide"
-   ],
-   "search_seed": "max focus",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Free-roam tip; nothing to hide."
-   },
-   "competition_count": 1,
-   "competition": "1 other video with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: \\bfocus\\b; today's scan only",
-   "shot_list": [
-    "0-2s: Focus aim slowing time mid-shootout",
-    "2-6s: paying the $5 waiver at the Rodgers Ranch range",
-    "6-12s: running the beginner challenge and the Focus bar filling",
-    "12-16s: quick cuts: fishing off your dock, home coffee machine, feeding the snake",
-    "16-20s: the Focus stat in your character profile, before and after"
-   ],
-   "caption": "Max your Focus without grinding for hours. gta 6 max focus fast #gta6 #gtavi #gta6tips",
-   "channel_id": "UCPC7YMVhBr124gTHHx3z32A",
-   "channel_handle": "@wes-wanted",
-   "views_read_at": "2026-12-31T12:24:10Z",
-   "subscribers_read_at": "2026-12-31T12:24:13Z",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 max focus fast",
-    "gta 6 max focus boost",
-    "gta 6 max focus glitch"
-   ],
-   "search_terms_read_at": "2026-12-31T12:27:28Z",
-   "hook": {
-    "hook_line": "The Fastest Way to Max Focus in GTA 6",
-    "hook_type": [
-     "bold claim"
-    ],
-    "first_second": "not checked",
-    "shape": "1:40 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 5,
-   "title": "Secret bunkers with codes: the tank, the rocket launcher and more",
-   "platform": "instagram",
-   "what_to_make": "One bunker per video, starting with the Balsero trailer bunker (no code, floor hatch, rocket launcher and grenades inside) or the IAA black site near Big Pine (keypad 085355, a tank in the vehicle bay).",
-   "why_now": "On Instagram Reels, posted 25 Dec: a 2,400-follower account got 487,400 views, about 39 times its usual views, with 'Go to This Secret Bunker Location in GTA 6'.",
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "A guide dated 14 Dec lists six bunkers with locations, codes and rewards, including the Balsero trailer bunker and the IAA black site with a tank.",
-   "claims": [
-    {
-     "text": "The Balsero trailer bunker, southwest of the Griffin Shooting Range, opens through a floor hatch with no code and holds a rocket launcher, a machine pistol and grenades",
-     "label": "Verified",
-     "source_url": "https://powerupgaming.co.uk/2026/12/14/all-gta-6-secret-bunker-locations-codes-rewards/",
-     "source_dated": "2026-12-14",
-     "checked_at": "2026-12-31T12:26:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "The IAA black site bunker west of Big Pine opens with keypad 085355; after restoring power, the red button opens a bay with a tank",
-     "label": "Verified",
-     "source_url": "https://powerupgaming.co.uk/2026/12/14/all-gta-6-secret-bunker-locations-codes-rewards/",
-     "source_dated": "2026-12-14",
-     "checked_at": "2026-12-31T12:26:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Open on the tank rolling out of the bay or the rocket launcher on the shelf. Don't repeat Freddie's bunker (already a big topic); pick a different one.",
-   "suggested_title": "This GTA 6 Bunker Gives You a FREE Tank",
-   "signal": "487,400 views, 2,400 followers, about 39 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.instagram.com/reel/DhXCAuLJQm-",
-   "source_views": 487400,
-   "source_subs": 2400,
-   "extra_sources": [
-    "https://www.gtaboss.gg/gta-6/guides/gta-6-secret-bunker"
-   ],
-   "search_seed": "secret bunker",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Free-roam locations; keep any mission cutscenes off screen."
-   },
-   "competition_count": 4,
-   "competition": "4 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: bunker; today's scan only",
-   "channel_id": "parambxsra",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
-   "shot_list": [
-    "0-2s: the tank rolling out of the bunker bay (or the rocket launcher on the shelf)",
-    "2-6s: the hatch or keypad hidden in the woods",
-    "6-10s: entering the code and restoring power inside",
-    "10-15s: walking the bunker to the reward"
-   ],
-   "caption": "This bunker hands you a tank. gta 6 secret bunker tank #gta6 #gtavi #gta6secrets",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 secret bunker location",
-    "gta 6 secret bunker guide",
-    "gta 6 secret bunker tank"
-   ],
-   "search_terms_read_at": "2026-12-31T12:27:29Z",
-   "hook": {
-    "hook_line": "Go to This Secret Bunker Location in GTA 6",
-    "hook_type": [
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": null,
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 6,
-   "title": "Why planes are so much harder to fly than in GTA 5",
-   "platform": "tiktok",
-   "what_to_make": "A side-by-side: the same takeoff and landing in GTA 5 and GTA 6, showing turbulence, weather and a damaged wing pulling the plane down. Let viewers argue which is better.",
-   "why_now": "On TikTok, posted 24 Dec: a 328-follower account got 104,300 views, about 800 times its usual views, with 'GTA 5 Plane Physics Are Better Than GTA 6'.",
-   "disposition": "deliver",
-   "trust_badge": "Official",
-   "trust_note": "Rockstar's technical director told PC Gamer (29 Nov) that every vehicle's simulation was rewritten; planes simulate each wing surface and propeller, with turbulence, weather and part-by-part damage. Which game feels better is opinion.",
-   "claims": [
-    {
-     "text": "Rockstar rewrote the vehicle simulation for every vehicle type; aircraft simulate each air foil, propeller and control surface, with turbulence and weather",
-     "label": "Official",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-     "source_dated": "2026-11-29",
-     "checked_at": "2026-12-31T12:26:00Z",
-     "intake_status": "verified"
-    },
-    {
-     "text": "Damage applies to each part of the plane, so a damaged plane is harder to keep in the air",
-     "label": "Official",
-     "source_url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
-     "source_dated": "2026-11-29",
-     "checked_at": "2026-12-31T12:26:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Comparison plus a hot take in the title gets comments. Show the damaged-wing struggle in the first second.",
-   "suggested_title": "GTA 6 Planes vs GTA 5 Planes",
-   "signal": "104,300 views, 328 followers, about 800 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.tiktok.com/@alphamindset.02/video/7722830798704921869",
-   "source_views": 104300,
-   "source_subs": 328,
-   "extra_sources": [],
-   "search_seed": "plane physics",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Free-roam flying; nothing to hide."
-   },
+   "why_now": "Posted 29 Dec: a 2,000-subscriber channel's German short on stealing the blue Elegy reached 936K views in about 68 hours, roughly 468 times its subscriber count.",
    "competition_count": 0,
    "competition": "0 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: plane physics|flight physics|flying physics; today's scan only",
-   "channel_id": "@alphamindset.02",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
+   "competition_match": "case-insensitive title regex: elegy; today's scan only",
    "shot_list": [
-    "0-2s: a damaged plane wobbling and dropping on approach",
-    "2-6s: the same takeoff in GTA 5, smooth and easy",
-    "6-11s: GTA 6 takeoff in wind, the plane fighting turbulence",
-    "11-16s: landing attempt side by side, ask which one is better"
+    "0-2s: the blue Elegy with gold rims rolling off the lift",
+    "2-5s: the car up on the lift inside Whisler Motorsport",
+    "5-10s: the Sandking XL trick that brings it down",
+    "10-14s: driving it into your garage"
    ],
-   "caption": "GTA 5 planes or GTA 6 planes? gta 6 plane physics crash #gta6 #gta5 #gtavi",
+   "caption": "The blue Elegy Rockstar left on a lift. gta 6 elegy locations #gta6 #gtavi #gta6cars",
+   "channel_id": "UCEGkwACVoVyIcYSoxzBcStg",
+   "channel_handle": "@trundexog",
+   "views_read_at": "2027-01-01T12:24:10Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 plane physics crash",
-    "gta six plane physics",
-    "gta 6 plane crash physics"
+    "gta 6 elegy locations",
+    "gta 6 elegy location no tracker",
+    "gta 6 elegy location chapter 2"
    ],
-   "search_terms_read_at": "2026-12-31T12:27:29Z",
+   "search_terms_read_at": "2027-01-01T12:27:41Z",
+   "buildable_today": false,
+   "buildable_clips": [],
    "hook": {
-    "hook_line": "GTA 5 Plane Physics Are Better Than GTA 6_! 😱✈️",
+    "hook_line": "GTA 6: So klaust du den blauen Whisler Yours Elegy!",
     "hook_type": [
-     "comparison"
+     "unlabelled"
     ],
     "first_second": "not checked",
-    "shape": "1:07 long",
+    "shape": "1:17 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
@@ -495,287 +355,426 @@
    }
   },
   {
-   "rank": 7,
-   "title": "The La Perle clothing store with a rack only Lucia can shop",
-   "platform": "instagram",
-   "what_to_make": "Walk into Drip Drops in La Perle as both characters: show the 'Lucia's graphic sweatshirts' rack that Jason can't use, then try on the best piece.",
-   "why_now": "On Instagram Reels, posted 24 Dec: a 1,300-follower account got 776,000 views, about 65 times its usual views, with 'This clothing store in GTA 6 is hiding WAY more than you think'.",
+   "title": "Don't miss the Pick Up Shayna mission",
+   "what_to_make": "Why the Shayna side mission is easy to miss (her text comes after Lawyer Up and it expires), plus how to get the most from it: the cash and jewellery in Raph's house and the bigger share of the bag.",
    "disposition": "deliver",
    "trust_badge": "Verified",
-   "trust_note": "A guide updated 16 Dec places Drip Drops in La Perle's Jules Shopping strip and describes a separate 'Lucia's graphic sweatshirts' rack. It mentions no hidden loot, so don't promise any.",
+   "trust_note": "Guides from 1 Dec and 27 Dec confirm it unlocks after Lawyer Up, is time limited and missable, and pays about 6,500 dollars at most.",
    "claims": [
     {
-     "text": "Drip Drops is in La Perle, in the Jules Shopping strip between the Tobacco Shop and Lovely's Restaurant",
+     "text": "The mission unlocks after Lawyer Up, when Shayna texts Lucia near Hamlet, and expires if you wait",
      "label": "Verified",
-     "source_url": "https://allthings.how/gta-6-drip-drops/",
-     "source_dated": "2026-12-16",
-     "checked_at": "2026-12-31T12:25:00Z",
+     "source_url": "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough/",
+     "source_dated": "2026-12-01",
+     "checked_at": "2027-01-01T12:37:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "The store has a rack labelled 'Lucia's graphic sweatshirts' set apart from Jason's racks",
+     "text": "Raph's house holds about 1,500 dollars in cash and jewellery, and the best split is worth about 6,500 dollars in total",
      "label": "Verified",
-     "source_url": "https://allthings.how/gta-6-drip-drops/",
-     "source_dated": "2026-12-16",
-     "checked_at": "2026-12-31T12:25:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Jason vs Lucia: same store, different racks. Don't claim hidden loot; the guide doesn't back it.",
-   "suggested_title": "Only Lucia Can Buy These in GTA 6",
-   "signal": "776,000 views, 1,300 followers, about 65 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.instagram.com/reel/DhVE4psTZQ3",
-   "source_views": 776000,
-   "source_subs": 1300,
-   "extra_sources": [
-    "https://gta.wiki/w/Drip_Drops"
-   ],
-   "search_seed": "drip drops",
-   "takedown_risk": {
-    "level": "low",
-    "note": "Store walkthrough; nothing to hide."
-   },
-   "competition_count": 0,
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: drip drops; today's scan only",
-   "channel_id": "maverickgaming_yt",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
-   "shot_list": [
-    "0-2s: Lucia pulling a sweatshirt off the 'Lucia's graphic sweatshirts' rack",
-    "2-6s: the Drip Drops storefront in La Perle's Jules Shopping strip",
-    "6-10s: Jason at the same rack, unable to buy",
-    "10-15s: Lucia in the outfit walking out"
-   ],
-   "caption": "Only Lucia can shop this rack. gta 6 drip drops #gta6 #gtavi #gta6outfits",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 drip drops safe",
-    "gta 6 san4san drip drops",
-    "gta 6 robbing drip drops"
-   ],
-   "search_terms_read_at": "2026-12-31T12:27:30Z",
-   "hook": {
-    "hook_line": "This clothing store in GTA 6 is hiding WAY more than you think! 👀💰",
-    "hook_type": [
-     "curiosity gap"
-    ],
-    "first_second": "not checked",
-    "shape": null,
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 8,
-   "title": "Why failing the Cartel Heist changes your run",
-   "platform": "youtube",
-   "what_to_make": "Explain what changes when the heist timer runs out versus bagging every stack, using your own prep footage (the chase, the safe practice) and talking over it.",
-   "why_now": "Posted 25 Dec: a 3,370-subscriber channel's 'Why You Should FAIL the Cartel Heist' reached 2.88M views in about 6 days, roughly 856 times its subscriber count.",
-   "disposition": "deliver",
-   "trust_badge": "Verified",
-   "trust_note": "A guide dated 1 Dec says bagging every stack before the timer ends gives a clean escape, and running out of time brings police, a shootout and a chase; prep mistakes shorten your time.",
-   "claims": [
-    {
-     "text": "Bagging every cash stack before the timer runs out gives a clean escape; running out of time brings police, a shootout and a chase",
-     "label": "Verified",
-     "source_url": "https://insider-gaming.com/gta-6-cartel-heist-how-keep-nicole-alive/",
+     "source_url": "https://www.videogameschronicle.com/guide/gta-6-this-is-a-free-call-from-walkthrough/",
      "source_dated": "2026-12-01",
-     "checked_at": "2026-12-31T12:25:00Z",
+     "checked_at": "2027-01-01T12:37:00Z",
      "intake_status": "verified"
     },
     {
-     "text": "Missing prep steps (losing equipment in the chase, skipping safe practice) leaves you less time in the vault",
+     "text": "It is only available for a limited time and is not needed for 100 percent",
      "label": "Verified",
-     "source_url": "https://insider-gaming.com/gta-6-cartel-heist-how-keep-nicole-alive/",
-     "source_dated": "2026-12-01",
-     "checked_at": "2026-12-31T12:25:00Z",
+     "source_url": "https://www.noobfeed.com/articles/gta-6-complete-pick-up-shayna-optional-mission",
+     "source_dated": "2026-12-27",
+     "checked_at": "2027-01-01T12:37:00Z",
      "intake_status": "verified"
     }
    ],
-   "angle": "Keep the outcome cutscene off screen and talk about it instead. Lead with the timer hitting zero, not with a character's fate.",
-   "suggested_title": "Should You FAIL the Cartel Heist in GTA 6?",
-   "signal": "2,883,176 views on a 3,370-subscriber channel, about 856 times its subscriber count, 139 hours after posting (YouTube, read 31 Dec 2026, 12:24 UTC).",
-   "source_url": "https://www.youtube.com/watch?v=ubsDPccAQJ0",
-   "source_views": 2883176,
-   "source_subs": 3370,
+   "angle": "Lead with the warning that the text expires, then the loot. Don't promise you can save anyone: the guides don't back that up. Keep Raph's shooting cutscene off screen and talk about it instead.",
+   "suggested_title": "Don't Skip Shayna's Text in GTA 6",
    "extra_sources": [
-    "https://www.videogameschronicle.com/guide/gta-6-the-cartel-heist-walkthrough-save-nicole-perfect-ending/"
+    "https://www.noobfeed.com/articles/gta-6-complete-pick-up-shayna-optional-mission"
    ],
-   "search_seed": "cartel heist",
+   "search_seed": "shayna",
    "takedown_risk": {
     "level": "medium",
-    "note": "Story mission: keep the heist's ending cutscene and who lives or dies off screen; talk about it instead."
+    "note": "Keep Raph's shooting and the ending scene off screen; talk about the choices instead."
    },
-   "competition_count": 2,
-   "competition": "2 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: cartel heist; today's scan only",
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=1cJEoqyFQmA",
+   "source_views": 458309,
+   "source_subs": 1940,
+   "signal": "458,309 views on a 1,940-subscriber channel, about 236 times its subscriber count, 100 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 5,
+   "why_now": "Posted 28 Dec: a 1,940-subscriber channel's Shayna mission warning short reached 458K views in about 4.1 days, roughly 236 times its subscriber count.",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: shayna; today's scan only",
    "shot_list": [
-    "0-2s: the heist timer hitting zero while you're still in the vault",
-    "2-6s: your prep chase, the equipment box falling off the van",
-    "6-10s: the safe-cracking practice you can skip",
-    "10-15s: bagging cash stacks against the clock, you talking over what changes if time runs out"
+    "0-2s: Shayna's text on Lucia's phone with a timer on screen",
+    "2-6s: driving to pick her up outside the prison",
+    "6-10s: grabbing the cash and jewellery in Raph's house",
+    "10-14s: splitting the bag after the standoff, money counter up"
    ],
-   "caption": "Should you fail the heist on purpose? gta 6 cartel heist perfect #gta6 #gtavi #gta6heist",
-   "channel_id": "UCw7EcvXOnPxi5Dtmmsp-t1Q",
-   "channel_handle": "@thegtalobby",
-   "views_read_at": "2026-12-31T12:24:10Z",
-   "subscribers_read_at": "2026-12-31T12:24:13Z",
+   "caption": "Miss this text and the mission is gone. gta 6 shayna mission #gta6 #gtavi #gta6tips",
+   "channel_id": "UCNxePH-WU4N106-l1ONSxEg",
+   "channel_handle": "@gta6daily12",
+   "views_read_at": "2027-01-01T12:24:10Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
    "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
    "urgency": "normal",
    "expires_at": null,
    "search_terms": [
-    "gta 6 cartel heist perfect",
-    "gta 6 cartel heist bad ending",
-    "gta 6 cartel heist vault"
+    "gta 6 shayna mission",
+    "gta 6 shayna death",
+    "gta 6 shayna mission all outcomes"
    ],
-   "search_terms_read_at": "2026-12-31T12:27:31Z",
+   "search_terms_read_at": "2027-01-01T12:27:41Z",
+   "buildable_today": false,
+   "buildable_clips": [],
    "hook": {
-    "hook_line": "Why You Should FAIL the Cartel Heist in GTA 6",
+    "hook_line": "Don't Pick Up Shayna in GTA 6 Until You Know This #gta",
+    "hook_type": [
+     "warning / urgency"
+    ],
+    "first_second": "not checked",
+    "shape": "0:59 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Try to board a plane without a ticket",
+   "what_to_make": "An airport challenge: walk in as a normal passenger with no ticket and no weapon, try to get on a plane, and film how the airport reacts.",
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "A skit shown in the creator's own video; what the airport does depends on your run, so film your own attempt.",
+   "claims": [
+    {
+     "text": "You can walk into the airport and try to board a plane without a ticket, and security reacts",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=xYqu_7WAY9w",
+     "source_dated": "2026-12-30",
+     "checked_at": "2027-01-01T12:38:00Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Open on the moment security spots you, then rewind to the walk in. Made in Portuguese so far, so an English version is open.",
+   "suggested_title": "I Tried to Fly Without a Ticket in GTA 6",
+   "extra_sources": [],
+   "search_seed": "airport security",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Free-roam challenge; nothing to hide."
+   },
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=xYqu_7WAY9w",
+   "source_views": 1654354,
+   "source_subs": 6750,
+   "signal": "1,654,354 views on a 6,750-subscriber channel, about 245 times its subscriber count, 42 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 6,
+   "why_now": "Posted 30 Dec: a 6,750-subscriber channel's Portuguese short about boarding a plane with no ticket reached 1.65M views in about 42 hours, roughly 245 times its subscriber count.",
+   "competition_count": 1,
+   "competition": "1 other video with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: airport|plane ticket|without (a )?ticket|sem passagem; today's scan only",
+   "shot_list": [
+    "0-2s: security rushing you at the gate",
+    "2-5s: walking into the airport terminal like a normal passenger",
+    "5-9s: heading for the plane with no ticket and no weapon",
+    "9-14s: the whole airport reacting as you push your luck"
+   ],
+   "caption": "I tried to fly with no ticket. gta 6 airport security check #gta6 #gtavi #gta6funny",
+   "channel_id": "UCIf4_7v6ybWCpBI5-r_sWIw",
+   "channel_handle": "@rodzonee",
+   "views_read_at": "2027-01-01T12:24:10Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 airport security no gun",
+    "gta 6 airport security mission",
+    "gta 6 airport security check"
+   ],
+   "search_terms_read_at": "2027-01-01T12:27:42Z",
+   "buildable_today": false,
+   "buildable_clips": [],
+   "hook": {
+    "hook_line": "Ele tentou viajar de avião SEM PASSAGEM no GTA 6 #shorts",
+    "hook_type": [
+     "unlabelled"
+    ],
+    "first_second": "not checked",
+    "shape": "1:14 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "How many hot dogs can Lucia eat",
+   "what_to_make": "An eating test at a hot dog stand: keep buying and eating as Lucia until something happens, and count on screen.",
+   "disposition": "deliver",
+   "trust_badge": "Player reports",
+   "trust_note": "Shown in the creator's own video; there is no official record, so treat the number as your own test.",
+   "claims": [
+    {
+     "text": "Lucia can keep buying and eating hot dogs at a stand, and something happens if you keep going",
+     "label": "Player reports",
+     "source_url": "https://www.youtube.com/watch?v=GgeurDDZDgM",
+     "source_dated": "2026-12-27",
+     "checked_at": "2027-01-01T12:39:00Z",
+     "intake_status": "player_reports"
+    }
+   ],
+   "angle": "Open on what happens at the end, then count up from hot dog one. Keep it to your own test, not a world record claim.",
+   "suggested_title": "How Many Hot Dogs Can Lucia Eat in GTA 6?",
+   "extra_sources": [],
+   "search_seed": "hot dog eating",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Free-roam test; nothing to hide."
+   },
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=GgeurDDZDgM",
+   "source_views": 1302259,
+   "source_subs": 5550,
+   "signal": "1,302,259 views on a 5,550-subscriber channel, about 235 times its subscriber count, 115 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 7,
+   "why_now": "Posted 27 Dec: a 5,550-subscriber channel's hot dog eating record short reached 1.30M views in about 4.8 days, roughly 235 times its subscriber count.",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: hot ?dog.*(eat|record|contest)|(eat|record|contest).*hot ?dog; today's scan only",
+   "shot_list": [
+    "0-2s: what happens to Lucia after the last hot dog",
+    "2-5s: walking up to the hot dog stand",
+    "5-10s: eating one after another with a counter on screen",
+    "10-14s: the last few bites as the count climbs"
+   ],
+   "caption": "How many hot dogs can Lucia eat? #gta6 #gtavi #gta6funny",
+   "channel_id": "UCNHFUFU-mjmFNy1BUAj_gwA",
+   "channel_handle": "@swearintv",
+   "views_read_at": "2027-01-01T12:24:11Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [],
+   "search_terms_read_at": "2027-01-01T12:27:43Z",
+   "buildable_today": false,
+   "buildable_clips": [],
+   "hook": {
+    "hook_line": "What Happens When You Break the Hot Dog Eating Record in GTA 6?",
     "hook_type": [
      "question",
+     "experiment"
+    ],
+    "first_second": "not checked",
+    "shape": "0:49 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Hold: what happens if Lucia hates you",
+   "what_to_make": "Hold for now. Sources disagree on whether the relationship can end, and the source video shows a breakup chapter.",
+   "disposition": "hold",
+   "trust_badge": "Disputed",
+   "trust_note": "Rockstar's co-studio lead said in August they stay partners in crime whatever you do; newer player videos say the relationship can fall apart. Not settled.",
+   "claims": [
+    {
+     "text": "Jason and Lucia cannot fully break up; they remain partners in crime",
+     "label": "Disputed",
+     "source_url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-break-up-lucia-and-jason-no-matter-how-poorly-you-treat-them-they-will-remain-partners-in-crime/",
+     "source_dated": "2026-08-27",
+     "checked_at": "2027-01-01T12:40:00Z",
+     "intake_status": "unconfirmed"
+    }
+   ],
+   "angle": "If you make it, test the low relationship score yourself and keep the breakup chapter scenes off screen.",
+   "suggested_title": "What Happens If Lucia Hates You in GTA 6?",
+   "extra_sources": [
+    "https://thetab.com/2026/12/02/playing-jason-and-lucias-relationship-at-its-lowest-level-in-gta-6-has-some-pretty-grim-consequences"
+   ],
+   "search_seed": "lucia relationship",
+   "takedown_risk": {
+    "level": "high",
+    "note": "The source shows story scenes from the breakup chapter; keep all story scenes off screen."
+   },
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=BBkfsNRh2sY",
+   "source_views": 381179,
+   "source_subs": 1660,
+   "signal": "381,179 views on a 1,660-subscriber channel, about 230 times its subscriber count, 110 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 8,
+   "why_now": "Posted 27 Dec: a 1,660-subscriber channel's 'What Happens If Lucia Hates You' video reached 381K views in about 4.6 days, roughly 230 times its subscriber count.",
+   "competition_count": 3,
+   "competition": "3 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: lucia.*(hate|break ?up|split|dump|leave); today's scan only",
+   "shot_list": [],
+   "caption": "",
+   "channel_id": "UCiockcdtgB9mz71YI4Z7UnQ",
+   "channel_handle": "@built_hq",
+   "views_read_at": "2027-01-01T12:24:10Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 lucia relationship tips",
+    "gta 6 lucia relationship meter",
+    "gta 6 lucia relationship bad"
+   ],
+   "search_terms_read_at": "2027-01-01T12:27:43Z",
+   "buildable_today": false,
+   "buildable_clips": [],
+   "hook": {
+    "hook_line": "What Happens If Lucia Hates You In GTA 6",
+    "hook_type": [
+     "question",
+     "experiment"
+    ],
+    "first_second": "not checked",
+    "shape": "8:38 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Skip: the 'never take money from this statue' clips",
+   "what_to_make": "Skip. A tech site says the viral statue clip is a mod, not a real encounter.",
+   "disposition": "skip",
+   "trust_badge": "Disputed",
+   "trust_note": "A tech site (30 Dec) says the viral clip of a statue chasing the player after taking its money was made with mods, and it found no such statue at that spot.",
+   "claims": [
+    {
+     "text": "Taking money from a living statue makes it chase you and steal a truck",
+     "label": "Disputed",
+     "source_url": "https://beebom.com/gta-6-skunk-ape-statue-money-trick-debunked/",
+     "source_dated": "2026-12-30",
+     "checked_at": "2027-01-01T12:41:00Z",
+     "intake_status": "unconfirmed"
+    }
+   ],
+   "angle": "Several channels are copying this clip; don't repeat a claim that may come from a mod.",
+   "suggested_title": "None: skipped",
+   "extra_sources": [],
+   "search_seed": "living statue",
+   "takedown_risk": {
+    "level": "low",
+    "note": "Nothing to hide, but the clip may be modded."
+   },
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=nGWFFvmigOM",
+   "source_views": 1157189,
+   "source_subs": 837,
+   "signal": "1,157,189 views on a 837-subscriber channel, about 1,383 times its subscriber count, 49 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 9,
+   "why_now": "Posted 30 Dec: an 837-subscriber channel's statue money short reached 1.16M views in about 49 hours, roughly 1,383 times its subscriber count.",
+   "competition_count": 2,
+   "competition": "2 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: statue; today's scan only",
+   "shot_list": [],
+   "caption": "",
+   "channel_id": "UCqmQLuFBkyFXZnIh1vS6pNQ",
+   "channel_handle": "@gta6nclips",
+   "views_read_at": "2027-01-01T12:24:10Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 living statue location",
+    "gta 6 save living statue"
+   ],
+   "search_terms_read_at": "2027-01-01T12:27:44Z",
+   "buildable_today": false,
+   "buildable_clips": [],
+   "hook": {
+    "hook_line": "Never take Money form this Statue in GTA 6 💵 #gta6 #gtavi",
+    "hook_type": [
+     "warning / urgency"
+    ],
+    "first_second": "not checked",
+    "shape": "1:15 long",
+    "sound": null,
+    "checked": false,
+    "source": "auto from title",
+    "flag": null
+   }
+  },
+  {
+   "title": "Skip: the 'free New Year's gift from Rockstar'",
+   "what_to_make": "Skip. It is not a gift.",
+   "disposition": "skip",
+   "trust_badge": "False",
+   "trust_note": "Not a gift: an endgame location reached early",
+   "claims": [
+    {
+     "text": "Rockstar placed a free New Year's gift in the game",
+     "label": "False",
+     "source_url": "https://www.youtube.com/watch?v=Qtxo5EyDA3U",
+     "source_dated": "2026-12-30",
+     "checked_at": "2027-01-01T12:42:00Z",
+     "intake_status": "false"
+    }
+   ],
+   "angle": "Don't repeat it, and don't show the location: it spoils the ending.",
+   "suggested_title": "None: skipped",
+   "extra_sources": [],
+   "search_seed": "new years",
+   "takedown_risk": {
+    "level": "high",
+    "note": "Shows an endgame location; keep it off screen."
+   },
+   "platform": "youtube",
+   "source_url": "https://www.youtube.com/watch?v=Qtxo5EyDA3U",
+   "source_views": 2703766,
+   "source_subs": 155000,
+   "signal": "2,703,766 views on a 155,000-subscriber channel, about 17 times its subscriber count, 60 hours after posting (YouTube, read 1 Jan 2027, 12:24 UTC).",
+   "rank": 10,
+   "why_now": "Posted 30 Dec: a 155,000-subscriber channel's 'Free New Years Gift' short reached 2.70M views in about 60 hours, roughly 17 times its subscriber count.",
+   "competition_count": 0,
+   "competition": "0 other videos with this exact angle in today's scan",
+   "competition_match": "case-insensitive title regex: new years? gift; today's scan only",
+   "shot_list": [],
+   "caption": "",
+   "channel_id": "UCsiapWdXovGZNPoQH4wvjBQ",
+   "channel_handle": "@idealplay",
+   "views_read_at": "2027-01-01T12:24:10Z",
+   "subscribers_read_at": "2027-01-01T12:24:12Z",
+   "query_set_id": "collector-v1-24q",
+   "window_start": "2026-12-25T12:24:01Z",
+   "window_end": "2027-01-01T12:24:01Z",
+   "urgency": "normal",
+   "expires_at": null,
+   "search_terms": [
+    "gta 6 new years eve"
+   ],
+   "search_terms_read_at": "2027-01-01T12:27:44Z",
+   "buildable_today": false,
+   "buildable_clips": [],
+   "hook": {
+    "hook_line": "GTA 6 - Free New Years Gift from Rockstar Spot (Location of Secret New Years Gift) #gta6 #gta",
+    "hook_type": [
+     "bold claim",
      "curiosity gap"
     ],
     "first_second": "not checked",
-    "shape": "0:58 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 9,
-   "title": "Hold: how to break up Jason and Lucia",
-   "platform": "instagram",
-   "what_to_make": "Hold. The break-up is a late story choice that leads into the endings, which Rockstar removes videos for showing.",
-   "why_now": "On Instagram Reels, posted 25 Dec: a 21,400-follower account got 1.1M views, about 31 times its usual views, with 'The easiest way to breakup with Jason'.",
-   "disposition": "hold",
-   "trust_badge": "Verified",
-   "trust_note": "A guide dated 28 Nov confirms a break-up choice exists late in the story, but the choice and what follows are big story reveals.",
-   "claims": [
-    {
-     "text": "Jason and Lucia can split up through a late story choice after their bond is broken",
-     "label": "Verified",
-     "source_url": "https://beebom.com/gta-6-jason-lucia-break-up/",
-     "source_dated": "2026-11-28",
-     "checked_at": "2026-12-31T12:25:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "If you cover it at all, talk about how the bond meter works and keep the choice scene off screen.",
-   "suggested_title": "Hold",
-   "signal": "1,100,000 views, 21,400 followers, about 31 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.instagram.com/reel/DhXrZulBWdg",
-   "source_views": 1100000,
-   "source_subs": 21400,
-   "extra_sources": [
-    "https://support.rockstargames.com/en-US/articles/7bNaeoMFTV0iUDGhStTXvz"
-   ],
-   "search_seed": "break up",
-   "takedown_risk": {
-    "level": "high",
-    "note": "Late story choice tied to the endings; Rockstar removes big story reveals."
-   },
-   "competition_count": 0,
-   "competition": "0 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: break ?up|split up; today's scan only",
-   "channel_id": "122pritamyt",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
-   "shot_list": [],
-   "caption": "",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 break up ending",
-    "gta 6 break up with lucia",
-    "gta 6 break up scene"
-   ],
-   "search_terms_read_at": "2026-12-31T12:27:31Z",
-   "hook": {
-    "hook_line": "The easiest way to breakup with Jason",
-    "hook_type": [
-     "unlabelled"
-    ],
-    "first_second": "not checked",
-    "shape": "0:46 long",
-    "sound": null,
-    "checked": false,
-    "source": "auto from title",
-    "flag": null
-   }
-  },
-  {
-   "rank": 10,
-   "title": "Skip: the bank vault glitch on TikTok",
-   "platform": "tiktok",
-   "what_to_make": "Skip. Glitching into vaults for money is the kind of video Rockstar removes.",
-   "why_now": "On TikTok, posted 26 Dec: a 13,400-follower account got 503,700 views, about 784 times its usual views, with a glitch into a bank vault.",
-   "disposition": "skip",
-   "trust_badge": "Unconfirmed",
-   "trust_note": "Not checked further: Rockstar's policy lists videos showing ways to get illegitimate money or items under cheating, so this isn't worth the strike risk.",
-   "claims": [
-    {
-     "text": "Rockstar removes videos that show ways to gain illegitimate money or items",
-     "label": "Official",
-     "source_url": "https://support.rockstargames.com/en-US/articles/7bNaeoMFTV0iUDGhStTXvz",
-     "source_dated": "2025-01-10",
-     "checked_at": "2026-12-31T12:28:00Z",
-     "intake_status": "verified"
-    }
-   ],
-   "angle": "Make a clean, legit vault heist instead.",
-   "suggested_title": "Skip",
-   "signal": "503,700 views, 13,400 followers, about 784 times the account's usual views (vidIQ index, read 28 Dec 2026, 08:30 UTC).",
-   "source_url": "https://www.tiktok.com/@xfejermyerika/video/7723563950780042527",
-   "source_views": 503700,
-   "source_subs": 13400,
-   "extra_sources": [
-    "https://support.rockstargames.com/en-US/articles/7bNaeoMFTV0iUDGhStTXvz"
-   ],
-   "search_seed": "vault glitch",
-   "takedown_risk": {
-    "level": "high",
-    "note": "Money glitch promotion; Rockstar removes these. Don't make it."
-   },
-   "competition_count": 7,
-   "competition": "7 other videos with this exact angle in today's scan",
-   "competition_match": "case-insensitive title regex: vault; today's scan only",
-   "channel_id": "@xfejermyerika",
-   "views_read_at": "2026-12-28T08:30:00Z",
-   "subscribers_read_at": "2026-12-28T08:30:00Z",
-   "shot_list": [],
-   "caption": "",
-   "query_set_id": "collector-v1-24q",
-   "window_start": "2026-12-24T12:24:02Z",
-   "window_end": "2026-12-31T12:24:02Z",
-   "urgency": "normal",
-   "expires_at": null,
-   "search_terms": [
-    "gta 6 bank vault glitch",
-    "gta 6 god mode glitch vault",
-    "gta 6 glitch into vault"
-   ],
-   "search_terms_read_at": "2026-12-31T12:27:32Z",
-   "hook": {
-    "hook_line": "",
-    "hook_type": [
-     "unlabelled"
-    ],
-    "first_second": "not checked",
-    "shape": "2:53 long",
+    "shape": "0:55 long",
     "sound": null,
     "checked": false,
     "source": "auto from title",
